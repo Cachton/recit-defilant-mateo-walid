@@ -44,13 +44,13 @@ Le récit commence en 1889 avec la fabrication de cartes à jouer japonaises, pu
 
 | Élément | Responsable | Ce que ça comprend |
 |---|---|---|
-| Chapitres [numéros] | [Prénom] | Contenu, intégration, animations |
-| Chapitres [numéros] | [Prénom] | Contenu, intégration, animations |
-| Média animable 1 : [format] | [Prénom] | Préparation et intégration |
+| Chapitres [2 4 5 8] | [Mateo] | Contenu, intégration, animations |
+| Chapitres [1 3 6 7] | [Prénom] | Contenu, intégration, animations |
+| Média animable 1 : [Console(s)] | [Mateo] | Conception 3D et animation par frames |
 | Média animable 2 : [format] | [Prénom] | Préparation et intégration |
-| Composant Vue : [navigateur de chapitres ou barre de progression] | [Prénom] | |
+| Composant Vue : [navigateur de chapitres ou barre de progression] | [À determiner] | |
 | *Fetch* externe et dataviz | [Prénom] | |
-| Chargement des chapitres (JSON) | [Prénom] | |
+| Chargement des chapitres (JSON) | [Mateo] | |
 | Structure commune (HTML, CSS de base, mise en page) | [Ensemble ou Prénom] | |
 
 
@@ -58,7 +58,7 @@ Le récit commence en 1889 avec la fabrication de cartes à jouer japonaises, pu
 ## 5. Le modèle de données
 
 
-À en parler avant d'écrire À déterminer:
+À déterminer:
 
 ```json
 {
@@ -109,11 +109,14 @@ Le récit commence en 1889 avec la fabrication de cartes à jouer japonaises, pu
 
 | Semaine | [Walid] | [Mateo] |
 |---|---|---|
-| 23 oct. | Recherche historique, rédaction des premiers chapitres et sélection des médias. | Création du storyboard, choix visuels et tests d'animation. |
-| 28 oct. | Intégration des chapitres 1 à 4 et préparation des médias. | Intégration des chapitres 5 à 8 et développement des animations. |
-| 4 nov. |  travaille du format responsive. |
+| 23 oct. au 27 oct. | Recherche historique, rédaction des premiers chapitres et sélection des médias. | Création du storyboard et choix visuels. |
+| 28 oct. au 3 nov. | Intégration des chapitres dans une version très primitive. |
+| 4 nov. 10 nov. |  travail du format responsive. |
 | 11 nov. | Intégration d'une première version beta avec tous les éléments nécessaires fonctionnels pour le projet. |
 
 ## 10. Les risques et le plan B
 
 [2 ou 3 risques, et ce que vous couperez ou simplifierez si le temps manque. À déterminer. »]
+
+- Régler les problêmes de complexité liés aux animations. Si une animation utilise une technique trop complexe à faire fonctionner, on peut la remplacer par du css de base quitte à ce que ca fonctionne.
+- Récupération des infos API pour le graph. Si les infos sont introuvables ou pas updatés, on peut trouver des infos non updatés eet préciser la date de ces infos.
