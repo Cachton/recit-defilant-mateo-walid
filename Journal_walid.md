@@ -41,4 +41,6 @@ Ma prochaine étape est de développer nos idées en trouvant et en préparant l
 ## Question 5 : Si j’ai utilisé l’IA comme source pour un média, qu’est-ce que j’ai préparé moi-même et qu’est-ce que ça m’a appris ?
 
 J’ai utilisé l’IA pour trouver des idées pour notre projet et mieux comprendre sa structure. Je prévois également de l’utiliser pour créer certaines images dont j’aurai besoin. Cette expérience m’a appris à être plus débrouillard, à mieux formuler mes questions et à chercher les bonnes informations aux bons endroits.
+
+**Inspiration brainstorm Figma** : [Lien vers le brainstorm](https://www.figma.com/board/3r353frwXVCcyOw26jbefr/recit-defilement-mateo-walid?node-id=0-1&p=f&t=mJzFB1CV02sNV2Vl-0)
   
