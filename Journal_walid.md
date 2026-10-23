@@ -19,3 +19,26 @@
 - **Animation typographique progressive :** les lettres d’un titre apparaissent une à une au fur et à mesure du défilement.
 - **Agrandissement et fondu des images :** des images grossissent, puis disparaissent progressivement dans un fondu blanc déclenché par le défilement.
 - **Basculement successif des images :** plusieurs images basculent les unes après les autres vers la droite, en synchronisation avec le défilement.
+
+# Premier bloc — Bilan de progression
+
+## Question 1 : Qu’est-ce que j’ai accompli depuis le dernier bloc ?
+
+J’ai réussi à trouver l’idée de notre récit défilant. J’ai également réalisé le cahier des charges ainsi que le storyboard pour définir le thème et le déroulement de notre projet.
+
+## Question 2 : Quelle a été ma principale difficulté et comment l’ai-je surmontée ?
+
+Ma principale difficulté a été de prévoir les idées d’animations et les fonctionnalités JavaScript que nous pourrions intégrer au projet.
+
+## Question 3 : Qu’est-ce que j’ai appris que je ne savais pas avant ?
+
+J’ai appris qu’il était important de comprendre certaines notions de JavaScript pour mieux planifier le déroulement du storyboard et imaginer les interactions possibles.
+
+## Question 4 : Quelle est ma prochaine étape concrète ?
+
+Ma prochaine étape est de développer nos idées en trouvant et en préparant les images nécessaires au projet. Je souhaite également commencer à coder le récit défilant.
+
+## Question 5 : Si j’ai utilisé l’IA comme source pour un média, qu’est-ce que j’ai préparé moi-même et qu’est-ce que ça m’a appris ?
+
+J’ai utilisé l’IA pour trouver des idées pour notre projet et mieux comprendre sa structure. Je prévois également de l’utiliser pour créer certaines images dont j’aurai besoin. Cette expérience m’a appris à être plus débrouillard, à mieux formuler mes questions et à chercher les bonnes informations aux bons endroits.
+  
