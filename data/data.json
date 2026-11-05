@@ -1,0 +1,200 @@
+// chapitre 1
+{
+    "id": "ch01",
+    "numero": 1,
+    "titre": "Aux origines de Nintendo",
+    "responsable": "Walid",
+    "texte": [
+        "Premier paragraphe...",
+        "Deuxième paragraphe..."
+    ],
+    /*
+    "contenu": {
+        "calques": [
+            {
+                "src": "assets/images/ch-01/foret-fond.webp",
+                "vitesse": "lente"
+            },
+            {
+                "src": "assets/images/ch-01/foret-avant.webp",
+                "vitesse": "rapide"
+            }
+        ]
+    }
+*/
+}
+// chapitre 2
+{
+    "id": "ch02",
+    "numero": 2,
+    "titre": "À la recherche de nouvelles idées",
+    "responsable": "Mateo",
+    "texte": [
+        "Premier paragraphe...",
+        "Deuxième paragraphe..."
+    ],
+    /*
+    "contenu": {
+        "calques": [
+            {
+                "src": "assets/images/ch-01/foret-fond.webp",
+                "vitesse": "lente"
+            },
+            {
+                "src": "assets/images/ch-01/foret-avant.webp",
+                "vitesse": "rapide"
+            }
+        ]
+    }
+*/
+}
+// chapitre 3
+{
+    "id": "ch03",
+    "numero": 3,
+    "titre": "L'arrivée dans le jeu vidéo",
+    "responsable": "Walid",
+    "texte": [
+        "Premier paragraphe...",
+        "Deuxième paragraphe..."
+    ],
+    /*
+    "contenu": {
+        "calques": [
+            {
+                "src": "assets/images/ch-01/foret-fond.webp",
+                "vitesse": "lente"
+            },
+            {
+                "src": "assets/images/ch-01/foret-avant.webp",
+                "vitesse": "rapide"
+            }
+        ]
+    }
+*/
+}
+// chapitre 4
+{
+    "id": "ch04",
+    "numero": 4,
+    "titre": "La naissance d'une icône",
+    "responsable": "Mateo",
+    "texte": [
+        "Premier paragraphe...",
+        "Deuxième paragraphe..."
+    ],
+    /*
+    "contenu": {
+        "calques": [
+            {
+                "src": "assets/images/ch-01/foret-fond.webp",
+                "vitesse": "lente"
+            },
+            {
+                "src": "assets/images/ch-01/foret-avant.webp",
+                "vitesse": "rapide"
+            }
+        ]
+    }
+*/
+}
+// chapitre 5
+{
+    "id": "ch05",
+    "numero": 5,
+    "titre": "Jouer partout",
+    "responsable": "Walid",
+    "texte": [
+        "Premier paragraphe...",
+        "Deuxième paragraphe..."
+    ],
+    /*
+    "contenu": {
+        "calques": [
+            {
+                "src": "assets/images/ch-01/foret-fond.webp",
+                "vitesse": "lente"
+            },
+            {
+                "src": "assets/images/ch-01/foret-avant.webp",
+                "vitesse": "rapide"
+            }
+        ]
+    }
+*/
+}
+// chapitre 6
+{
+    "id": "ch06",
+    "numero": 6,
+    "titre": "Réinventer le jeu",
+    "responsable": "Walid",
+    "texte": [
+        "Premier paragraphe...",
+        "Deuxième paragraphe..."
+    ],
+    /*
+    "contenu": {
+        "calques": [
+            {
+                "src": "assets/images/ch-01/foret-fond.webp",
+                "vitesse": "lente"
+            },
+            {
+                "src": "assets/images/ch-01/foret-avant.webp",
+                "vitesse": "rapide"
+            }
+        ]
+    }
+*/
+}
+// chapitre 7
+{
+    "id": "ch07",
+    "numero": 7,
+    "titre": "Un univers toujours plus grand",
+    "responsable": "Walid",
+    "texte": [
+        "Premier paragraphe...",
+        "Deuxième paragraphe..."
+    ],
+    /*
+    "contenu": {
+        "calques": [
+            {
+                "src": "assets/images/ch-01/foret-fond.webp",
+                "vitesse": "lente"
+            },
+            {
+                "src": "assets/images/ch-01/foret-avant.webp",
+                "vitesse": "rapide"
+            }
+        ]
+    }
+*/
+}
+// chapitre 8
+{
+    "id": "ch08",
+    "numero": 8,
+    "titre": "L'héritage de Nintendo",
+    "responsable": "Mateo",
+    "texte": [
+        "Premier paragraphe...",
+        "Deuxième paragraphe..."
+    ],
+    /*
+    "contenu": {
+        "calques": [
+            {
+                "src": "assets/images/ch-01/foret-fond.webp",
+                "vitesse": "lente"
+            },
+            {
+                "src": "assets/images/ch-01/foret-avant.webp",
+                "vitesse": "rapide"
+            }
+        ]
+    }
+*/
+}
