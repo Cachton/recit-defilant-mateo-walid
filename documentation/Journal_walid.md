@@ -43,4 +43,33 @@ Ma prochaine étape est de développer nos idées en trouvant et en préparant l
 J’ai utilisé l’IA pour trouver des idées pour notre projet et mieux comprendre sa structure. Je prévois également de l’utiliser pour créer certaines images dont j’aurai besoin. Cette expérience m’a appris à être plus débrouillard, à mieux formuler mes questions et à chercher les bonnes informations aux bons endroits.
 
 **Inspiration brainstorm Figma** : [Lien vers le brainstorm](https://www.figma.com/board/3r353frwXVCcyOw26jbefr/recit-defilement-mateo-walid?node-id=0-1&p=f&t=mJzFB1CV02sNV2Vl-0)
+
+
+
+# Deuxième bloc — Bilan de progression
+
+## Question 1 : Qu’est-ce que j’ai accompli depuis le dernier bloc ?
+
+J’ai réussi à faire un fetch et de essayer une petite animation avec une de mes images que j'ai choisis.J'ai aussi finis en quelque sorte l'arborescense.
+
+## Question 2 : Quelle a été ma principale difficulté et comment l’ai-je surmontée ?
+
+De comprendre et ne pas me confondre avec d'autres nouvelles notions.
+
+## Question 3 : Qu’est-ce que j’ai appris que je ne savais pas avant ?
+
+J’ai appris qu’on peut maintenant faire des branches différentes pour travailler à deux.
+
+## Question 4 : Quelle est ma prochaine étape concrète ?
+
+Ma prochaine étape est de mieux structurer mon travail et de rendre tout compréhensible.
+
+## Question 5 : Si j’ai utilisé l’IA comme source pour un média, qu’est-ce que j’ai préparé moi-même et qu’est-ce que ça m’a appris ?
+
+J’ai utilisé l’IA pour générer des images de mon projet en quelque sorte.
+
+**Inspiration brainstorm Figma** : [Lien vers le brainstorm](https://www.figma.com/board/3r353frwXVCcyOw26jbefr/recit-defilement-mateo-walid?node-id=0-1&p=f&t=mJzFB1CV02sNV2Vl-0)
+
+
+
   

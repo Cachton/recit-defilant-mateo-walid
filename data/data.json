@@ -1,200 +1,147 @@
-// chapitre 1
-{
-    "id": "ch01",
-    "numero": 1,
-    "titre": "Aux origines de Nintendo",
-    "responsable": "Walid",
-    "texte": [
-        "Premier paragraphe...",
-        "Deuxième paragraphe..."
-    ],
-    /*
-    "contenu": {
-        "calques": [
-            {
-                "src": "assets/images/ch-01/foret-fond.webp",
-                "vitesse": "lente"
-            },
-            {
-                "src": "assets/images/ch-01/foret-avant.webp",
-                "vitesse": "rapide"
-            }
-        ]
+
+[
+    {
+        "_commentaire": "CHAPITRE 1 - Les origines de Nintendo",
+        "id": "origines-nintendo",
+        "numero": 1,
+        "titre": "Les origines de Nintendo",
+        "responsable": "Walid",
+        "texte": [
+            "En 1889, Fusajirō Yamauchi fonde Nintendo à Kyoto, au Japon.",
+            "À ses débuts, Nintendo se spécialise dans la fabrication de cartes à jouer traditionnelles japonaises appelées Hanafuda."
+        ],
+        "contenu": {
+            "background": "assets/images/walid/arcade_background_propre.webp",
+            "image": "assets/images/walid/Boîte_Hanafuda.webp"
+        }
+    },
+
+
+
+    {
+        "id": "ch02",
+        "numero": 2,
+        "titre": "À la recherche de nouvelles idées",
+        "responsable": "Mateo",
+        "texte": [
+            "Premier paragraphe...",
+            "Deuxième paragraphe..."
+        ],
+        "contenu": {}
+    },
+
+
+
+    {
+        "_commentaire": "CHAPITRE 3 - L'arrivée dans le jeu vidéo",
+        "id": "ch03",
+        "numero": 3,
+        "titre": "L'arrivée dans le jeu vidéo",
+        "responsable": "Walid",
+        "texte": [
+            "Au début des années 1980, Nintendo commence à se faire connaître dans le monde du jeu vidéo. En 1980, l'entreprise lance Game & Watch, de petits jeux électroniques portables qui permettent de jouer presque partout.",
+            "Mais c'est en 1981 que Nintendo connaît un grand succès avec Donkey Kong. Dans ce jeu d'arcade, un personnage doit sauver Pauline d'un gorille géant. Ce personnage, appelé Jumpman, deviendra plus tard le célèbre Mario.",
+            "Une nouvelle génération de jeux est sur le point de commencer."
+        ],
+        "contenu": {
+            "background": "assets/images/walid/arcade_background_propre.webp",
+            "plans": [
+                {
+                    "id": "logo",
+                    "texte": "",
+                    "media": {
+                        "src": "assets/images/walid/donkeykong_logo.webp",
+                        "alt": "Logo Donkey Kong"
+                    }
+                },
+                {
+                    "id": "transition",
+                    "texte": "",
+                    "media": {
+                        "src": "assets/images/walid/donkeykong_logo.webp",
+                        "alt": "Logo Donkey Kong"
+                    }
+                },
+                {
+                    "id": "affiche",
+                    "texte": "Donkey Kong marque la première apparition de Jumpman, qui deviendra Mario. Le joueur doit éviter les tonneaux et les obstacles pour sauver Pauline.",
+                    "media": {
+                        "src": "assets/images/walid/affiche_donkeykong.webp",
+                        "alt": "Affiche du jeu Donkey Kong"
+                    }
+                }
+            ]
+        }
+    },
+
+
+
+
+
+    {
+        "id": "ch04",
+        "numero": 4,
+        "titre": "La naissance d'une icône",
+        "responsable": "Mateo",
+        "texte": [
+            "Premier paragraphe...",
+            "Deuxième paragraphe..."
+        ],
+        "contenu": {}
+    },
+
+
+
+    {
+        "id": "ch05",
+        "numero": 5,
+        "titre": "Jouer partout",
+        "responsable": "Mateo",
+        "texte": [
+            "Premier paragraphe...",
+            "Deuxième paragraphe..."
+        ],
+        "contenu": {}
+    },
+
+
+
+    {
+        "id": "ch06",
+        "numero": 6,
+        "titre": "Réinventer le jeu",
+        "responsable": "Walid",
+        "texte": [
+            "Premier paragraphe...",
+            "Deuxième paragraphe..."
+        ],
+        "contenu": {}
+    },
+
+
+    {
+        "id": "ch07",
+        "numero": 7,
+        "titre": "Un univers toujours plus grand",
+        "responsable": "Walid",
+        "texte": [
+            "Premier paragraphe...",
+            "Deuxième paragraphe..."
+        ],
+        "contenu": {}
+    },
+
+
+
+    {
+        "id": "ch08",
+        "numero": 8,
+        "titre": "L'héritage de Nintendo",
+        "responsable": "Mateo",
+        "texte": [
+            "Premier paragraphe...",
+            "Deuxième paragraphe..."
+        ],
+        "contenu": {}
     }
-*/
-}
-// chapitre 2
-{
-    "id": "ch02",
-    "numero": 2,
-    "titre": "À la recherche de nouvelles idées",
-    "responsable": "Mateo",
-    "texte": [
-        "Premier paragraphe...",
-        "Deuxième paragraphe..."
-    ],
-    /*
-    "contenu": {
-        "calques": [
-            {
-                "src": "assets/images/ch-01/foret-fond.webp",
-                "vitesse": "lente"
-            },
-            {
-                "src": "assets/images/ch-01/foret-avant.webp",
-                "vitesse": "rapide"
-            }
-        ]
-    }
-*/
-}
-// chapitre 3
-{
-    "id": "ch03",
-    "numero": 3,
-    "titre": "L'arrivée dans le jeu vidéo",
-    "responsable": "Walid",
-    "texte": [
-        "Premier paragraphe...",
-        "Deuxième paragraphe..."
-    ],
-    /*
-    "contenu": {
-        "calques": [
-            {
-                "src": "assets/images/ch-01/foret-fond.webp",
-                "vitesse": "lente"
-            },
-            {
-                "src": "assets/images/ch-01/foret-avant.webp",
-                "vitesse": "rapide"
-            }
-        ]
-    }
-*/
-}
-// chapitre 4
-{
-    "id": "ch04",
-    "numero": 4,
-    "titre": "La naissance d'une icône",
-    "responsable": "Mateo",
-    "texte": [
-        "Premier paragraphe...",
-        "Deuxième paragraphe..."
-    ],
-    /*
-    "contenu": {
-        "calques": [
-            {
-                "src": "assets/images/ch-01/foret-fond.webp",
-                "vitesse": "lente"
-            },
-            {
-                "src": "assets/images/ch-01/foret-avant.webp",
-                "vitesse": "rapide"
-            }
-        ]
-    }
-*/
-}
-// chapitre 5
-{
-    "id": "ch05",
-    "numero": 5,
-    "titre": "Jouer partout",
-    "responsable": "Walid",
-    "texte": [
-        "Premier paragraphe...",
-        "Deuxième paragraphe..."
-    ],
-    /*
-    "contenu": {
-        "calques": [
-            {
-                "src": "assets/images/ch-01/foret-fond.webp",
-                "vitesse": "lente"
-            },
-            {
-                "src": "assets/images/ch-01/foret-avant.webp",
-                "vitesse": "rapide"
-            }
-        ]
-    }
-*/
-}
-// chapitre 6
-{
-    "id": "ch06",
-    "numero": 6,
-    "titre": "Réinventer le jeu",
-    "responsable": "Walid",
-    "texte": [
-        "Premier paragraphe...",
-        "Deuxième paragraphe..."
-    ],
-    /*
-    "contenu": {
-        "calques": [
-            {
-                "src": "assets/images/ch-01/foret-fond.webp",
-                "vitesse": "lente"
-            },
-            {
-                "src": "assets/images/ch-01/foret-avant.webp",
-                "vitesse": "rapide"
-            }
-        ]
-    }
-*/
-}
-// chapitre 7
-{
-    "id": "ch07",
-    "numero": 7,
-    "titre": "Un univers toujours plus grand",
-    "responsable": "Walid",
-    "texte": [
-        "Premier paragraphe...",
-        "Deuxième paragraphe..."
-    ],
-    /*
-    "contenu": {
-        "calques": [
-            {
-                "src": "assets/images/ch-01/foret-fond.webp",
-                "vitesse": "lente"
-            },
-            {
-                "src": "assets/images/ch-01/foret-avant.webp",
-                "vitesse": "rapide"
-            }
-        ]
-    }
-*/
-}
-// chapitre 8
-{
-    "id": "ch08",
-    "numero": 8,
-    "titre": "L'héritage de Nintendo",
-    "responsable": "Mateo",
-    "texte": [
-        "Premier paragraphe...",
-        "Deuxième paragraphe..."
-    ],
-    /*
-    "contenu": {
-        "calques": [
-            {
-                "src": "assets/images/ch-01/foret-fond.webp",
-                "vitesse": "lente"
-            },
-            {
-                "src": "assets/images/ch-01/foret-avant.webp",
-                "vitesse": "rapide"
-            }
-        ]
-    }
-*/
-}
+]
