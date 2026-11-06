@@ -1,0 +1,22 @@
+@font-face {
+    font-family: 'HelveticaNeue';
+    src: url('../assets/fonts/HelveticaNeue-Bold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Pretendo';
+    src: url('../assets/fonts/Pretendo.ttf') format('truetype');
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: 'HelveticaNeue', sans-serif;
+}
+
+h1,
+h2 {
+    font-family: 'Pretendo';
+}
