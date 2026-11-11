@@ -9,9 +9,18 @@ export function createMedia(chapter) {
 export function animate(section, chapter) {
     // Animations du chapitre 2
     // section.querySelector(".recherche-de-nouvelles-idees")
-    gsap.to("#image_nes", {
-        scrollTrigger: "#image_nes",
-        x: -200,
-        duration: 5
-    });
+    gsap.fromTo(".para02", {
+        y: 0,
+        opacity: 0,
+    },
+        {
+            y: -100,
+            opacity: 1,
+            duration: 1,
+            scrollTrigger: {
+                trigger: ".para02",
+                markers: true,
+            },
+        }
+    );
 }
