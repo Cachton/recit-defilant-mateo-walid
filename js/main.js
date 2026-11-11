@@ -17,7 +17,7 @@ const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08];
 // Une section par chapitre : le texte (commun à tous),
 // puis le média, créé par le module du chapitre
 function createChapter(chapter, chapterModule) {
-    const paragraphs = chapter.texte.map(texte => `<p>${texte}</p>`).join("");
+   const paragraphs = chapter.texte.map((p) => `<p>${p}</p>`).join("");
   // ... les paragraphes (voir « Du JSON aux chapitres », étape 3)
  
   return `

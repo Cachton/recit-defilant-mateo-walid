@@ -12,6 +12,14 @@ export function createMedia(chapter) {
                 alt="Boîte de cartes Hanafuda Nintendo"
             >
         </div>
+
+          <div class="origines-nintendo">
+            <img
+                class="image-de-fond"
+                src="${chapter.contenu.background}"
+                alt="image de fond"
+            >
+        </div>
     `;
 }
 

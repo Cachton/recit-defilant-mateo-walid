@@ -1,0 +1,12 @@
+
+/* CHAPITRE 1 - LES ORIGINES DE NINTENDO */
+
+#ch01 {
+    min-height: 100vh;
+
+    background-image: url("../../assets/images/walid/nintendoshop.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
