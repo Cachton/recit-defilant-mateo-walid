@@ -1,4 +1,31 @@
 /* Chapitre 4 : Walid */
-#chapitre04 h2 {
-  color: #000000;
+#ch04 {
+  padding-top: 40vw;
+  padding-left: 7vw;
+  padding-right: 7vw;
+}
+
+.titre_ch04 {
+  font-size: 3.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+#para05 {
+  margin-top: 50vh;
+  margin-bottom: 50vh;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+}
+
+#video_game_store01 {
+  max-width: 50%;
+}
+
+#para06 {
+  margin-top: 50vh;
+  margin-bottom: 50vh;
+  display: flex;
+  justify-content: center;
 }
