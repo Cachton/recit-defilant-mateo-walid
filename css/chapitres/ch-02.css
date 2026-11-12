@@ -1,4 +1,69 @@
 /* Chapitre 2 : Mateo */
-#chapitre02 h2 {
-    color: #000000;
+#ch02 {
+    padding-top: 40vw;
+    padding-left: 7vw;
+    padding-right: 7vw;
+}
+
+.titre_ch02 {
+    font-size: 2.5rem;
+    display: flex;
+    justify-content: center;
+}
+
+.para01 {
+    margin-top: 50vh;
+    margin-bottom: 50vh;
+    display: flex;
+    justify-content: center;
+}
+
+.para02 {
+    margin-top: 50vh;
+    margin-bottom: 50vh;
+    display: flex;
+    flex-direction: row;
+}
+
+#image_course_lapins {
+    width: 25%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.para03 {
+    margin-top: 50vh;
+    margin-bottom: 50vh;
+    display: flex;
+    flex-direction: row;
+}
+
+#image_ultrahand {
+    margin-top: 50vh;
+    margin-bottom: 50vh;
+    display: flex;
+    flex-direction: row;
+}
+
+.para04 {
+    margin-top: 50vh;
+    margin-bottom: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#image_home_bowling {
+    display: flex;
+    flex-direction: row;
+    margin-top: 5vh;
+    max-width: 65%;
+}
+
+p {
+    max-width: 60%;
+    align-self: center;
+    padding-left: 100px;
+    padding-right: 100px;
 }

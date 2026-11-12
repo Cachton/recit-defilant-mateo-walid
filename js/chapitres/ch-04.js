@@ -7,4 +7,8 @@ export function createMedia(chapter) {
 export function animate(section, chapter) {
     // Animations du chapitre 4
     // section.querySelector(".naissance-icone")
+    gsap.to(section, {
+        backgroundColor: "#2c2c2c",
+        duration: 9
+    });
 }
