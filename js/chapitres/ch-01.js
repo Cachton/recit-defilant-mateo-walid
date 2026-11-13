@@ -22,6 +22,16 @@ export function animate(section, chapitre) {
 
   // Sélectionner la carte et les textes du chapitre 1
   const carte = section.querySelector(".cartes");
+
+
+  if (section.querySelectorAll("p").length === 0) {
+    chapitre.texte.forEach(texte => {
+      const p = document.createElement("p");
+      p.textContent = texte;
+      section.appendChild(p);
+    });
+  }
+
   const textes = section.querySelectorAll("p");
   const titre = section.querySelector("h2");
 
@@ -40,9 +50,9 @@ export function animate(section, chapitre) {
   });
 
   gsap.set(titre, {
-  y: -80,
-  opacity: 0
-});
+    y: -80,
+    opacity: 0
+  });
 
   // Timeline avec ScrollTrigger
   const tl = gsap.timeline({
@@ -92,7 +102,7 @@ export function animate(section, chapitre) {
     ease: "none"
   });
 
-  
+
 
 }
 
