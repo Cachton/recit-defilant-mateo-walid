@@ -44,7 +44,7 @@
             "Une nouvelle génération de jeux est sur le point de commencer."
         ],
         "contenu": {
-            "background": "assets/images/walid/arcade_background_propre.webp",
+            "background": "assets/images/walid/Cadre_arcade.webp",
             "plans": [
                 {
                     "id": "logo",

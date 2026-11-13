@@ -1,0 +1,38 @@
+
+#ch03 {
+  background-image: url("../../assets/images/walid/Cadre_arcade.webp");
+  background-size: 100% 85%;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+
+#ch03 .donkey-kong {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+    
+}
+
+#ch03 .logo-donkey {
+    display: block;
+    width: 85%;
+    max-width: 1000px;
+    height: auto;
+    margin-bottom: 8%;
+}
+
+#ch03 h2 {
+    position: absolute;
+    bottom: 8%;
+    left: 36%;
+    color: beige;
+    font-size: 32px;
+    z-index: 2;
+}
