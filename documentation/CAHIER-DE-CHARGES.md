@@ -52,7 +52,6 @@ Le récit commence en 1889 avec la fabrication de cartes à jouer japonaises, pu
 | *Fetch* externe et dataviz | [Prénom] | |
 | Chargement des chapitres (JSON) | [Mateo] | |
 | Structure commune (HTML, CSS de base, mise en page) | [Ensemble ou Prénom] | |
-| Extension GSAP : [ GSAP : TextPlugin], chapitre [5] | [Mateo] | texte apparaît et disparaît avec une animation |
 
 
 
@@ -121,7 +120,3 @@ Le récit commence en 1889 avec la fabrication de cartes à jouer japonaises, pu
 
 - Régler les problêmes de complexité liés aux animations. Si une animation utilise une technique trop complexe à faire fonctionner, on peut la remplacer par du css de base quitte à ce que ca fonctionne.
 - Récupération des infos API pour le graph. Si les infos sont introuvables ou pas updatés, on peut trouver des infos non updatés eet préciser la date de ces infos.
-
-
-
-

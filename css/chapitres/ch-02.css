@@ -11,21 +11,21 @@
 }
 
 .titre_ch02 {
-    font-size: 2.5rem;
+    font-size: 3.5rem;
     display: flex;
     justify-content: center;
 }
 
-.para01 {
-    margin-top: 50vh;
-    margin-bottom: 50vh;
+#para01 {
+    margin-top: 30vh;
+    margin-bottom: 30vh;
     display: flex;
     justify-content: center;
 }
 
-.para02 {
-    margin-top: 50vh;
-    margin-bottom: 50vh;
+#para02 {
+    margin-top: 30vh;
+    margin-bottom: 30vh;
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
@@ -38,23 +38,23 @@
     margin: 0 auto;
 }
 
-.para03 {
-    margin-top: 50vh;
-    margin-bottom: 50vh;
+#para03 {
+    margin-top: 10vh;
+    margin-bottom: 30vh;
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
 }
 
 #image_ultrahand {
-    margin-top: 50vh;
-    margin-bottom: 50vh;
+    margin-top: 30vh;
+    margin-bottom: 30vh;
     display: flex;
     flex-direction: row;
 }
 
-.para04 {
-    margin-top: 50vh;
+#para04 {
+    margin-top: 20vh;
     margin-bottom: 50vh;
     display: flex;
     flex-direction: column;
@@ -68,7 +68,7 @@
     max-width: 65%;
 }
 
-#ch02 p {
+.parach02 {
     max-width: 60%;
     align-self: center;
     padding-left: 100px;
