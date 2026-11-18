@@ -46,6 +46,17 @@
         ],
         "contenu": {
             "background": "assets/images/walid/Cadre_arcade.webp",
+            "decor": "assets/images/walid/Structure_arcade.webp",
+            "personnages": {
+                "donkey": {
+                    "src": "assets/images/walid/donkeykong.webp",
+                    "alt": "Donkey Kong dans l'arcade"
+                },
+                "mario": {
+                    "src": "assets/images/walid/mario2.png",
+                    "alt": "Mario dans l'arcade"
+                }
+            },
             "plans": [
                 {
                     "id": "logo",

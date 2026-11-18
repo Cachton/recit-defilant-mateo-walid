@@ -4,6 +4,7 @@
 
 export function createMedia(chapter) {
     const logo = chapter.contenu.plans[0].media;
+    const { decor, personnages } = chapter.contenu;
     const bulleTexte = chapter.contenu.plans[2]?.texte || chapter.texte[1] || "";
     const bulleTexte2 = chapter.texte[2] || "";
 
@@ -16,7 +17,7 @@ export function createMedia(chapter) {
             >
         </div>
         <div class="arcade-section">
-            <div class="arcade-scene">
+            <div class="arcade-scene" style="background-image: url('${decor}')">
                 <div class="arcade-bulle">
                     <p>${bulleTexte}</p>
                 </div>
@@ -25,13 +26,13 @@ export function createMedia(chapter) {
                 </div>
                 <img
                     class="perso-donkey"
-                    src="./assets/images/walid/donkeykong.webp"
-                    alt="Donkey Kong dans l'arcade"
+                    src="${personnages.donkey.src}"
+                    alt="${personnages.donkey.alt}"
                 >
                 <img
                     class="perso-mario"
-                    src="./assets/images/walid/mario2.png"
-                    alt="Mario dans l'arcade"
+                    src="${personnages.mario.src}"
+                    alt="${personnages.mario.alt}"
                 >
             </div>
         </div>
