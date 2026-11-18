@@ -72,4 +72,25 @@ J’ai utilisé l’IA pour générer des images de mon projet en quelque sorte.
 
 
 
+# troisième bloc — Bilan de progression
+
+## Question 1 : Qu’est-ce que j’ai accompli depuis le dernier bloc ?
+
+J’ai réussi à lier mes images et mes textes à partir du json et du main.js pour pour pouvoir les afficher et faire les animations dans les  chapitres. 
+
+## Question 2 : Quelle a été ma principale difficulté et comment l’ai-je surmontée ?
+
+C'était de faire la liaison entre le json et main.js afin que les images puissent enfin apparaître. Puis il y avait aussi des modifications de css et de javascript qui ne fonctionnaient pas au départ.
+
+## Question 3 : Qu’est-ce que j’ai appris que je ne savais pas avant ?
+
+J’ai appris qu’on peut à propos des pull request et de la fusion des branches. J'Ai aussi appris comment régler des conflits car j'en avais eu.
+
+## Question 4 : Quelle est ma prochaine étape concrète ?
+
+Ma prochaine étape est de rendre le code plus comprenable et simple sans le casser.
+
+## Question 5 : Si j’ai utilisé l’IA comme source pour un média, qu’est-ce que j’ai préparé moi-même et qu’est-ce que ça m’a appris ?
+
+ca m'As appris que les images n'Ont pas toutes le droit d'être utiliser par l'IA. Les images de nintendo ont des règles strictes et refussent d'être utiliser dans l'ia.
   
