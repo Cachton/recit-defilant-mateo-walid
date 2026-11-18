@@ -7,8 +7,9 @@
         "titre": "Les origines de Nintendo",
         "responsable": "Walid",
         "texte": [
-            "En 1889, Fusajirō Yamauchi fonde Nintendo à Kyoto, au Japon.",
-            "À ses débuts, Nintendo se spécialise dans la fabrication de cartes à jouer traditionnelles japonaises appelées Hanafuda."
+            "En 1889, Fusajirō Yamauchi fonde Nintendo à Kyoto, au Japon. L'entreprise porte d'abord le nom Nintendo Koppai.",
+            "À ses débuts, Nintendo se spécialise dans la fabrication de cartes à jouer traditionnelles japonaises appelées Hanafuda, utilisées dans de nombreux jeux de société au Japon.",
+            "Ce premier succès local donne à Nintendo une base solide avant son entrée, plusieurs décennies plus tard, dans l'univers du divertissement électronique."
         ],
         "contenu": {
             "background": "assets/images/walid/nintendoshop.webp",
@@ -41,10 +42,21 @@
         "texte": [
             "Au début des années 1980, Nintendo commence à se faire connaître dans le monde du jeu vidéo. En 1980, l'entreprise lance Game & Watch, de petits jeux électroniques portables qui permettent de jouer presque partout.",
             "Mais c'est en 1981 que Nintendo connaît un grand succès avec Donkey Kong. Dans ce jeu d'arcade, un personnage doit sauver Pauline d'un gorille géant. Ce personnage, appelé Jumpman, deviendra plus tard le célèbre Mario.",
-            "Une nouvelle génération de jeux est sur le point de commencer."
+            "Donkey Kong est la première grande apparition de Nintendo dans le jeu d'arcade, et ce succès marque le véritable début de son histoire dans les salles de jeux."
         ],
         "contenu": {
             "background": "assets/images/walid/Cadre_arcade.webp",
+            "decor": "assets/images/walid/Structure_arcade.webp",
+            "personnages": {
+                "donkey": {
+                    "src": "assets/images/walid/donkeykong.webp",
+                    "alt": "Donkey Kong dans l'arcade"
+                },
+                "mario": {
+                    "src": "assets/images/walid/mario2.png",
+                    "alt": "Mario dans l'arcade"
+                }
+            },
             "plans": [
                 {
                     "id": "logo",
@@ -64,7 +76,7 @@
                 },
                 {
                     "id": "affiche",
-                    "texte": "Donkey Kong marque la première apparition de Jumpman, qui deviendra Mario. Le joueur doit éviter les tonneaux et les obstacles pour sauver Pauline.",
+                    "texte": "Donkey Kong marque la première apparition de Jumpman, qui deviendra Mario. Le joueur doit éviter les tonneaux et les obstacles pour sauver Pauline, tout en grimpant rapidement les plateformes. Ce jeu pose les bases du gameplay d'arcade de Nintendo et contribue à lancer la popularité mondiale de Mario.",
                     "media": {
                         "src": "assets/images/walid/affiche_donkeykong.webp",
                         "alt": "Affiche du jeu Donkey Kong"
@@ -112,12 +124,25 @@
         "titre": "Réinventer le jeu",
         "responsable": "Walid",
         "texte": [
-            "Premier paragraphe...",
-            "Deuxième paragraphe..."
+            "Au milieu des années 2000, Nintendo choisit une voie différente de ses concurrents et transforme la manière de jouer. En 2004, la Nintendo DS apporte deux écrans, dont un tactile, et un stylet qui rend l'interaction plus intuitive. Les joueurs peuvent dessiner, toucher et résoudre des énigmes d'une nouvelle façon, ce qui attire autant les enfants que les adultes. En 2006, la Wii pousse encore plus loin cette idée avec la détection de mouvement: on joue en bougeant son corps, en pointant, en balançant la manette, et en partageant facilement des parties en famille ou entre amis. Plutôt que de miser seulement sur la puissance graphique, Nintendo mise sur l'accessibilité, la convivialité et des expériences originales. Cette stratégie marque une étape clé de son histoire et redéfinit le jeu vidéo grand public.",
+            "La DS et la Wii démontrent que l'innovation peut venir des usages: elles élargissent le public et installent durablement Nintendo comme un créateur d'expériences ludiques uniques."
         ],
-        "contenu": {}
+        "contenu": {
+            "images": [
+                {
+                    "classe": "console-ds",
+                    "src": "assets/images/walid/nintendods.webp",
+                    "alt": "Nintendo DS"
+                },
+                {
+                    "classe": "console-wii",
+                    "src": "assets/images/walid/wii.png",
+                    "alt": "Nintendo Wii"
+                }
+            ],
+            "pokemonTexte": "En 1996, Pokémon Rouge et Vert sortent d'abord au Japon sur Game Boy. Le phénomène s'étend rapidement et devient l'une des franchises les plus fortes de Nintendo."
+        }
     },
-
 
     {
         "id": "ch07",
@@ -125,10 +150,24 @@
         "titre": "Un univers toujours plus grand",
         "responsable": "Walid",
         "texte": [
-            "Premier paragraphe...",
-            "Deuxième paragraphe..."
+            "De la NES à la Switch 2, Nintendo a traversé plusieurs générations de consoles en gardant la même idée: proposer des expériences de jeu distinctes et accessibles. Chaque machine marque une étape importante, que ce soit l'entrée du jeu 3D avec la Nintendo 64, la révolution portable avec la DS, ou la polyvalence de la Switch entre salon et mobilité.",
+            "En enchaînant ces consoles, on voit l'évolution d'un même univers: les technologies changent, mais l'identité Nintendo reste centrée sur la créativité, les personnages iconiques et le plaisir de jouer ensemble."
         ],
-        "contenu": {}
+        "contenu": {
+            "consoles": [
+                { "name": "NES", "year": "1983", "file": "1nes.png" },
+                { "name": "Super NES", "year": "1990", "file": "2super_nes.png" },
+                { "name": "Nintendo 64", "year": "1996", "file": "3nintendo64.png" },
+                { "name": "Game Boy", "year": "1989", "file": "4gameboy.png" },
+                { "name": "Game Boy Advance", "year": "2001", "file": "5gameboyadvance.png" },
+                { "name": "GameCube", "year": "2001", "file": "6gamecube.png" },
+                { "name": "Nintendo DS", "year": "2004", "file": "7nintendods.png" },
+                { "name": "Wii", "year": "2006", "file": "8wii.png" },
+                { "name": "Wii U", "year": "2012", "file": "9wii_u.png" },
+                { "name": "Nintendo Switch", "year": "2017", "file": "10nintendoswitch.png" },
+                { "name": "Switch 2", "year": "2025", "file": "11switch2.png" }
+            ]
+        }
     },
 
 

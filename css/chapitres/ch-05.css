@@ -1,4 +1,8 @@
 /* Chapitre 5 : Mateo */
+#ch05 {
+    background-color: #57345c;
+}
+
 .titre_ch05 {
     font-size: 3.5rem;
     display: flex;
