@@ -5,22 +5,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>L'histoire de Nintendo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/chapitres/ch-01.css">
   <link rel="stylesheet" href="css/chapitres/ch-03.css">
 </head>
 
 <body>
+  <nav id="navigation" class="navigation" aria-label="Navigation du récit" v-cloak>
+    <ol>
+      <li v-for="(chapter, index) in chapters" :key="chapter.id">
+        <a :href="`#${chapter.id}`" :class="{ actif: index === activeIndex }">
+          {{ chapter.numero }}
+        </a>
+      </li>
+    </ol>
+  </nav>
+
   <main id="recit">
-    <section class="chapitre" id="ch01">
-      <h2>Aux origines de Nintendo</h2>
-      <img src="./assets/images/walid/Boîte_Hanafuda.webp" alt="cartes-image" class="cartes">
-
-
-    </section>
+    <section class="chapitre" id="ch01"></section>
 
     <section class="chapitre" id="ch02"> <!--gsap animation blur-->
-      <h2 class="titre_ch02">À la recherche de nouvelles idées</h2>
+      <h2 class="titre_ch02">02 - À la recherche de nouvelles idées</h2>
 
       <div class="para01">
 
@@ -76,37 +84,25 @@
 
     </section>
 
-    <section class="chapitre" id="ch03">
-      <h2>L'arrivée dans le jeu vidéo</h2>
-      <div class="donkey-kong">
-        <img class="logo-donkey" src="assets/images/walid/donkeykong_logo.webp" alt="Logo Donkey Kong">
-      </div>
-
-    </section>
+    <section class="chapitre" id="ch03"></section>
 
     <section class="chapitre" id="ch04">
-      <h2>La naissance d'une icône</h2>
+      <h2>04 - La naissance d'une icône</h2>
 
 
     </section>
 
     <section class="chapitre" id="ch05">
-      <h2>Jouer partout</h2>
+      <h2>05 - Jouer partout</h2>
 
     </section>
 
-    <section class="chapitre" id="ch06">
-      <h2>Réinventer le jeu</h2>
+    <section class="chapitre" id="ch06"></section>
 
-    </section>
-
-    <section class="chapitre" id="ch07">
-      <h2>Un univers toujours plus grand</h2>
-
-    </section>
+    <section class="chapitre" id="ch07"></section>
 
     <section class="chapitre" id="ch08">
-      <h2>L'héritage de Nintendo</h2>
+      <h2>08 - L'héritage de Nintendo</h2>
 
     </section>
 
@@ -121,8 +117,10 @@
   <!-- 2. Charger ScrollTrigger -->
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
 
-  <!-- type="module" : main.js peut importer les fichiers des chapitres -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
   <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/navigation.js"></script>
 </body>
 
 </html>

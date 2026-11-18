@@ -19,7 +19,7 @@ export function animate(section, chapter) {
             duration: 1,
             scrollTrigger: {
                 trigger: ".para02",
-                markers: true,
+                markers: false,
             },
         }
     );

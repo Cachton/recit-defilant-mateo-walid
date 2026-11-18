@@ -9,20 +9,16 @@ gsap.registerPlugin(ScrollTrigger);
 
 export function createMedia(chapitre) {
   return `
-    <img
-      src="${chapitre.contenu.image}"
-      class="cartes"
-      alt="Boîte Hanafuda"
-    >
+    <div class="cartes-wrap">
+      <img src="${chapitre.contenu.image}" class="cartes carte-1" alt="Carte Hanafuda 1">
+      <img src="${chapitre.contenu.image}" class="cartes carte-2" alt="Carte Hanafuda 2">
+      <img src="${chapitre.contenu.image}" class="cartes carte-3" alt="Carte Hanafuda 3">
+    </div>
   `;
 }
 
 
 export function animate(section, chapitre) {
-
-  // Sélectionner la carte et les textes du chapitre 1
-  const carte = section.querySelector(".cartes");
-
 
   if (section.querySelectorAll("p").length === 0) {
     chapitre.texte.forEach(texte => {
@@ -34,23 +30,21 @@ export function animate(section, chapitre) {
 
   const textes = section.querySelectorAll("p");
   const titre = section.querySelector("h2");
+  const cartes = section.querySelectorAll(".cartes");
 
-  // Position initiale de la carte
-  gsap.set(carte, {
-    y: 500,
-    x: 50,
-    rotation: 5,
+  gsap.set(cartes, {
+    y: 190,
+    scale: 0.88,
     opacity: 0
   });
 
-  // Position initiale des textes
   gsap.set(textes, {
-    x: -100,
+    x: -55,
     opacity: 0
   });
 
   gsap.set(titre, {
-    y: -80,
+    y: -40,
     opacity: 0
   });
 
@@ -59,51 +53,62 @@ export function animate(section, chapitre) {
     scrollTrigger: {
       trigger: section,
       start: "top top",
-      end: "+=1600",
+      end: "+=2200",
       scrub: 1.5,
       pin: true,
       markers: false
     }
   });
 
-
-  // Animation du titre
   tl.to(titre, {
     y: 0,
     opacity: 1,
-    duration: 1,
+    duration: 0.8,
     ease: "none"
   });
 
-
-  // 1. La carte monte et apparaît
-  tl.to(carte, {
+  tl.to(cartes[0], {
     y: 0,
-    x: 0,
-    rotation: 0,
-    opacity: 1,
-    duration: 2,
-    ease: "none"
-  });
-
-  // 2. Le premier texte apparaît
-  tl.to(textes[0], {
-    x: 0,
+    x: -95,
+    rotation: -12,
+    scale: 1,
     opacity: 1,
     duration: 1,
     ease: "none"
   });
 
-  // 3. Le deuxième texte apparaît
-  tl.to(textes[1], {
+  tl.to(cartes[1], {
+    y: -8,
     x: 0,
+    rotation: 2,
+    scale: 1,
     opacity: 1,
     duration: 1,
     ease: "none"
+  }, "<");
+
+  tl.to(cartes[2], {
+    y: 6,
+    x: 95,
+    rotation: 12,
+    scale: 1,
+    opacity: 1,
+    duration: 1,
+    ease: "none"
+  }, "<");
+
+  textes.forEach(texte => {
+    tl.to(texte, {
+      x: 0,
+      opacity: 1,
+      duration: 0.9,
+      ease: "none"
+    });
   });
 
-
-
+  tl.to({}, {
+    duration: 1.6
+  });
 }
 
 

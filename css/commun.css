@@ -11,14 +11,88 @@
     src: url('../assets/fonts/Pretendo.ttf') format('truetype');
 }
 
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+[v-cloak] {
+    display: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 body {
     margin: 0;
+    overflow-x: clip;
     background-color: black;
     color: white;
     font-family: 'HelveticaNeue', sans-serif;
 }
 
+.chapitre {
+    min-height: 100vh;
+}
+
 h1,
 h2 {
-    font-family: 'Pretendo';
+    font-family: 'Oxanium', sans-serif;
+    font-weight: 700;
+}
+
+.navigation {
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+    z-index: 1000;
+    width: 185px;
+    padding: 0.75rem;
+    border-top: 4px solid #e60012;
+    border-radius: 10px;
+    background-color: #f7f7f7;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+.navigation ol {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.4rem;
+    margin: 0.6rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.navigation a {
+    display: grid;
+    width: 1.65rem;
+    height: 1.65rem;
+    place-items: center;
+    margin: auto;
+    border: 1px solid #c8c8c8;
+    border-radius: 50%;
+    color: #333333;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.navigation a:hover,
+.navigation a.actif {
+    border-color: #e60012;
+    background-color: #e60012;
+    color: white;
+}
+
+@media (max-width: 500px) {
+    .navigation {
+        bottom: 0.6rem;
+        right: 0.6rem;
+        width: 165px;
+        padding: 0.6rem;
+    }
 }

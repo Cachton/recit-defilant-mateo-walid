@@ -14,18 +14,16 @@ import * as ch08 from "./chapitres/ch-08.js";
 
 const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08];
 
-// Une section par chapitre : le texte (commun à tous),
-// puis le média, créé par le module du chapitre
 function createChapter(chapter, chapterModule) {
   const paragraphs = chapter.texte.map(texte => `<p>${texte}</p>`).join("");
-  // ... les paragraphes (voir « Du JSON aux chapitres », étape 3)
+  const number = String(chapter.numero).padStart(2, "0");
 
   return `
-    <section class="chapitre" id="${chapter.id}">
-      <h2>${chapter.titre}</h2>
+    <div class="chapitre-inner">
+      <h2>${number} - ${chapter.titre}</h2>
       ${paragraphs}
       ${chapterModule.createMedia(chapter)}
-    </section>
+    </div>
   `;
 }
 
@@ -35,20 +33,16 @@ async function loadChapters() {
 }
 async function init() {
 
-  // 1. Charger les chapitres (voir « Du JSON aux chapitres »)
   const chapters = await loadChapters();
+  chapters.forEach((chapter, index) => {
+    const section = document.getElementById(chapter.id);
+    if (!section) {
+      return;
+    }
 
-  /*
-  
-    // 2. Le HTML de chaque chapitre, avec le module du même rang
-    const recit = document.querySelector("#recit");
-    recit.innerHTML = chapters
-      .map((chapter, index) => createChapter(chapter, chapterModules[index]))
-      .join("");
-  
-  */
+    section.innerHTML = createChapter(chapter, chapterModules[index]);
+  });
 
-  // 3. Puis, chaque chapitre anime sa propre section
   chapters.forEach((chapter, index) => {
     const section = document.getElementById(chapter.id);
     chapterModules[index].animate(section, chapter);

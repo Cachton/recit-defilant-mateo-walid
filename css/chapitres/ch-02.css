@@ -1,5 +1,10 @@
 /* Chapitre 2 : Mateo */
 #ch02 {
+    display: flow-root;
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    background-color: #9a4d28;
     padding-top: 40vw;
     padding-left: 7vw;
     padding-right: 7vw;
@@ -23,6 +28,7 @@
     margin-bottom: 50vh;
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
 }
 
 #image_course_lapins {
@@ -37,6 +43,7 @@
     margin-bottom: 50vh;
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
 }
 
 #image_ultrahand {
@@ -61,7 +68,7 @@
     max-width: 65%;
 }
 
-p {
+#ch02 p {
     max-width: 60%;
     align-self: center;
     padding-left: 100px;
