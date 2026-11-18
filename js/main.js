@@ -36,7 +36,7 @@ async function init() {
   const chapters = await loadChapters();
   chapters.forEach((chapter, index) => {
     const section = document.getElementById(chapter.id);
-    if (!section) {
+    if (!section || section.innerHTML.trim() !== "") {
       return;
     }
 
