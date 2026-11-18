@@ -12,15 +12,15 @@
 }
 
 #para01 {
-    margin-top: 50vh;
-    margin-bottom: 50vh;
+    margin-top: 30vh;
+    margin-bottom: 30vh;
     display: flex;
     justify-content: center;
 }
 
 #para02 {
-    margin-top: 50vh;
-    margin-bottom: 50vh;
+    margin-top: 30vh;
+    margin-bottom: 30vh;
     display: flex;
     flex-direction: row;
 }
@@ -34,14 +34,14 @@
 
 #para03 {
     margin-top: 10vh;
-    margin-bottom: 50vh;
+    margin-bottom: 30vh;
     display: flex;
     flex-direction: row;
 }
 
 #image_ultrahand {
-    margin-top: 50vh;
-    margin-bottom: 50vh;
+    margin-top: 30vh;
+    margin-bottom: 30vh;
     display: flex;
     flex-direction: row;
 }

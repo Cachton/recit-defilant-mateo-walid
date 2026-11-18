@@ -32,7 +32,9 @@
   max-width: 50%;
 }
 
-
+.image_nes {
+  display: none;
+}
 
 #para06 {
   margin-top: 50vh;

@@ -7,4 +7,64 @@ export function createMedia(chapter) {
 export function animate(section, chapter) {
     // Animations du chapitre 5
     // section.querySelector(".jouer-partout")
+    gsap.fromTo("#p_ch05_1", {
+        x: 100,
+        opacity: 0,
+        filter: "blur(10px)",
+    },
+        {
+            x: 0,
+            opacity: 1,
+            duration: 1,
+            filter: "blur(0px)",
+            scrollTrigger: {
+                trigger: "#p_ch05_1",
+                start: "top 70%",
+                end: "bottom 30%",
+                toggleActions:
+                    "play reverse play reverse",
+            },
+        }
+    );
+
+    gsap.fromTo("#p_ch05_2", {
+        x: 100,
+        opacity: 0,
+        filter: "blur(10px)",
+    },
+        {
+            x: 0,
+            opacity: 1,
+            duration: 1,
+            filter: "blur(0px)",
+            scrollTrigger: {
+                trigger: "#p_ch05_2",
+                start: "top 70%",
+                end: "bottom 30%",
+                markers: true,
+                toggleActions:
+                    "play reverse play reverse",
+            },
+        }
+    );
+
+    gsap.fromTo("#p_ch05_3", {
+        x: 100,
+        opacity: 0,
+        filter: "blur(10px)",
+    },
+        {
+            x: 0,
+            opacity: 1,
+            duration: 1,
+            filter: "blur(0px)",
+            scrollTrigger: {
+                trigger: "#p_ch05_3",
+                start: "top 70%",
+                end: "bottom 30%",
+                toggleActions:
+                    "play reverse play reverse",
+            },
+        }
+    );
 }

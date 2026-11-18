@@ -57,8 +57,7 @@ export function animate(section, chapter) {
             filter: "blur(0px)",
             scrollTrigger: {
                 trigger: ".parach04p2",
-                start: "top 55%",
-                markers: true,
+                start: "top 70%",
                 toggleActions:
                     "play reverse play reverse",
             },

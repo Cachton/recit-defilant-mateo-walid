@@ -4,3 +4,29 @@
     display: flex;
     justify-content: center;
 }
+
+.contenu_ch05 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin: 30vw 0 30vw 0;
+}
+
+.image_ch05 {
+    max-width: 35%;
+}
+
+.image_gameboy {
+    max-width: 90%;
+}
+
+.text_ch05 {
+    max-width: 35%;
+    display: flex;
+    flex-direction: column;
+}
+
+.p_ch05 {
+    margin: 10vw 0 10vw 0;
+}
+
