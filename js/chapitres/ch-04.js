@@ -7,7 +7,7 @@ export function createMedia(chapter) {
 export function animate(section, chapter) {
     // Animations du chapitre 4
     // section.querySelector(".naissance-icone")
-    gsap.fromTo(".parach04", {
+    gsap.fromTo(".parach04p1", {
         y: -100,
         opacity: 0,
         filter: "blur(10px)",
@@ -18,7 +18,7 @@ export function animate(section, chapter) {
             duration: 1,
             filter: "blur(0px)",
             scrollTrigger: {
-                trigger: ".parach04",
+                trigger: ".parach04p1",
                 start: "top 55%",
                 toggleActions:
                     "play reverse play reverse",
@@ -39,6 +39,25 @@ export function animate(section, chapter) {
             scrollTrigger: {
                 trigger: "#video_game_store01",
                 start: "top 55%",
+                toggleActions:
+                    "play reverse play reverse",
+            },
+        }
+    );
+
+    gsap.fromTo(".parach04p2", {
+        x: -100,
+        opacity: 0,
+        filter: "blur(10px)",
+    },
+        {
+            x: 0,
+            opacity: 1,
+            duration: 1,
+            filter: "blur(0px)",
+            scrollTrigger: {
+                trigger: ".parach04p2",
+                start: "top 70%",
                 toggleActions:
                     "play reverse play reverse",
             },

@@ -19,8 +19,21 @@
   align-items: center;
 }
 
+.parach04p1 {
+  margin: 5%;
+}
+
+.parach04p2 {
+  margin: 5%;
+  max-width: 50%;
+}
+
 #video_game_store01 {
   max-width: 50%;
+}
+
+.image_nes {
+  display: none;
 }
 
 #para06 {
