@@ -27,12 +27,59 @@ function createChapter(chapter, chapterModule) {
   `;
 }
 
+const TCG_URL = "https://api.tcgdex.net/v2/en/cards";
+
+async function loadTCG() {
+  const response = await fetch(TCG_URL);
+  if (!response.ok) {
+    throw new Error("TCG introuvable (" + response.status + ")");
+  }
+  const data = await response.json();
+  const carte01 = data[3];
+  console.log("carte01:", carte01);
+  return carte01;
+}
+
+function renderTestCardImage(carte) {
+  const ch08 = document.getElementById("ch08");
+  if (!ch08) {
+    console.warn("Section #ch08 introuvable");
+    return;
+  }
+
+  if (!carte || !carte.image) {
+    console.warn("Pas de propriété `image` sur cette carte :", carte);
+    return;
+  }
+
+  const targetContainer =
+    ch08.querySelector("#tcg-ch08") ||
+    ch08.querySelector(".chapitre-inner") ||
+    ch08;
+
+  const imgUrl = `${carte.image}/high.webp`;
+  console.log("Test URL image:", imgUrl);
+
+  const img = document.createElement("img");
+  img.src = imgUrl;
+  img.alt = carte.name || "Carte TCG";
+  img.className = "tcg-card-ch08";
+  img.style.maxWidth = "240px";
+  img.style.height = "auto";
+  img.style.display = "block";
+
+  img.onload = () => console.log("Image chargée avec succès :", imgUrl);
+  img.onerror = () => console.error("Échec du chargement de l'image :", imgUrl);
+
+  targetContainer.replaceChildren(img);
+}
+
 async function loadChapters() {
   const response = await fetch("./data/data.json");
   return await response.json();
 }
-async function init() {
 
+async function init() {
   const chapters = await loadChapters();
   chapters.forEach((chapter, index) => {
     const section = document.getElementById(chapter.id);
@@ -47,6 +94,9 @@ async function init() {
     const section = document.getElementById(chapter.id);
     chapterModules[index].animate(section, chapter);
   });
+
+  const carte01 = await loadTCG();
+  renderTestCardImage(carte01);
 }
 
 init();
