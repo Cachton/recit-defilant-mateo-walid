@@ -8,3 +8,5 @@ export function animate(section, chapter) {
     // Animations du chapitre 8
     // section.querySelector(".heritage-nintendo")
 }
+
+
