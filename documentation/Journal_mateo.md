@@ -17,3 +17,4 @@ https://www.figma.com/board/3r353frwXVCcyOw26jbefr/recit-defilement-mateo-walid?
 4. Je veux intégrer mes spritesheet et m’assurer que c’est la bonne technologie à utiliser pour faire fonctionner mes animations d’image.
 
 5. Je n’ai pas du tout utilisé d’IA.
+
