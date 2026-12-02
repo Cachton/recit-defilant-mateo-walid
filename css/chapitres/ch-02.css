@@ -31,7 +31,7 @@
     flex-wrap: wrap;
 }
 
-#image_course_lapins {
+.img_course {
     width: 25%;
     height: auto;
     display: block;
@@ -46,7 +46,7 @@
     flex-wrap: wrap;
 }
 
-#image_ultrahand {
+.img_ultrahand {
     margin-top: 30vh;
     margin-bottom: 30vh;
     display: flex;

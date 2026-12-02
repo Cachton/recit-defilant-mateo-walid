@@ -15,12 +15,21 @@ import * as ch08 from "./chapitres/ch-08.js";
 const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08];
 
 function createChapter(chapter, chapterModule) {
-  const paragraphs = chapter.texte.map(texte => `<p>${texte}</p>`).join("");
   const number = String(chapter.numero).padStart(2, "0");
+
+  // Skip automatic <p> tags when the chapter module renders its own custom layout
+  const hasCustomLayout =
+    Boolean(chapter.contenu?.titreClasse) ||
+    Boolean(chapter.contenu?.blocs) ||
+    Boolean(chapter.contenu?.wrapperClasse) ||
+    Boolean(chapter.contenu?.slotId);
+
+  const paragraphs = hasCustomLayout
+    ? ""
+    : (chapter.texte || []).map(texte => `<p>${texte}</p>`).join("");
 
   return `
     <div class="chapitre-inner">
-      <h2>${number} - ${chapter.titre}</h2>
       ${paragraphs}
       ${chapterModule.createMedia(chapter)}
     </div>
