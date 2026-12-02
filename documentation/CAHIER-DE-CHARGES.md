@@ -49,7 +49,7 @@ Le récit commence en 1889 avec la fabrication de cartes à jouer japonaises, pu
 | Média animable 1 : [Console(s)] | [Mateo] | Conception 3D et animation par frames |
 | Média animable 2 : [cartes,console,background] | [Walid] | image webp , background et sons animables |
 | Composant Vue : [navigateur de chapitres ou barre de progression] | [À determiner] | |
-| *Fetch* externe et dataviz | [Prénom] | |
+| *Fetch* externe et dataviz | [Mateo] | J'ai fetch une base de données de cartes pokemons et elles s'affichent au bas de ma page |
 | Chargement des chapitres (JSON) | [Mateo] | |
 | Structure commune (HTML, CSS de base, mise en page) | [Ensemble ou Prénom] | |
 

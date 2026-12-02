@@ -5,4 +5,17 @@
   align-items: center;
   justify-content: center;
   background-color: #214d46;
+  flex-direction: column;
 }
+
+.titre_ch08 {
+  font-size: 3.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.p_ch08 {
+  max-width: 80%;
+}
+
+.tcg-card-ch08 {}

@@ -30,14 +30,58 @@ function createChapter(chapter, chapterModule) {
   `;
 }
 
-// Lit le contenu des chapitres depuis data/data.json
+const TCG_URL = "https://api.tcgdex.net/v2/en/cards";
+
+let chiffreAleatoire = (Math.random() * 100);
+console.log(chiffreAleatoire);
+let chiffreAleatoirepret = Math.round(chiffreAleatoire);
+console.log(chiffreAleatoirepret);
+
+//Mes fonctions en lien avec mon API ne voulaient pas fonctionner sur mon "ch-08.js" donc je les ai placés ici -Mateo
+//Fonction qui fetch l'API au complet 
+async function loadTCG() {
+  const response = await fetch(TCG_URL);
+  if (!response.ok) {
+    throw new Error("TCG introuvable (" + response.status + ")");
+  }
+  const data = await response.json();
+  const carte01 = data[chiffreAleatoirepret];
+  console.log(data)
+  return carte01;
+}
+
+//Intégration de la carte dans le chapitre 8
+function renderTestCardImage(carte) {
+  const ch08 = document.getElementById("ch08");
+  if (!ch08) {
+    console.warn("Section #ch08 introuvable");
+    return;
+  }
+
+  const targetContainer =
+    ch08.querySelector("#tcg-ch08") ||
+    ch08.querySelector(".chapitre-inner") ||
+    ch08;
+
+  const imgUrl = `${carte.image}/high.webp`;
+
+  const img = document.createElement("img");
+  img.src = imgUrl;
+  img.alt = carte.name || "Carte TCG";
+  img.className = "tcg-card-ch08";
+  img.style.maxWidth = "240px";
+  img.style.height = "auto";
+  img.style.display = "block";
+
+  targetContainer.replaceChildren(img);
+}
+
 async function loadChapters() {
   const response = await fetch("./data/data.json");
   return await response.json();
 }
-// Fonction principale, en 2 temps : 1) remplir les sections vides avec le contenu du JSON, 2) ensuite lancer les animations de chaque chapitre
-async function init() {
 
+async function init() {
   const chapters = await loadChapters();
   chapters.forEach(chapter => {
     console.log(chapter.numero, chapter.titre);
@@ -58,6 +102,9 @@ async function init() {
     // Lance l'animation GSAP propre à chaque chapitre
     chapterModules[index].animate(section, chapter);
   });
+
+  const carte01 = await loadTCG();
+  renderTestCardImage(carte01);
 }
 
 init();

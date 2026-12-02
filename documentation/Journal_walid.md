@@ -72,7 +72,6 @@ J’ai utilisé l’IA pour générer des images de mon projet en quelque sorte.
 
 
 
-
 # troisième bloc — Bilan de progression
 
 ## Question 1 : Qu’est-ce que j’ai accompli depuis le dernier bloc ?
