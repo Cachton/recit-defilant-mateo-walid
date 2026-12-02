@@ -18,3 +18,15 @@ https://www.figma.com/board/3r353frwXVCcyOw26jbefr/recit-defilement-mateo-walid?
 
 5. Je n’ai pas du tout utilisé d’IA.
 
+## Questions bloc 4
+
+1. Depuis le dernier bloc, j'ai ajouté l'api pokemon tcg et j'ai transféré mes données sur le fichier JSON
+
+2. J’ai eu de la difficultée à comprendre comment structurer le json puisque mon coéquipier en avait déja fait et qu'au final il s'agissait de la première fois que j'en fesais cette session puisuqe le projet portfolio était sur Airtable. J'ai fouillé sur interrnet comment faire fonctionner un json et le lier à mon code mais Pablo m'as aidé à rectifier le tir avec une manière bien plus simple que celle que j'ai trouvée en ligne.
+
+3. Les APIs sont drôlement difficile à trouver malgrés la quantitée disponible en ligne. Certaines ne fonctionnent simplement pas.
+
+4. Réparer certaines animations, embélir la page visuellement. Je ne suis pas très fier de ce que mes chapitres ont l'air comparé à des projets de mes pairs.
+
+5. Je n’ai pas du tout utilisé d’IA.
+
