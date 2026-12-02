@@ -5,6 +5,7 @@
     background: radial-gradient(circle at center, #ff2a2a 0%, #e60012 34%, #9f0010 62%, #2a0003 100%);
 }
 
+/* Centre le contenu du chapitre et adapte sa largeur à l'écran. */
 #ch07 .chapitre-inner {
     position: relative;
     min-height: 100vh;
@@ -13,10 +14,12 @@
     padding-top: 7vh;
 }
 
+/* Cache le paragraphe original pour éviter d'afficher le texte deux fois. */
 #ch07 .chapitre-inner>p {
     display: none;
 }
 
+/* Centre le titre et adapte sa taille selon la largeur de l'écran. */
 #ch07 h2 {
     margin: 0;
     text-align: center;
@@ -25,11 +28,13 @@
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.72);
 }
 
+/* Définition de  la hauteur de la scène des consoles et son espace inférieur.  */
 #ch07 .retro-stage {
     min-height: 100vh;
     padding-bottom: 10vh;
 }
 
+/* Centre le texte horizontalement et verticalement dans la scène. */
 #ch07 .univers-texte-stage {
     min-height: 100vh;
     display: flex;
@@ -37,7 +42,7 @@
     justify-content: center;
     padding: 10vh 0;
 }
-
+/* Organise les consoles dans une grille de six colonnes. */
 #ch07 .retro-consoles-grid {
     position: relative;
     z-index: 2;
@@ -49,16 +54,18 @@
     align-items: end;
 }
 
+/* Centre les consoles et les cache avant leur animation. */
 #ch07 .retro-console {
     text-align: center;
     opacity: 0;
 }
-
+/* Adapte la taille des images et ajoute une ombre aux consoles. */
 #ch07 .retro-console img {
     width: min(100%, 150px);
     filter: drop-shadow(0 7px 11px rgba(0, 0, 0, 0.45));
 }
 
+/* Définit le style du nom et de l'année de chaque console. */
 #ch07 .retro-console .retro-console-legende {
     margin-top: 0.45rem;
     color: #f2f2f2;
@@ -66,7 +73,7 @@
     font-weight: 700;
     letter-spacing: 0.02em;
 }
-
+/* Centre le bloc de texte et le cache avant son animation. */
 #ch07 .univers-texte {
     position: relative;
     margin: 0 auto;
@@ -75,6 +82,7 @@
     z-index: 3;
 }
 
+/* Personnalise l'apparence du paragraphe descriptif. */
 #ch07 .univers-texte p {
     margin: 0;
     padding: 1rem 1.2rem;
