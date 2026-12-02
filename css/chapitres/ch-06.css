@@ -1,4 +1,5 @@
 /* Chapitre 6 : Walid */
+/* Fond du chapitre : dégradé rouge sombre vers le noir */
 #ch06 {
     display: block;
     min-height: 100vh;
@@ -7,6 +8,7 @@
     background: radial-gradient(circle at center, #3f0d08 0%, #1e0605 42%, #050505 72%, #000000 100%);
 }
 
+/* Conteneur interne : centre le contenu et prend toute la hauteur */
 #ch06 .chapitre-inner {
     position: relative;
     min-height: 100vh;
@@ -14,10 +16,12 @@
     margin: 0 auto;
 }
 
+/* Cache les paragraphes générés : le texte est affiché dans les bulles */
 #ch06 .chapitre-inner>p {
     display: none;
 }
 
+/* Titre du chapitre, en haut et centré */
 #ch06 h2 {
     position: absolute;
     top: 8vh;
@@ -30,16 +34,19 @@
     z-index: 3;
 }
 
+/* Scène des consoles : hauteur d'un écran, les consoles sont posées dessus */
 #ch06 .reinventer-jeu {
     position: relative;
     min-height: 100vh;
 }
 
+/* Section Pokémon : hauteur d'un écran, avec de l'espace en haut et en bas */
 #ch06 .pokemon-stage {
     min-height: 100vh;
     padding: 14vh 0 10vh;
 }
 
+/* Titre « 1996 · Pokémon et Nintendo », centré */
 #ch06 .pokemon-stage h3 {
     margin: 0 0 1.4rem;
     text-align: center;
@@ -47,6 +54,7 @@
     color: #f5f5f5;
 }
 
+/* Grille des Pokémon : 3 colonnes, 2 sur téléphone (voir la media query) */
 #ch06 .pokemon-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(120px, 1fr));
@@ -57,6 +65,7 @@
     list-style: none;
 }
 
+/* Style commun des cartes : Pokémon, message de chargement et message d'erreur */
 #ch06 .pokemon-card,
 #ch06 .pokemon-loading,
 #ch06 .pokemon-error {
@@ -72,22 +81,27 @@
     color: #f5f5f5;
 }
 
+/* Image du Pokémon, taille limitée */
 #ch06 .pokemon-card img {
     width: min(95px, 40%);
     height: auto;
 }
 
+/* Nom du Pokémon, en gras, sous l'image */
 #ch06 .pokemon-card span {
     margin-top: 0.45rem;
     font-weight: 700;
 }
 
+/* Animation des cartes au scroll : seulement si le navigateur gère animation-timeline */
 @supports (animation-timeline: view()) {
+    /* Image de départ (invisible, décalée, réduite) puis état final (visible) */
     @keyframes ch06-carte-apparait {
         from { opacity: 0; transform: translateY(40px) scale(0.92); }
         to { opacity: 1; transform: translateY(0) scale(1); }
     }
 
+    /* Lie l'animation à la position de la carte dans l'écran (pilotée par le scroll) */
     #ch06 .pokemon-card {
         animation: ch06-carte-apparait linear both;
         animation-timeline: view();
@@ -95,6 +109,7 @@
     }
 }
 
+/* Encadré du texte Nintendo, avec un filet rouge à gauche */
 #ch06 .pokemon-lien-nintendo {
     width: min(900px, 86vw);
     margin: 0 auto;
@@ -107,6 +122,7 @@
     line-height: 1.65;
 }
 
+/* Consoles (DS et Wii) : posées au centre, superposées, animées par GSAP dans ch-06.js */
 #ch06 .console {
     position: absolute;
     top: 22vh;
@@ -118,10 +134,12 @@
     z-index: 2;
 }
 
+/* La Wii est un peu plus petite que la DS */
 #ch06 .console-wii {
     width: clamp(250px, 34vw, 520px);
 }
 
+/* Conteneur du texte qui apparaît avec les consoles */
 #ch06 .consoles-texte {
     position: absolute;
     top: 31vh;
@@ -131,6 +149,7 @@
     z-index: 4;
 }
 
+/* Bulle de texte : fond sombre, filet rouge à gauche, texte centré */
 #ch06 .consoles-texte p {
     margin: 0;
     padding: 1.1rem 1.3rem;
@@ -145,11 +164,14 @@
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
 }
 
+/* Tablette et téléphone (écran de 760 px ou moins) : tailles et positions réduites */
 @media (max-width: 760px) {
+    /* Titre un peu plus haut */
     #ch06 h2 {
         top: 6vh;
     }
 
+    /* Consoles plus petites et plus hautes */
     #ch06 .console {
         top: 24vh;
         width: clamp(230px, 74vw, 420px);
@@ -159,11 +181,13 @@
         width: clamp(210px, 64vw, 350px);
     }
 
+    /* Texte plus large, placé sous les consoles */
     #ch06 .consoles-texte {
         top: 39vh;
         width: min(86vw, 620px);
     }
 
+    /* Grille sur 2 colonnes au lieu de 3 */
     #ch06 .pokemon-grid {
         grid-template-columns: repeat(2, minmax(110px, 1fr));
     }

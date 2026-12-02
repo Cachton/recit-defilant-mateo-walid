@@ -93,4 +93,36 @@ Ma prochaine étape est de rendre le code plus comprenable et simple sans le cas
 ## Question 5 : Si j’ai utilisé l’IA comme source pour un média, qu’est-ce que j’ai préparé moi-même et qu’est-ce que ça m’a appris ?
 
 ca m'As appris que les images n'Ont pas toutes le droit d'être utiliser par l'IA. Les images de nintendo ont des règles strictes et refussent d'être utiliser dans l'ia.
+
+
+
+
+# quatrième bloc — Bilan de progression
+
+## Question 1 : Qu’est-ce que j’ai accompli depuis le dernier bloc ?
+
+J’ai réussi à intégrer un Api de pokemon à partir du fetch du data.json dans le projet et j'ai réussis à mettre le compososant vue dans le projet. 
+
+## Question 2 : Quelle a été ma principale difficulté et comment l’ai-je surmontée ?
+
+Pouvoir comprendre des notions que je ne connaissais au paravant comme l'api sur vs code et vue.
+
+## Question 3 : Qu’est-ce que j’ai appris que je ne savais pas avant ?
+
+Comme je l'ai dis, prendre les informations du Api avec fetch pour pouvoir faire un menu de sélection de chapitre.
+
+## Question 4 : Quelle est ma prochaine étape concrète ?
+
+Ma prochaine étape est optmiser les chapitres et rendre et simpliciter la strucuture du code.
+
+## Question 5 : Si j’ai utilisé l’IA comme source pour un média, qu’est-ce que j’ai préparé moi-même et qu’est-ce que ça m’a appris ?
+
+J'ai appris que le Ai génère pas exactement ce qu'on lui montre donc ça risque de devnenir complexe pour généré des images propres qu'on veut lui demandé de couper et les mettre en png.
   
+
+
+
+
+
+
+
