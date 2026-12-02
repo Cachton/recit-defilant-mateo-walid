@@ -1,6 +1,7 @@
 export function createMedia(chapter) {
+    // Parcourt les consoles du chapitre 7 du JSON et génère leur HTML
+    // avec leur image, leur nom et leur année de sortie.
     const consoles = chapter.contenu?.consoles || [];
-
     const consolesMarkup = consoles.map((consoleItem, index) => `
         <div class="retro-console" data-console-index="${index}">
             <img src="./assets/images/walid/${consoleItem.file}" alt="${consoleItem.name}">
@@ -8,10 +9,13 @@ export function createMedia(chapter) {
         </div>
     `).join("");
 
+    // récupère le texte descriptif du chapitre dans le Json et le joint en une seule texte.
     const descriptionText = chapter.texte.join(" ");
 
+    // Construit le HTML du chapitre avec deux scènes :
+    // une pour les consoles et une pour le texte descriptif.
     return `
-        <div class="univers-nintendo">
+        <div class="univers-nintendo"> 
             <div class="retro-stage">
                 <div class="retro-consoles-grid">
                     ${consolesMarkup}
@@ -26,6 +30,7 @@ export function createMedia(chapter) {
     `;
 }
 
+// Sélectionne les éléments HTML du chapitre pour les animations GSAP.
 export function animate(section, chapter) {
     const retroStage = section.querySelector(".retro-stage");
     const texteStage = section.querySelector(".univers-texte-stage");
@@ -37,6 +42,7 @@ export function animate(section, chapter) {
         return;
     }
 
+    // Inverse l'ordre des consoles pour leur animation d'entrée.
     const orderedForIntro = [...consoles].reverse();
 
     const consolesTl = gsap.timeline({
@@ -45,15 +51,14 @@ export function animate(section, chapter) {
             start: "top top",
             end: "+=3200",
             scrub: 1.15,
-            pin: retroStage,
-            invalidateOnRefresh: true,
+            pin: true,
             markers: false
         }
     });
 
     consolesTl.fromTo(orderedForIntro,
         {
-            x: () => -window.innerWidth * 1.2,
+            x: -2000,
             rotation: -220,
             opacity: 0
         },
@@ -62,10 +67,11 @@ export function animate(section, chapter) {
             rotation: 0,
             opacity: 1,
             duration: 0.75,
-            stagger: 0.22
+            stagger: 0.22 //décale l'animation des consoles les unes après les autres
         }
     );
 
+    // Fait remonter légèrement la grille après l'arrivée des consoles.
     consolesTl.to(grid, {
         y: -24,
         duration: 0.5
@@ -77,12 +83,12 @@ export function animate(section, chapter) {
             start: "top top",
             end: "+=1900",
             scrub: 1.1,
-            pin: texteStage,
-            invalidateOnRefresh: true,
+            pin: true,
             markers: false
         }
     });
 
+    // Fait apparaître progressivement le texte depuis la droite.
     texteTl.fromTo(texte,
         {
             opacity: 0,
@@ -94,6 +100,7 @@ export function animate(section, chapter) {
             duration: 0.8
         }
     );
+    // Maintient le texte visible pour laisser le temps de le lire.
 
     texteTl.to(texte, {
         opacity: 1,

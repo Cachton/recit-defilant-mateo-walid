@@ -1,5 +1,6 @@
 // Chapitre 1 : Les origines de Nintendo
 
+// Imports GSAP et ScrollTrigger (animations au scroll)
 import { gsap } from "https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js";
 import { ScrollTrigger } from "https://cdn.jsdelivr.net/npm/gsap@3.12.5/ScrollTrigger.js";
 gsap.registerPlugin(ScrollTrigger);
@@ -7,6 +8,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 
 
+// Crée les 3 cartes Hanafuda affichées à droite du texte
 export function createMedia(chapitre) {
   return `
     <div class="cartes-wrap">
@@ -18,8 +20,10 @@ export function createMedia(chapitre) {
 }
 
 
+// Anime le chapitre au scroll
 export function animate(section, chapitre) {
 
+  // Filet de sécurité : crée les paragraphes si main.js ne l'a pas fait
   if (section.querySelectorAll("p").length === 0) {
     chapitre.texte.forEach(texte => {
       const p = document.createElement("p");
@@ -32,6 +36,7 @@ export function animate(section, chapitre) {
   const titre = section.querySelector("h2");
   const cartes = section.querySelectorAll(".cartes");
 
+  // États de départ : cartes cachées en bas, textes décalés et invisibles
   gsap.set(cartes, {
     y: 190,
     scale: 0.88,
@@ -48,7 +53,7 @@ export function animate(section, chapitre) {
     opacity: 0
   });
 
-  // Timeline avec ScrollTrigger
+  // Timeline liée au scroll : la section reste épinglée pendant 2200 px de défilement
   const tl = gsap.timeline({
     scrollTrigger: {
       trigger: section,
@@ -60,6 +65,7 @@ export function animate(section, chapitre) {
     }
   });
 
+  // 1. Le titre apparaît
   tl.to(titre, {
     y: 0,
     opacity: 1,
@@ -67,6 +73,7 @@ export function animate(section, chapitre) {
     ease: "none"
   });
 
+  // 2. Les cartes s'éventaillent (gauche, centre, droite ; "<" = en même temps)
   tl.to(cartes[0], {
     y: 0,
     x: -95,
@@ -97,6 +104,7 @@ export function animate(section, chapitre) {
     ease: "none"
   }, "<");
 
+  // 3. Les paragraphes arrivent un par un
   textes.forEach(texte => {
     tl.to(texte, {
       x: 0,
@@ -106,6 +114,7 @@ export function animate(section, chapitre) {
     });
   });
 
+  // 4. Pause finale avant de quitter le chapitre
   tl.to({}, {
     duration: 1.6
   });
