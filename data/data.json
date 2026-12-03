@@ -1,3 +1,4 @@
+
 [
     {
         "_commentaire": "CHAPITRE 1 - Les origines de Nintendo",
@@ -15,39 +16,23 @@
             "image": "assets/images/walid/Boîte_Hanafuda.webp"
         }
     },
+
+
+
     {
         "id": "ch02",
         "numero": 2,
         "titre": "À la recherche de nouvelles idées",
         "responsable": "Mateo",
         "texte": [
-            "Avant de trouver leur place dans l’industrie du jeu vidéo, Nintendo est passé par une quantité impressionnante de jouets et gadgets pour enfants de tous genres. En 1964, la compagnie crée une branche de recherche et développement.",
-            "Le premier produit créé par Nintendo s'appelait “La course de lapins” et a connu plusieurs versions toutes légèrement plus avancées les unes que les autres. Il s’agissait d’une course de billes à quatres voies qui ont commencé par être très simple et qui s’est complexifié avec les différentes versions qui ont suivi.",
-            "En 1966 Nintendo publiait le “Ultra Hand”, un jouet qui permettait à la compagnie de faire sa place dans le milieu du jouet pour enfant. Supernament, le jouet a été conçu par Gunpei Yokoi, un machiniste qui était employé pour surveiller le bon fonctionnement des imprimantes de cartes Hanafuda. Le jouet est une simple pince rétractable qui permet d’attraper des objets de loin.",
-            "Plus tard la même année, un nouveau jouet de la part de Nintendo est disponible. Le “Home bowling” est un simple jouet de trois pieds qui permet aux utilisateurs de jouer une partie de bowling miniature en utilisant le petit personnage afin de faire tomber les quilles miniatures."
+            "Premier paragraphe...",
+            "Deuxième paragraphe..."
         ],
-        "contenu": {
-            "titreClasse": "titre_ch02",
-            "paragrapheClasse": "parach02",
-            "blocs": [
-                {
-                    "type": "image",
-                    "src": "./assets/images/mateo/rabit_racing.jpg",
-                    "alt": "image_course_lapins"
-                },
-                {
-                    "type": "image",
-                    "src": "./assets/images/mateo/ultrahand_image.jpg",
-                    "alt": "image_ultrahand"
-                },
-                {
-                    "type": "image",
-                    "src": "./assets/images/mateo/nintendo_home_bowling.JPG",
-                    "alt": "image home bowling"
-                }
-            ]
-        }
+        "contenu": {}
     },
+
+
+
     {
         "_commentaire": "CHAPITRE 3 - L'arrivée dans le jeu vidéo",
         "id": "ch03",
@@ -100,71 +85,39 @@
             ]
         }
     },
+
+
+
+
+
     {
         "id": "ch04",
         "numero": 4,
         "titre": "La naissance d'une icône",
         "responsable": "Mateo",
         "texte": [
-            "Dans les années 80, la troisième génération de consoles de maison de jeux vidéo a commencé. Sega crée sa propre console la “Sega Master System” et Nintendo se doit de suivre grâce à une console de leur part. Un concepteur-ingénieur chez Nintendo avait comme mission de créer une console qui pouvait être non dispendieuse qui pouvait tenir des jeux d’arcade dans des petites cartouches qui pourront être vendues séparément de la console.",
-            "Le 15 juillet 1983 au Japon, La Famicom était officiellement en vente. Une console de jeu qui remplissait tous les critères demandés. Il s’agissait d’une console dont l’amérique du nord ne pouvait uniquement se procurer trois ans plus tard en 86 après plusieurs tests de marché l’année plus tôt. Pour le marché américain, Nintendo renommait la console “Nintendo Entertainment System”."
+            "Premier paragraphe...",
+            "Deuxième paragraphe..."
         ],
-        "contenu": {
-            "titreClasse": "titre_ch04",
-            "blocs": [
-                {
-                    "id": "para05",
-                    "classe": "",
-                    "texteClasse": "parach04p1",
-                    "image": {
-                        "id": "video_game_store01",
-                        "classe": "",
-                        "src": "./assets/images/mateo/video_game_store01.jpeg",
-                        "alt": "image_video_game_store"
-                    }
-                },
-                {
-                    "id": "para06",
-                    "classe": "para06",
-                    "texteClasse": "parach04p2",
-                    "image": {
-                        "id": "",
-                        "classe": "image_nes",
-                        "src": "./assets/images/mateo/sprite_sheet_nes.png",
-                        "alt": "nes spritesheet"
-                    }
-                }
-            ]
-        }
+        "contenu": {}
     },
+
+
+
     {
         "id": "ch05",
         "numero": 5,
         "titre": "Jouer partout",
         "responsable": "Mateo",
         "texte": [
-            "Vers la fin des années 80, les géants du jeu vidéo se tournent vers une nouvelle idée. La console de poche. La console qu’on peut tenir dans sa main et apporter partout. Nintendo comprend donc qu’il faut qu’ils s’y mettent aussi.",
-            "En avril 89 au japon, paraît la nouvelle console conçue de la part de Nintendo, La Game Boy. Elle n’était pas la première portable de chez Nintendo mais elle était la plus fracassante. Avec son concept similaire à celui de la NES, la Game Boy est conçue avec les cassettes de ROM en tête. De petites cassettes qui rendaient les jeux interchangeables facilement.",
-            "Cette nouvelle technologie était un bond de l’avant pour Nintendo qui cherchait à améliorer ses consoles portables déjà existantes. La console a été conçue par l’équipe à l’origine de Mario et Donkey Kong. À ce point dans leur histoire, Nintendo était séparé en équipes qui travaillaient tous sur des projets différents. L’équipe rivale, “Nintendo Research and development 2”, venait de concevoir la Family Computer (la NES) donc “Nintendo Research and development 1” se devait de riposter avec des avancements tout aussi impressionnants."
+            "Premier paragraphe...",
+            "Deuxième paragraphe..."
         ],
-        "contenu": {
-            "titreClasse": "titre_ch05",
-            "wrapperClasse": "contenu_ch05",
-            "imageWrapperClasse": "image_ch05",
-            "textWrapperClasse": "text_ch05",
-            "paragrapheClasse": "p_ch05",
-            "paragrapheIds": [
-                "p_ch05_1",
-                "p_ch05_2",
-                "p_ch05_3"
-            ],
-            "image": {
-                "classe": "image_gameboy",
-                "src": "./assets/images/mateo/game_boy_image.png",
-                "alt": "image_gameboy"
-            }
-        }
+        "contenu": {}
     },
+
+
+
     {
         "id": "ch06",
         "numero": 6,
@@ -190,6 +143,7 @@
             "pokemonTexte": "En 1996, Pokémon Rouge et Vert sortent d'abord au Japon sur Game Boy. Le phénomène s'étend rapidement et devient l'une des franchises les plus fortes de Nintendo."
         }
     },
+
     {
         "id": "ch07",
         "numero": 7,
@@ -201,77 +155,32 @@
         ],
         "contenu": {
             "consoles": [
-                {
-                    "name": "NES",
-                    "year": "1983",
-                    "file": "1nes.png"
-                },
-                {
-                    "name": "Super NES",
-                    "year": "1990",
-                    "file": "2super_nes.png"
-                },
-                {
-                    "name": "Nintendo 64",
-                    "year": "1996",
-                    "file": "3nintendo64.png"
-                },
-                {
-                    "name": "Game Boy",
-                    "year": "1989",
-                    "file": "4gameboy.png"
-                },
-                {
-                    "name": "Game Boy Advance",
-                    "year": "2001",
-                    "file": "5gameboyadvance.png"
-                },
-                {
-                    "name": "GameCube",
-                    "year": "2001",
-                    "file": "6gamecube.png"
-                },
-                {
-                    "name": "Nintendo DS",
-                    "year": "2004",
-                    "file": "7nintendods.png"
-                },
-                {
-                    "name": "Wii",
-                    "year": "2006",
-                    "file": "8wii.png"
-                },
-                {
-                    "name": "Wii U",
-                    "year": "2012",
-                    "file": "9wii_u.png"
-                },
-                {
-                    "name": "Nintendo Switch",
-                    "year": "2017",
-                    "file": "10nintendoswitch.png"
-                },
-                {
-                    "name": "Switch 2",
-                    "year": "2025",
-                    "file": "11switch2.png"
-                }
+                { "name": "NES", "year": "1983", "file": "1nes.png" },
+                { "name": "Super NES", "year": "1990", "file": "2super_nes.png" },
+                { "name": "Nintendo 64", "year": "1996", "file": "3nintendo64.png" },
+                { "name": "Game Boy", "year": "1989", "file": "4gameboy.png" },
+                { "name": "Game Boy Advance", "year": "2001", "file": "5gameboyadvance.png" },
+                { "name": "GameCube", "year": "2001", "file": "6gamecube.png" },
+                { "name": "Nintendo DS", "year": "2004", "file": "7nintendods.png" },
+                { "name": "Wii", "year": "2006", "file": "8wii.png" },
+                { "name": "Wii U", "year": "2012", "file": "9wii_u.png" },
+                { "name": "Nintendo Switch", "year": "2017", "file": "10nintendoswitch.png" },
+                { "name": "Switch 2", "year": "2025", "file": "11switch2.png" }
             ]
         }
     },
+
+
+
     {
         "id": "ch08",
         "numero": 8,
         "titre": "L'héritage de Nintendo",
         "responsable": "Mateo",
         "texte": [
-            "Nintendo détient plusieurs franchises qui durent depuis leurs tout débuts. Ces franchises sont le cœur et l'identité de ce que Nintendo est depuis le début. Par contre il est indubitable que depuis 1996, la franchise la plus active à ce jour est définitivement Pokémon. Cette franchise crée des pokémons depuis maintenant 30 ans. De plus, la franchise a créé une série de cartes encore très populaires de nos jours.",
-            "La boite au dessus vous permettre de voir une carte différente à chaque chargement de la page."
+            "Premier paragraphe...",
+            "Deuxième paragraphe..."
         ],
-        "contenu": {
-            "titreClasse": "titre_ch08",
-            "paragrapheClasse": "p_ch08",
-            "slotId": "tcg-ch08"
-        }
+        "contenu": {}
     }
 ]
