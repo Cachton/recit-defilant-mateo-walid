@@ -3,7 +3,28 @@
 gsap.registerPlugin(ScrollTrigger)
 
 export function createMedia(chapter) {
-    return `<div class="recherche-de-nouvelles-idees"></div>`;
+    return `
+        <h2 class="${chapter.contenu.titreClasse}">${chapter.titre}</h2>
+
+        <div class="para" id="para01">
+            <p class="${chapter.contenu.paragrapheClasse}">${chapter.texte[0]}</p>
+        </div>
+
+        <div class="para" id="para02">
+            <p class="${chapter.contenu.paragrapheClasse}">${chapter.texte[1]}</p>
+            <img class="${chapter.contenu.blocs[0].class}" src="${chapter.contenu.blocs[0].src}" alt="${chapter.contenu.blocs[0].alt}">
+        </div>
+
+        <div class="para" id="para03">
+            <p class="${chapter.contenu.paragrapheClasse}">${chapter.texte[2]}</p>
+            <img class="img_ultrahand" src="${chapter.contenu.blocs[1].src}" alt="${chapter.contenu.blocs[1].alt}">
+        </div>
+
+        <div class="para" id="para04">
+            <p class="${chapter.contenu.paragrapheClasse}">${chapter.texte[3]}</p>
+            <img id="image_home_bowling" src="${chapter.contenu.blocs[2].src}" alt="${chapter.contenu.blocs[2].alt}">
+        </div>
+    `;
 }
 
 export function animate(section, chapter) {

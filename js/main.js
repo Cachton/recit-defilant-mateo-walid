@@ -33,9 +33,7 @@ function createChapter(chapter, chapterModule) {
 const TCG_URL = "https://api.tcgdex.net/v2/en/cards";
 
 let chiffreAleatoire = (Math.random() * 100);
-console.log(chiffreAleatoire);
 let chiffreAleatoirepret = Math.round(chiffreAleatoire);
-console.log(chiffreAleatoirepret);
 
 //Mes fonctions en lien avec mon API ne voulaient pas fonctionner sur mon "ch-08.js" donc je les ai placés ici -Mateo
 //Fonction qui fetch l'API au complet 
@@ -46,7 +44,6 @@ async function loadTCG() {
   }
   const data = await response.json();
   const carte01 = data[chiffreAleatoirepret];
-  console.log(data)
   return carte01;
 }
 
@@ -84,7 +81,7 @@ async function loadChapters() {
 async function init() {
   const chapters = await loadChapters();
   chapters.forEach(chapter => {
-    console.log(chapter.numero, chapter.titre);
+    // console.log(chapter.numero, chapter.titre);
   });
 
   chapters.forEach((chapter, index) => {

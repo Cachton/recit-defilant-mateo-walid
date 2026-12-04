@@ -31,7 +31,7 @@
     flex-wrap: wrap;
 }
 
-#image_course_lapins {
+.image_course_lapins {
     width: 25%;
     height: auto;
     display: block;
