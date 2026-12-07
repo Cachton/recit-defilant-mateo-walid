@@ -63,6 +63,8 @@ export function animate(section, chapter) {
         return;
     }
 
+    const mm = gsap.matchMedia();
+    mm.add("(prefers-reduced-motion: no-preference)", () => {
     // ANIMATION 1 : consoles et texte (scène épinglée pendant 3000 px de scroll)
     const tl = gsap.timeline({
         scrollTrigger: {
@@ -115,6 +117,7 @@ export function animate(section, chapter) {
     // Étape g : pause (rien ne bouge) avant la section Pokémon
     tl.to({}, {
         duration: 1.8
+    });
     });
 
     // 3. Chargement des Pokémon depuis PokéAPI (une seule fois)
@@ -208,6 +211,7 @@ export function animate(section, chapter) {
         0
     );
 
+    mm.add("(prefers-reduced-motion: no-preference)", () => {
     // ANIMATION 2 : section Pokémon (épinglée pendant 2200 px de scroll)
     const pokemonTl = gsap.timeline({
         scrollTrigger: {
@@ -244,5 +248,6 @@ export function animate(section, chapter) {
     // Étape 4 : pause finale (rien ne bouge)
     pokemonTl.to({}, {
         duration: 1.5
+    });
     });
 }

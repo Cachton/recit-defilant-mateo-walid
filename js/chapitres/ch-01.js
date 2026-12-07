@@ -36,6 +36,18 @@ export function animate(section, chapitre) {
   const titre = section.querySelector("h2");
   const cartes = section.querySelectorAll(".cartes");
 
+  //Vérifie la préférence de mouvement réduit de l'utilisateur et applique les animations en conséquence.
+  const mm = gsap.matchMedia();
+
+  // Mouvement réduit : place les cartes en éventail immédiatement, sans animation.
+  mm.add("(prefers-reduced-motion: reduce)", () => {
+    gsap.set(cartes[0], { x: -95, rotation: -12 });
+    gsap.set(cartes[1], { y: -8, rotation: 2 });
+    gsap.set(cartes[2], { x: 95, y: 6, rotation: 12 });
+  });
+
+  // Sans préférence de mouvement réduit : lance les animations normales au défilement.
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
   // États de départ : cartes cachées en bas, textes décalés et invisibles
   gsap.set(cartes, {
     y: 190,
@@ -117,6 +129,7 @@ export function animate(section, chapitre) {
   // 4. Pause finale avant de quitter le chapitre
   tl.to({}, {
     duration: 1.6
+  });
   });
 }
 
