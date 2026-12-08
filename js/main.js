@@ -102,6 +102,6 @@ async function init() {
 
   const carte01 = await loadTCG();
   renderTestCardImage(carte01);
+  ScrollTrigger.refresh();
 }
-
 init();
