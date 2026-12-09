@@ -30,7 +30,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background-image: url("../../assets/images/walid/Cadre_arcade_v2.png");
+    background-image: url("../../assets/images/walid/Cadre_arcade_v2.webp");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
@@ -190,5 +190,22 @@
     width: clamp(120px, 30vw, 180px);
     right: 18%;
     bottom: 5%;
+  }
+}
+
+@media (max-width: 900px) {
+  #ch03 .arcade-scene {
+    padding: 7rem 0 2rem;
+  }
+
+  #ch03 .arcade-bulle {
+    position: relative;
+    top: auto;
+    left: auto;
+    margin: 0 0 1rem 6%;
+  }
+
+  #ch03 .arcade-section > h2 {
+    top: 1.5rem;
   }
 }

@@ -17,8 +17,8 @@
   <nav id="navigation" class="navigation" aria-label="Navigation du récit" v-cloak>
     <ol>
       <li v-for="(chapter, index) in chapters" :key="chapter.id">
-        <a :href="`#${chapter.id}`" :class="{ actif: index === activeIndex }">
-          {{ chapter.numero }}
+        <a :href="`#${chapter.id}`" :class="{ actif: index === activeIndex }"> 
+          {{ chapter.numero }}    
         </a>
       </li>
     </ol>
