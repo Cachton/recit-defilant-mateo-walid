@@ -68,7 +68,7 @@
                     "alt": "Donkey Kong dans l'arcade"
                 },
                 "mario": {
-                    "src": "assets/images/walid/mario2.png",
+                    "src": "assets/images/walid/mario2.webp",
                     "alt": "Mario dans l'arcade"
                 }
             },
@@ -140,7 +140,7 @@
                 },
                 {
                     "classe": "console-wii",
-                    "src": "assets/images/walid/wii.png",
+                    "src": "assets/images/walid/wii.webp",
                     "alt": "Nintendo Wii"
                 }
             ],
@@ -161,57 +161,57 @@
                 {
                     "name": "NES",
                     "year": "1983",
-                    "file": "1nes.png"
+                    "file": "1nes.webp"
                 },
                 {
                     "name": "Super NES",
                     "year": "1990",
-                    "file": "2super_nes.png"
+                    "file": "2super_nes.webp"
                 },
                 {
                     "name": "Nintendo 64",
                     "year": "1996",
-                    "file": "3nintendo64.png"
+                    "file": "3nintendo64.webp"
                 },
                 {
                     "name": "Game Boy",
                     "year": "1989",
-                    "file": "4gameboy.png"
+                    "file": "4gameboy.webp"
                 },
                 {
                     "name": "Game Boy Advance",
                     "year": "2001",
-                    "file": "5gameboyadvance.png"
+                    "file": "5gameboyadvance.webp"
                 },
                 {
                     "name": "GameCube",
                     "year": "2001",
-                    "file": "6gamecube.png"
+                    "file": "6gamecube.webp"
                 },
                 {
                     "name": "Nintendo DS",
                     "year": "2004",
-                    "file": "7nintendods.png"
+                    "file": "7nintendods.webp"
                 },
                 {
                     "name": "Wii",
                     "year": "2006",
-                    "file": "8wii.png"
+                    "file": "8wii.webp"
                 },
                 {
                     "name": "Wii U",
                     "year": "2012",
-                    "file": "9wii_u.png"
+                    "file": "9wii_u.webp"
                 },
                 {
                     "name": "Nintendo Switch",
                     "year": "2017",
-                    "file": "10nintendoswitch.png"
+                    "file": "10nintendoswitch.webp"
                 },
                 {
                     "name": "Switch 2",
                     "year": "2025",
-                    "file": "11switch2.png"
+                    "file": "11switch2.webp"
                 }
             ]
         }
