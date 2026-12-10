@@ -9,8 +9,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/chapitres/ch-01.css">
-  <link rel="stylesheet" href="css/chapitres/ch-03.css">
 </head>
 
 <body>
@@ -19,6 +17,8 @@
     <div class="progression__barre"></div>
   </div>
 
+
+  <!-- Navigation à partir de la Liste des chapitres -->
   <nav id="navigation" class="navigation" aria-label="Navigation du récit" v-cloak>
     <ol>
       <li v-for="(chapter, index) in chapters" :key="chapter.id">
@@ -29,6 +29,8 @@
     </ol>
   </nav>
 
+
+  <!-- Contenu principal du récit -->
   <main id="recit">
     <section class="chapitre" id="ch01"></section>
 
