@@ -163,8 +163,18 @@
 
 /* Téléphone : réglages encore plus serrés pour tenir dans l'écran */
 @media (max-width: 620px) {
+  /* La scène occupe exactement l'écran : le décor et les personnages restent alignés quelle que soit la hauteur du téléphone */
   #ch03 .arcade-scene {
-    min-height: 86vh;
+    height: 100vh;
+    height: 100svh;
+    min-height: 0;
+    padding-top: 5.5rem;
+  }
+
+  #ch03 .arcade-bulle p {
+    padding: 0.7rem 0.8rem;
+    font-size: clamp(0.75rem, 3.4vw, 0.9rem);
+    line-height: 1.45;
   }
 
   #ch03 .arcade-bulle {
@@ -181,15 +191,17 @@
     width: min(78vw, 320px);
   }
 
+  /* Personnages recalés sur la partie droite du décor, hors des bulles, comme sur desktop */
   #ch03 .perso-donkey {
-    width: clamp(150px, 35vw, 230px);
+    width: clamp(110px, 35vw, 200px);
     right: 2%;
+    top: 19%;
   }
 
   #ch03 .perso-mario {
-    width: clamp(120px, 30vw, 180px);
-    right: 18%;
-    bottom: 5%;
+    width: clamp(90px, 27vw, 150px);
+    right: 22%;
+    bottom: 11%;
   }
 }
 
