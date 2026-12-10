@@ -1,8 +1,9 @@
 // js/chapitres/ch-03.js
 // Chapitre 3 : responsable, Walid
 
+import { titreChapitre } from "../outils.js";
 
-// Construit le HTML de la scène : logo, décor, bulles et personnages
+// Construit le HTML de la scène : logo, titre, décor, bulles et personnages
 export function createMedia(chapter) {
     // Image du logo Donkey Kong (plans[0] = le logo)
     const logo = chapter.contenu.plans[0].media;
@@ -22,6 +23,7 @@ export function createMedia(chapter) {
             >
         </div>
         <div class="arcade-section">
+            ${titreChapitre(chapter)}
             <div class="arcade-scene" style="background-image: url('${decor}')">
                 <div class="arcade-bulle">
                     <p>${bulleTexte}</p>
@@ -57,11 +59,6 @@ export function animate(section, chapter) {
     // Sécurité : on arrête si un élément de base manque
     if (!logo || !titre || !logoZone) {
         return;
-    }
-
-    // Le titre est déplacé dans la scène pour apparaître par-dessus
-    if (sceneSection && titre.parentElement !== sceneSection) {
-        sceneSection.prepend(titre);
     }
 
     // Mouvement réduit : rien n'est créé, tout reste à son état CSS (visible).

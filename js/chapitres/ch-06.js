@@ -1,7 +1,7 @@
 // js/chapitres/ch-06.js
 // Chapitre 6 : Réinventer le jeu — Walid
 
-import { observerUneFois } from "../outils.js";
+import { observerUneFois, titreChapitre } from "../outils.js";
 
 // 1. createMedia : fabrique le HTML du chapitre 6 (ce qu'on voit)
 export function createMedia(chapter) {
@@ -24,6 +24,7 @@ export function createMedia(chapter) {
     //permet de créer le HTML final du chapitre 6 avec les consoles et la section Pokémon
     //on met les informations des texte et des images dans des balises html.
     return `
+        ${titreChapitre(chapter)}
         <div class="ch06-stages">
             <div class="reinventer-jeu">
                 ${imagesMarkup}

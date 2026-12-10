@@ -3,14 +3,17 @@
 // Imports GSAP et ScrollTrigger (animations au scroll)
 import { gsap } from "https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js";
 import { ScrollTrigger } from "https://cdn.jsdelivr.net/npm/gsap@3.12.5/ScrollTrigger.js";
+import { titreChapitre, paragraphesChapitre } from "../outils.js";
 gsap.registerPlugin(ScrollTrigger);
 
 
 
 
-// Crée les 3 cartes Hanafuda affichées à droite du texte
+// Crée le titre, les paragraphes et les 3 cartes Hanafuda affichées à droite du texte
 export function createMedia(chapitre) {
   return `
+    ${titreChapitre(chapitre)}
+    ${paragraphesChapitre(chapitre)}
     <div class="cartes-wrap">
       <img src="${chapitre.contenu.image}" class="cartes carte-1" alt="Carte Hanafuda 1">
       <img src="${chapitre.contenu.image}" class="cartes carte-2" alt="Carte Hanafuda 2">
@@ -22,15 +25,6 @@ export function createMedia(chapitre) {
 
 // Anime le chapitre au scroll
 export function animate(section, chapitre) {
-
-  // Filet de sécurité : crée les paragraphes si main.js ne l'a pas fait
-  if (section.querySelectorAll("p").length === 0) {
-    chapitre.texte.forEach(texte => {
-      const p = document.createElement("p");
-      p.textContent = texte;
-      section.appendChild(p);
-    });
-  }
 
   const textes = section.querySelectorAll("p");
   const titre = section.querySelector("h2");

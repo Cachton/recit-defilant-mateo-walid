@@ -1,3 +1,5 @@
+import { titreChapitre } from "../outils.js";
+
 export function createMedia(chapter) {
     // Parcourt les consoles du chapitre 7 du JSON et génère leur HTML
     // avec leur image, leur nom et leur année de sortie.
@@ -15,6 +17,7 @@ export function createMedia(chapter) {
     // Construit le HTML du chapitre avec deux scènes :
     // une pour les consoles et une pour le texte descriptif.
     return `
+        ${titreChapitre(chapter)}
         <div class="univers-nintendo"> 
             <div class="retro-stage">
                 <div class="retro-consoles-grid">
