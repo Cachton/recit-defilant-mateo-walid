@@ -45,7 +45,7 @@
 }
 
 .sprite {
-  width: min(45vw, 480px);
+  width: min(45vw, 440px);
   aspect-ratio: 1 / 1;
   overflow: clip;
   flex-shrink: 0;
@@ -53,10 +53,10 @@
 
 .sprite img {
   display: block;
-  width: var(--sheet-width, 800%);
+  width: var(--sheet-width, 1600%);
   max-width: none;
   height: 100%;
-  animation: sprite-frames var(--duration, 0.8s) steps(var(--frames, 8)) infinite;
+  animation: sprite-frames var(--duration, 1.6s) steps(var(--frames, 16)) infinite;
 }
 
 @keyframes sprite-frames {

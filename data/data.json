@@ -103,6 +103,7 @@
         }
     },
     {
+        "_commentaire": "CHAPITRE 4 - La naissance d'une icône",
         "id": "ch04",
         "numero": 4,
         "titre": "La naissance d'une icône",
@@ -124,8 +125,9 @@
                 }
             ],
             "spritesheet": {
+                "class": "sprite_nes",
                 "src": "./assets/images/mateo/sprite_sheet_nes.png",
-                "alt": "spritesheet_nes",
+                "alt": "Animation spritesheet NES",
                 "frames": 16,
                 "fps": 10,
                 "ratio": "1 / 1"
@@ -133,15 +135,28 @@
         }
     },
     {
+        "_commentaire": "CHAPITRE 5 - Jouer partout",
         "id": "ch05",
         "numero": 5,
         "titre": "Jouer partout",
         "responsable": "Mateo",
         "texte": [
-            "Premier paragraphe...",
-            "Deuxième paragraphe..."
+            "Vers la fin des années 80, les géants du jeu vidéo se tournent vers une nouvelle idée. La console de poche. La console qu’on peut tenir dans sa main et apporter partout. Nintendo comprend donc qu’il faut qu’ils s’y mettent aussi.",
+            "En avril 89 au japon, paraît la nouvelle console conçue de la part de Nintendo, La Game Boy. Elle n’était pas la première portable de chez Nintendo mais elle était la plus fracassante. Avec son concept similaire à celui de la NES, la Game Boy est conçue avec les cassettes de ROM en tête. De petites cassettes qui rendaient les jeux interchangeables facilement.",
+            "Cette nouvelle technologie était un bond de l’avant pour Nintendo qui cherchait à améliorer ses consoles portables déjà existantes. La console a été conçue par l’équipe à l’origine de Mario et Donkey Kong. À ce point dans leur histoire, Nintendo était séparé en équipes qui travaillaient tous sur des projets différents. L’équipe rivale, “Nintendo Research and development 2”, venait de concevoir la Family Computer (la NES) donc “Nintendo Research and development 1” se devait de riposter avec des avancements tout aussi impressionnants."
         ],
-        "contenu": {}
+        "contenu": {
+            "titreClasse": "titre_ch05",
+            "paragrapheClasse": "p_ch05",
+            "blocs": [
+                {
+                    "type": "image",
+                    "class": "image_gameboy",
+                    "src": "./assets/images/mateo/game_boy_image.png",
+                    "alt": "image_gameboy"
+                }
+            ]
+        }
     },
     {
         "id": "ch06",

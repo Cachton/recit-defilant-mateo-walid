@@ -1,46 +1,39 @@
 // Chapitre 4 : La naissance d'une icône
 
+gsap.registerPlugin(ScrollTrigger);
+
 export function createMedia(chapter) {
     const bloc = chapter.contenu.blocs[0];
     const sprite = chapter.contenu.spritesheet;
-
-    const spriteHtml = sprite
-        ? (() => {
-            const frames = sprite.frames || 16;
-            const fps = sprite.fps || 10;
-            const duration = frames / fps;
-            const sheetWidth = frames * 100;
-            const ratio = sprite.ratio || "1 / 1";
-
-            return `
-          <div
-            class="sprite ${sprite.class || "sprite_nes"}"
-            style="
-              aspect-ratio: ${ratio};
-              --frames: ${frames};
-              --sheet-width: ${sheetWidth}%;
-              --duration: ${duration}s;
-            "
-          >
-            <img src="${sprite.src}" alt="${sprite.alt || "Spritesheet NES"}">
-          </div>
-        `;
-        })()
-        : "";
+    const frames = sprite.frames || 16;
+    const fps = sprite.fps || 10;
+    const duration = frames / fps;
+    const sheetWidth = frames * 100;
+    const ratio = sprite.ratio || "1 / 1";
 
     return `
-    <h2 class="${chapter.contenu.titreClasse}">${chapter.titre}</h2>
+        <h2 class="${chapter.contenu.titreClasse}">${chapter.titre}</h2>
 
-    <div class="para" id="para05">
-      <img id="${bloc.id || "video_game_store01"}" class="${bloc.class}" src="${bloc.src}" alt="${bloc.alt}">
-      <p class="${chapter.contenu.paragrapheClasse}">${chapter.texte[0]}</p>
-    </div>
+        <div class="para" id="para05">
+            <img id="${bloc.id || "video_game_store01"}" class="${bloc.class}" src="${bloc.src}" alt="${bloc.alt}">
+            <p class="${chapter.contenu.paragrapheClasse}">${chapter.texte[0]}</p>
+        </div>
 
-    <div class="para06">
-      <p class="parach04p2">${chapter.texte[1]}</p>
-      ${spriteHtml}
-    </div>
-  `;
+        <div class="para06">
+            <p class="parach04p2">${chapter.texte[1]}</p>
+            <div
+                class="sprite ${sprite.class || "sprite_nes"}"
+                style="
+                    aspect-ratio: ${ratio};
+                    --frames: ${frames};
+                    --sheet-width: ${sheetWidth}%;
+                    --duration: ${duration}s;
+                "
+            >
+                <img src="${sprite.src}" alt="${sprite.alt || "Spritesheet NES"}">
+            </div>
+        </div>
+    `;
 }
 
 export function animate(section, chapter) {
