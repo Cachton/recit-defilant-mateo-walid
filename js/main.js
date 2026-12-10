@@ -42,11 +42,13 @@ async function loadTCG() {
   if (!response.ok) {
     throw new Error("TCG introuvable (" + response.status + ")");
   }
-  const data = await response.json();
-  const carte01 = data[chiffreAleatoirepret];
-  return carte01;
-}
 
+  const data = await response.json();
+  const cardsWithImage = data.filter((card) => Boolean(card && card.image));
+
+  const randomIndex = Math.floor(Math.random() * cardsWithImage.length);
+  return cardsWithImage[randomIndex];
+}
 //Intégration de la carte dans le chapitre 8
 function renderTestCardImage(carte) {
   const ch08 = document.getElementById("ch08");
@@ -55,22 +57,26 @@ function renderTestCardImage(carte) {
     return;
   }
 
+  if (!carte || !carte.image) {
+    console.warn("Carte TCG sans image :", carte);
+
+    return;
+  }
+
   const targetContainer =
-    ch08.querySelector("#tcg-ch08") ||
+    ch08.querySelector(".cards_ch08") ||
     ch08.querySelector(".chapitre-inner") ||
     ch08;
 
-  const imgUrl = `${carte.image}/high.webp`;
-
   const img = document.createElement("img");
-  img.src = imgUrl;
+  img.src = `${carte.image}/high.webp`;
   img.alt = carte.name || "Carte TCG";
   img.className = "tcg-card-ch08";
   img.style.maxWidth = "240px";
   img.style.height = "auto";
   img.style.display = "block";
 
-  targetContainer.replaceChildren(img);
+  targetContainer.append(img);
 }
 
 async function loadChapters() {

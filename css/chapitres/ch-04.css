@@ -1,6 +1,6 @@
 /* Chapitre 4 : Walid */
 #ch04 {
-  background-color: #263b63;
+  background-color: #000000;
   padding-top: 40vw;
   padding-left: 7vw;
   padding-right: 7vw;
@@ -29,7 +29,7 @@
   max-width: 50%;
 }
 
-#video_game_store01 {
+.image_video_game_store {
   max-width: 50%;
 }
 
@@ -37,9 +37,36 @@
   display: none;
 }
 
-#para06 {
+.para06 {
   margin-top: 50vh;
   margin-bottom: 50vh;
   display: flex;
   justify-content: center;
+}
+
+.sprite {
+  width: min(45vw, 440px);
+  aspect-ratio: 1 / 1;
+  overflow: clip;
+  flex-shrink: 0;
+}
+
+.sprite img {
+  display: block;
+  width: var(--sheet-width, 1600%);
+  max-width: none;
+  height: 100%;
+  animation: sprite-frames var(--duration, 1.6s) steps(var(--frames, 16)) infinite;
+}
+
+@keyframes sprite-frames {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sprite img {
+    animation-play-state: paused;
+  }
 }

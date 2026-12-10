@@ -42,8 +42,6 @@ export function animate(section, chapter) {
             scrollTrigger: {
                 trigger: "#para01",
                 start: "top 65%",
-                toggleActions:
-                    "play reverse play reverse",
             },
         }
     );
@@ -60,8 +58,6 @@ export function animate(section, chapter) {
             scrollTrigger: {
                 trigger: "#para02",
                 start: "top 55%",
-                toggleActions:
-                    "play reverse play reverse",
             },
         }
     );
@@ -78,8 +74,7 @@ export function animate(section, chapter) {
             scrollTrigger: {
                 trigger: "#para03",
                 start: "top 10%",
-                toggleActions:
-                    "play reverse play reverse",
+
             },
         }
     );
@@ -96,8 +91,7 @@ export function animate(section, chapter) {
             scrollTrigger: {
                 trigger: "#para04",
                 start: "top 70%",
-                toggleActions:
-                    "play reverse play reverse",
+
             },
         }
     );

@@ -1,7 +1,22 @@
 // Chapitre 5 : Jouer partout
 
 export function createMedia(chapter) {
-    return `<div class="jouer-partout"></div>`;
+    return `
+        <h2 class="${chapter.contenu.titreClasse}">${chapter.titre}</h2>
+
+        <div class="contenu_ch05">
+
+            <div class="image_ch05">
+                <img class="${chapter.contenu.blocs[0].class}" src="${chapter.contenu.blocs[0].src}" alt="${chapter.contenu.blocs[0].alt}">
+            </div>
+
+            <div class="text_ch05">
+                <p class="${chapter.contenu.paragrapheClasse}" id="p_ch05_1">${chapter.texte[0]}</p>
+                <p class="${chapter.contenu.paragrapheClasse}" id="p_ch05_2">${chapter.texte[1]}</p>
+                <p class="${chapter.contenu.paragrapheClasse}" id="p_ch05_3">${chapter.texte[2]}</p>
+            </div>
+
+        </div>`;
 }
 
 export function animate(section, chapter) {
