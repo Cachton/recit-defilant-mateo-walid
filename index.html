@@ -9,16 +9,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/chapitres/ch-01.css">
-  <link rel="stylesheet" href="css/chapitres/ch-03.css">
 </head>
 
 <body>
   <nav id="navigation" class="navigation" aria-label="Navigation du récit" v-cloak>
     <ol>
       <li v-for="(chapter, index) in chapters" :key="chapter.id">
-        <a :href="`#${chapter.id}`" :class="{ actif: index === activeIndex }"> 
-          {{ chapter.numero }}    
+        <a :href="`#${chapter.id}`" :class="{ actif: index === activeIndex }">
+          {{ chapter.numero }}
         </a>
       </li>
     </ol>
@@ -31,37 +29,7 @@
 
     <section class="chapitre" id="ch03"></section>
 
-    <section class="chapitre" id="ch04">
-      <h2 class="titre_ch04">La naissance d'une icône</h2>
-
-      <div id="para05">
-
-        <img src="./assets/images/mateo/video_game_store01.jpeg" alt="image_video_game_store" id="video_game_store01">
-
-        <p class="parach04p1">
-          Dans les années 80, la troisième génération de consoles de maison de jeux vidéo a commencé. Sega crée sa
-          propre console la “Sega Master System” et Nintendo se doit de suivre grâce à une console de leur part. Un
-          concepteur-ingénieur chez Nintendo avait comme mission de créer une console qui pouvait être non dispendieuse
-          qui pouvait tenir des jeux d’arcade dans des petites cartouches qui pourront être vendues séparément de la
-          console.
-        </p>
-
-      </div>
-
-      <div class="para06">
-
-        <p class="parach04p2">
-          Le 15 juillet 1983 au Japon, La Famicom était officiellement en vente. Une console de jeu qui remplissait tous
-          les critères demandés. Il s’agissait d’une console dont l’amérique du nord ne pouvait uniquement se procurer
-          trois ans plus tard en 86 après plusieurs tests de marché l’année plus tôt. Pour le marché américain, Nintendo
-          renommait la console “Nintendo Entertainment System”.
-        </p>
-
-        <img class="image_nes" src="./assets/images/mateo/sprite_sheet_nes.png" alt="nes spritesheet">
-
-      </div>
-
-    </section>
+    <section class="chapitre" id="ch04"></section>
 
     <section class="chapitre" id="ch05">
       <h2 class="titre_ch05">Jouer partout</h2>

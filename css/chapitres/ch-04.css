@@ -29,7 +29,7 @@
   max-width: 50%;
 }
 
-#video_game_store01 {
+.image_video_game_store {
   max-width: 50%;
 }
 
@@ -37,7 +37,7 @@
   display: none;
 }
 
-#para06 {
+.para06 {
   margin-top: 50vh;
   margin-bottom: 50vh;
   display: flex;
