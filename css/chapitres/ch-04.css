@@ -43,3 +43,30 @@
   display: flex;
   justify-content: center;
 }
+
+.sprite {
+  width: min(45vw, 480px);
+  aspect-ratio: 1 / 1;
+  overflow: clip;
+  flex-shrink: 0;
+}
+
+.sprite img {
+  display: block;
+  width: var(--sheet-width, 800%);
+  max-width: none;
+  height: 100%;
+  animation: sprite-frames var(--duration, 0.8s) steps(var(--frames, 8)) infinite;
+}
+
+@keyframes sprite-frames {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sprite img {
+    animation-play-state: paused;
+  }
+}

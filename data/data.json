@@ -122,7 +122,14 @@
                     "src": "./assets/images/mateo/video_game_store01.jpeg",
                     "alt": "image_video_game_store"
                 }
-            ]
+            ],
+            "spritesheet": {
+                "src": "./assets/images/mateo/sprite_sheet_nes.png",
+                "alt": "spritesheet_nes",
+                "frames": 16,
+                "fps": 10,
+                "ratio": "1 / 1"
+            }
         }
     },
     {
