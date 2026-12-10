@@ -14,6 +14,11 @@
 </head>
 
 <body>
+  <!-- Composant Vue : barre de progression -->
+  <div id="progression" class="progression" aria-hidden="true" v-cloak>
+    <div class="progression__barre"></div>
+  </div>
+
   <nav id="navigation" class="navigation" aria-label="Navigation du récit" v-cloak>
     <ol>
       <li v-for="(chapter, index) in chapters" :key="chapter.id">
@@ -137,6 +142,7 @@
 
   <script type="module" src="js/main.js"></script>
   <script type="module" src="js/navigation.js"></script>
+  <script type="module" src="js/progression.js"></script>
 </body>
 
 </html>
