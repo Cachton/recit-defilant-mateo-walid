@@ -26,6 +26,11 @@ img {
     height: auto;
 }
 
+/** Styles globaux pour le document HTML et le corps de la page */
+html {
+    overflow-x: hidden; /* Empêche le défilement horizontal */
+}
+
 body {
     margin: 0;
     overflow-x: clip;
