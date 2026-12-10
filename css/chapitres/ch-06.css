@@ -34,10 +34,18 @@
     z-index: 3;
 }
 
-/* Scène des consoles : hauteur d'un écran, les consoles sont posées dessus */
+/* Scène des consoles : hauteur d'un écran. La grille centre (horizontalement et verticalement)
+   tout ce qu'elle contient ; les consoles et le texte sont empilés dans la même cellule. */
 #ch06 .reinventer-jeu {
     position: relative;
     min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding-top: 12vh;
+}
+
+#ch06 .reinventer-jeu > * {
+    grid-area: 1 / 1;
 }
 
 /* Section Pokémon : hauteur d'un écran, avec de l'espace en haut et en bas */
@@ -122,30 +130,24 @@
     line-height: 1.65;
 }
 
-/* Consoles (DS et Wii) : posées au centre, superposées, animées par GSAP dans ch-06.js */
+/* Consoles (DS et Wii) : centrées par la grille, animées par GSAP dans ch-06.js */
 #ch06 .console {
-    position: absolute;
-    top: 22vh;
-    left: 50%;
-    transform: translateX(-50%);
-    width: clamp(280px, 46vw, 700px);
+    width: clamp(240px, 70vw, 560px);
+    max-height: 55vh;
+    object-fit: contain;
     height: auto;
-    will-change: transform, opacity;
+    will-change: transform;
     z-index: 2;
 }
 
 /* La Wii est un peu plus petite que la DS */
 #ch06 .console-wii {
-    width: clamp(250px, 34vw, 520px);
+    width: clamp(210px, 58vw, 460px);
 }
 
-/* Conteneur du texte qui apparaît avec les consoles */
+/* Conteneur du texte qui apparaît après les consoles */
 #ch06 .consoles-texte {
-    position: absolute;
-    top: 31vh;
-    left: 50%;
-    width: min(760px, 82vw);
-    transform: translateX(-50%);
+    width: min(760px, 88vw);
     z-index: 4;
 }
 
@@ -158,33 +160,22 @@
     border-radius: 12px;
     background: rgba(8, 8, 8, 0.72);
     color: #f5f5f5;
-    font-size: clamp(1rem, 1.45vw, 1.2rem);
+    font-size: clamp(0.82rem, 1.2vw + 0.55rem, 1.2rem);
     line-height: 1.65;
     text-align: center;
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
 }
 
-/* Tablette et téléphone (écran de 760 px ou moins) : tailles et positions réduites */
+/* Tablette et téléphone (écran de 760 px ou moins) */
 @media (max-width: 760px) {
     /* Titre un peu plus haut */
     #ch06 h2 {
         top: 6vh;
     }
 
-    /* Consoles plus petites et plus hautes */
-    #ch06 .console {
-        top: 24vh;
-        width: clamp(230px, 74vw, 420px);
-    }
-
-    #ch06 .console-wii {
-        width: clamp(210px, 64vw, 350px);
-    }
-
-    /* Texte plus large, placé sous les consoles */
-    #ch06 .consoles-texte {
-        top: 39vh;
-        width: min(86vw, 620px);
+    #ch06 .consoles-texte p {
+        padding: 0.8rem 1rem;
+        line-height: 1.5;
     }
 
     /* Grille sur 2 colonnes au lieu de 3 */
@@ -210,8 +201,6 @@
 
     #ch06 .console,
     #ch06 .consoles-texte {
-        position: static;
-        transform: none;
         max-width: 90%;
     }
 

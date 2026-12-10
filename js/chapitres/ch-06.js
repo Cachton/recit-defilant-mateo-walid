@@ -65,59 +65,32 @@ export function animate(section, chapter) {
 
     const mm = gsap.matchMedia();
     mm.add("(prefers-reduced-motion: no-preference)", () => {
-    // ANIMATION 1 : consoles et texte (scène épinglée pendant 3000 px de scroll)
+    // ANIMATION 1 : scène épinglée. Le CSS centre déjà les consoles et le texte (grille),
+    // donc GSAP n'a besoin d'animer que le déplacement horizontal (en vw = responsive).
     const tl = gsap.timeline({
         scrollTrigger: {
             trigger: scene,
             start: "top top",
             end: "+=3000",
-            scrub: 1.2,
+            scrub: 1,
             pin: scene,
-            markers: false
+            invalidateOnRefresh: true
         }
     });
 
-    // l'étape de départ de la DS et son arrivée de la droite jusqu'au centre
-    tl.fromTo(ds,
-        { x: 1500, opacity: 1, scale: 0.9 },
-        { x: 0, opacity: 1, scale: 1, duration: 1.2 }
-    );
+    // Une console : arrive de la droite, PAUSE au centre, repart vers la gauche
+    const passage = (el) => {
+        tl.fromTo(el, { x: "110vw" }, { x: 0, duration: 1 });
+        tl.to({}, { duration: 1 }); // pause au milieu pour bien voir l'image
+        tl.to(el, { x: "-110vw", duration: 1 });
+    };
 
-    // Étape b : la DS repart vers la gauche
-    tl.to(ds, {
-        x: -1500,
-        opacity: 0.9,
-        duration: 1.1
-    });
+    passage(ds);
+    passage(wii);
 
-    // Étape c : la Wii arrive de la droite jusqu'au centre
-    tl.fromTo(wii,
-        { x: 1500, opacity: 1, scale: 0.88 },
-        { x: 0, opacity: 1, scale: 1, duration: 1.2 }
-    );
-
-    tl.to(wii, {
-        x: -1500,
-        opacity: 0.9,
-        duration: 1.1
-    });
-
-    // Étape e : le texte arrive de la droite
-    tl.fromTo(texte,
-        { x: 520, opacity: 0 },
-        { x: 0, opacity: 1, duration: 1.2 }
-    );
-
-    // Étape f : le texte reste bien visible
-    tl.to(texte, {
-        opacity: 1,
-        duration: 0.8
-    });
-
-    // Étape g : pause (rien ne bouge) avant la section Pokémon
-    tl.to({}, {
-        duration: 1.8
-    });
+    // Le texte apparaît en fondu au centre puis reste affiché
+    tl.fromTo(texte, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 1 });
+    tl.to({}, { duration: 1.5 });
     });
 
     // 3. Chargement des Pokémon depuis PokéAPI (une seule fois)
