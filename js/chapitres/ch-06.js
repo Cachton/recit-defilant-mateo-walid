@@ -63,7 +63,9 @@ export function animate(section, chapter) {
         return;
     }
 
+    // Mouvement réduit : rien n'est créé, tout reste à son état CSS (visible, voir ch-06.css).
     const mm = gsap.matchMedia();
+
     mm.add("(prefers-reduced-motion: no-preference)", () => {
     // ANIMATION 1 : scène épinglée. Le CSS centre déjà les consoles et le texte (grille),
     // donc GSAP n'a besoin d'animer que le déplacement horizontal (en vw = responsive).
@@ -91,9 +93,51 @@ export function animate(section, chapter) {
     // Le texte apparaît en fondu au centre puis reste affiché
     tl.fromTo(texte, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 1 });
     tl.to({}, { duration: 1.5 });
+
+    // ANIMATION 2 : section Pokémon (épinglée pendant 2200 px de scroll)
+    const pokemonTl = gsap.timeline({
+        scrollTrigger: {
+            trigger: pokemonStage,
+            start: "top top",
+            end: "+=2200",
+            scrub: 1.1,
+            pin: pokemonStage,
+            invalidateOnRefresh: true,
+            markers: false
+        }
     });
 
-    // 3. Chargement des Pokémon depuis PokéAPI (une seule fois)
+    // Étape 1 : effet SplitText, les lettres du titre apparaissent une après l'autre
+    // (le titre est découpé en mots et en lettres ; GSAP le remet en un morceau tout seul avec matchMedia)
+    const titreSplit = SplitText.create(pokemonTitle, { type: "words, chars" });
+    pokemonTl.from(titreSplit.chars, {
+        y: 40,
+        opacity: 0,
+        stagger: 0.04,
+        duration: 0.5
+    });
+
+    // Étape 2 : la grille apparaît (démarre 0,2 s avant la fin du titre)
+    pokemonTl.fromTo(pokemonGrid,
+        { opacity: 0, y: 45 },
+        { opacity: 1, y: 0, duration: 1 },
+        "-=0.2"
+    );
+
+    // Étape 3 : le texte Nintendo arrive de la droite (démarre 0,4 s avant la fin)
+    pokemonTl.fromTo(pokemonLinkText,
+        { opacity: 0, x: 120 },
+        { opacity: 1, x: 0, duration: 0.9 },
+        "-=0.4"
+    );
+
+    // Étape 4 : pause finale (rien ne bouge)
+    pokemonTl.to({}, {
+        duration: 1.5
+    });
+    });
+
+    // 3. Chargement des Pokémon depuis PokéAPI (une seule fois, même en mouvement réduit)
     let pokemonLoaded = false;
     const loadPokemons = () => {
         if (pokemonLoaded) {
@@ -183,44 +227,4 @@ export function animate(section, chapter) {
         "0px 0px 50% 0px",
         0
     );
-
-    mm.add("(prefers-reduced-motion: no-preference)", () => {
-    // ANIMATION 2 : section Pokémon (épinglée pendant 2200 px de scroll)
-    const pokemonTl = gsap.timeline({
-        scrollTrigger: {
-            trigger: pokemonStage,
-            start: "top top",
-            end: "+=2200",
-            scrub: 1.1,
-            pin: pokemonStage,
-            invalidateOnRefresh: true,
-            markers: false
-        }
-    });
-
-    // Étape 1 : le titre apparaît
-    pokemonTl.fromTo(pokemonTitle,
-        { opacity: 0, y: 24 },
-        { opacity: 1, y: 0, duration: 0.7 }
-    );
-
-    // Étape 2 : la grille apparaît (démarre 0,2 s avant la fin du titre)
-    pokemonTl.fromTo(pokemonGrid,
-        { opacity: 0, y: 45 },
-        { opacity: 1, y: 0, duration: 1 },
-        "-=0.2"
-    );
-
-    // Étape 3 : le texte Nintendo arrive de la droite (démarre 0,4 s avant la fin)
-    pokemonTl.fromTo(pokemonLinkText,
-        { opacity: 0, x: 120 },
-        { opacity: 1, x: 0, duration: 0.9 },
-        "-=0.4"
-    );
-
-    // Étape 4 : pause finale (rien ne bouge)
-    pokemonTl.to({}, {
-        duration: 1.5
-    });
-    });
 }

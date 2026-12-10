@@ -1,7 +1,7 @@
 // js/main.js
 // Un module par chapitre, dans l'ordre du récit
 
-gsap.registerPlugin(ScrollTrigger);
+gsap.registerPlugin(ScrollTrigger, SplitText);
 
 import * as ch01 from "./chapitres/ch-01.js";
 import * as ch02 from "./chapitres/ch-02.js";
@@ -97,6 +97,7 @@ async function init() {
   chapters.forEach((chapter, index) => {
     const section = document.getElementById(chapter.id);
     // Lance l'animation GSAP propre à chaque chapitre
+    // (chaque animate() gère lui-même le mouvement réduit avec gsap.matchMedia)
     chapterModules[index].animate(section, chapter);
   });
 

@@ -132,6 +132,14 @@ h2 {
     }
 }
 
+/* Mouvement réduit : filet de sécurité, coupe toutes les animations et transitions CSS */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
 @media (max-width: 500px) {
     .navigation {
         bottom: 0.6rem;

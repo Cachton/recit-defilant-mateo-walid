@@ -43,11 +43,8 @@ export function animate(section, chapter) {
     }
 
     
+    // Mouvement réduit : rien n'est créé, consoles et texte restent visibles (voir ch-07.css).
     const mm = gsap.matchMedia();
-    // Mouvement réduit : rend visibles les consoles et le texte cachés en CSS, sans animation.
-    mm.add("(prefers-reduced-motion: reduce)", () => {
-        gsap.set([...consoles, texte], { opacity: 1 });
-    });
 
     mm.add("(prefers-reduced-motion: no-preference)", () => {
     // Inverse l'ordre des consoles pour leur animation d'entrée.

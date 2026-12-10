@@ -5,6 +5,9 @@ export function createMedia(chapter) {
 }
 
 export function animate(section, chapter) {
+    // Mouvement réduit : rien n'est créé, le contenu reste à son état CSS (visible).
+    const mm = gsap.matchMedia();
+    mm.add("(prefers-reduced-motion: no-preference)", () => {
     // Animations du chapitre 4
     // section.querySelector(".naissance-icone")
     gsap.fromTo(".parach04p1", {
@@ -63,4 +66,5 @@ export function animate(section, chapter) {
             },
         }
     );
+    });
 }

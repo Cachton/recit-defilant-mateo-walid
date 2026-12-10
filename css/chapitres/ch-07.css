@@ -96,6 +96,14 @@
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
 }
 
+/* Mouvement réduit : consoles et texte visibles immédiatement, sans animation */
+@media (prefers-reduced-motion: reduce) {
+    #ch07 .retro-console,
+    #ch07 .univers-texte {
+        opacity: 1;
+    }
+}
+
 @media (max-width: 1100px) {
     #ch07 .retro-consoles-grid {
         grid-template-columns: repeat(4, minmax(100px, 1fr));

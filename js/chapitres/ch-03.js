@@ -52,6 +52,7 @@ export function animate(section, chapter) {
     const logo = section.querySelector(".logo-donkey");
     const titre = section.querySelector("h2");
     const logoZone = section.querySelector(".donkey-kong");
+    const sceneSection = section.querySelector(".arcade-section");
 
     // Sécurité : on arrête si un élément de base manque
     if (!logo || !titre || !logoZone) {
@@ -59,12 +60,14 @@ export function animate(section, chapter) {
     }
 
     // Le titre est déplacé dans la scène pour apparaître par-dessus
-    const sceneSection = section.querySelector(".arcade-section");
     if (sceneSection && titre.parentElement !== sceneSection) {
         sceneSection.prepend(titre);
     }
 
-    gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
+    // Mouvement réduit : rien n'est créé, tout reste à son état CSS (visible).
+    const mm = gsap.matchMedia();
+
+    mm.add("(prefers-reduced-motion: no-preference)", () => {
     // ANIMATION 1 : le logo, zone épinglée pendant 1500 px de défilement
     const tl = gsap.timeline({
         scrollTrigger: {
