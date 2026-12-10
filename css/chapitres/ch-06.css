@@ -16,11 +16,6 @@
     margin: 0 auto;
 }
 
-/* Cache les paragraphes générés : le texte est affiché dans les bulles */
-#ch06 .chapitre-inner>p {
-    display: none;
-}
-
 /* Titre du chapitre, en haut et centré */
 #ch06 h2 {
     position: absolute;
@@ -101,19 +96,20 @@
     font-weight: 700;
 }
 
-/* Animation des cartes au scroll : seulement si le navigateur gère animation-timeline */
-@supports (animation-timeline: view()) {
-    /* Image de départ (invisible, décalée, réduite) puis état final (visible) */
-    @keyframes ch06-carte-apparait {
-        from { opacity: 0; transform: translateY(40px) scale(0.92); }
-        to { opacity: 1; transform: translateY(0) scale(1); }
-    }
+/* Animation CSS au défilement : chaque carte apparaît en entrant dans l'écran.
+   Seulement si le navigateur gère animation-timeline et si le mouvement n'est pas réduit. */
+@keyframes ch06-carte-apparait {
+    from { opacity: 0; transform: translateY(40px) scale(0.92); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
 
-    /* Lie l'animation à la position de la carte dans l'écran (pilotée par le scroll) */
-    #ch06 .pokemon-card {
-        animation: ch06-carte-apparait linear both;
-        animation-timeline: view();
-        animation-range: entry 0% cover 35%;
+@supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+        #ch06 .pokemon-card {
+            animation: ch06-carte-apparait linear both;
+            animation-timeline: view();
+            animation-range: entry 0% cover 35%;
+        }
     }
 }
 
@@ -136,7 +132,6 @@
     max-height: 55vh;
     object-fit: contain;
     height: auto;
-    will-change: transform;
     z-index: 2;
 }
 
@@ -184,6 +179,7 @@
     }
 }
 
+/* Mouvement réduit : pas d'animation GSAP, donc tout est empilé et lisible */
 @media (prefers-reduced-motion: reduce) {
     #ch06 h2 {
         position: static;
@@ -202,9 +198,5 @@
     #ch06 .console,
     #ch06 .consoles-texte {
         max-width: 90%;
-    }
-
-    #ch06 .pokemon-card {
-        animation: none;
     }
 }

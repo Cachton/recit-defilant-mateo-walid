@@ -1,202 +1,84 @@
 // js/chapitres/ch-03.js
-// Chapitre 3 : responsable, Walid
+// Chapitre 3 : L'arrivée dans le jeu vidéo, responsable : Walid
 
 import { titreChapitre } from "../outils.js";
 
-// Construit le HTML de la scène : logo, titre, décor, bulles et personnages
+// Retourne le HTML du chapitre : le logo plein écran, puis la scène d'arcade
+// (titre, décor, 2 bulles de texte et 2 personnages)
 export function createMedia(chapter) {
-    // Image du logo Donkey Kong (plans[0] = le logo)
-    const logo = chapter.contenu.plans[0].media;
-    const { decor, personnages } = chapter.contenu;  // Décor et personnages : chemins d'images venant du JSON
-    // Texte de la 1re bulle : le texte de plans[2] (l'affiche), sinon le 2e paragraphe
-    const bulleTexte = chapter.contenu.plans[2]?.texte || chapter.texte[1] || "";
-    // Texte de la 2e bulle : le 3e paragraphe
-    const bulleTexte2 = chapter.texte[2] || "";
+    const contenu = chapter.contenu;
+    const logo = contenu.plans[0].media;
+    const donkey = contenu.personnages.donkey;
+    const mario = contenu.personnages.mario;
+    const texteBulle1 = contenu.plans[2].texte;
+    const texteBulle2 = chapter.texte[2];
 
-    // HTML final : d'abord le bloc du logo (plein écran), puis le bloc de la scène
     return `
         <div class="donkey-kong">
-            <img
-                class="logo-donkey"
-                src="${logo.src}"
-                alt="${logo.alt}"
-            >
+            <img class="logo-donkey" src="${logo.src}" alt="${logo.alt}">
         </div>
         <div class="arcade-section">
             ${titreChapitre(chapter)}
-            <div class="arcade-scene" style="background-image: url('${decor}')">
+            <div class="arcade-scene" style="background-image: url('${contenu.decor}')">
                 <div class="arcade-bulle">
-                    <p>${bulleTexte}</p>
+                    <p>${texteBulle1}</p>
                 </div>
                 <div class="arcade-bulle arcade-bulle-2">
-                    <p>${bulleTexte2}</p>
+                    <p>${texteBulle2}</p>
                 </div>
-                <img
-                    class="perso-donkey"
-                    src="${personnages.donkey.src}"
-                    alt="${personnages.donkey.alt}"
-                >
-                <img
-                    class="perso-mario"
-                    src="${personnages.mario.src}"
-                    alt="${personnages.mario.alt}"
-                >
+                <img class="perso-donkey" src="${donkey.src}" alt="${donkey.alt}">
+                <img class="perso-mario" src="${mario.src}" alt="${mario.alt}">
             </div>
         </div>
     `;
 }
 
-
-
+// Anime le chapitre : 2 zones épinglées (le logo, puis la scène d'arcade)
 export function animate(section, chapter) {
-
-    // Sélectionner le logo et le titre
-    const logo = section.querySelector(".logo-donkey");
-    const titre = section.querySelector("h2");
     const logoZone = section.querySelector(".donkey-kong");
-    const sceneSection = section.querySelector(".arcade-section");
-
-    // Sécurité : on arrête si un élément de base manque
-    if (!logo || !titre || !logoZone) {
-        return;
-    }
+    const logo = section.querySelector(".logo-donkey");
+    const sceneZone = section.querySelector(".arcade-section");
+    const titre = section.querySelector("h2");
+    const bulle1 = section.querySelector(".arcade-bulle");
+    const bulle2 = section.querySelector(".arcade-bulle-2");
+    const donkey = section.querySelector(".perso-donkey");
+    const mario = section.querySelector(".perso-mario");
 
     // Mouvement réduit : rien n'est créé, tout reste à son état CSS (visible).
     const mm = gsap.matchMedia();
 
     mm.add("(prefers-reduced-motion: no-preference)", () => {
-    // ANIMATION 1 : le logo, zone épinglée pendant 1500 px de défilement
-    const tl = gsap.timeline({
-        scrollTrigger: {
-            trigger: logoZone,
-            start: "top top",
-            end: "+=1500",
-            scrub: 1.5, // L'animation suit le défilement, avec un léger retard (lissage)
-            pin: logoZone,
-            markers: false
-        }
-    });
+        // ANIMATION 1 : le logo grossit en fondu, puis reste affiché
+        const tl1 = gsap.timeline({
+            scrollTrigger: {
+                trigger: logoZone,
+                start: "top top",
+                end: "+=1500",
+                scrub: 1.5,
+                pin: true
+            }
+        });
 
-    // Étape 1 : le logo part petit et transparent, puis grossit et devient visible
-    tl.fromTo(logo,
-        {
-            opacity: 0,
-            scale: 0.5
-        },
-        {
-            opacity: 1,
-            scale: 1,
-            duration: 2
-        }
-    );
+        tl1.from(logo, { opacity: 0, scale: 0.5, duration: 2 });
+        tl1.to({}, { duration: 2 }); // pause : le logo reste affiché
 
-    // Pas de changement visuel : le logo reste affiché pendant ces 2 secondes
-    tl.to(logo, {
-        opacity: 1,
-        duration: 2
-    });
+        // ANIMATION 2 : la scène d'arcade, éléments l'un après l'autre
+        const tl2 = gsap.timeline({
+            scrollTrigger: {
+                trigger: sceneZone,
+                start: "top top",
+                end: "+=1700",
+                scrub: 1.2,
+                pin: true,
+                anticipatePin: 1 // évite un saut à l'écran quand la scène s'épingle
+            }
+        });
 
-    // Repérage des éléments de la scène, pour les animer plus bas
-    const scene = section.querySelector(".arcade-scene");
-    const donkey = section.querySelector(".perso-donkey");
-    const mario = section.querySelector(".perso-mario");
-    const bulle = section.querySelector(".arcade-bulle");
-    const bulle2 = section.querySelector(".arcade-bulle-2");
-
-    // Sécurité : on arrête si un personnage ou une bulle manque
-    if (!scene || !donkey || !mario || !bulle || !bulle2) {
-        return;
-    }
-
-    // ANIMATION 2 : la scène d'arcade, zone épinglée pendant 1700 px de défilement
-    const sceneTl = gsap.timeline({
-        scrollTrigger: {
-            trigger: sceneSection,
-            start: "top top",
-            end: "+=1700",
-            scrub: 1.2,
-            pin: sceneSection,
-            anticipatePin: 1, // Bloque la scène un tout petit peu plus tôt pour éviter un saut à l'écran
-            markers: false
-        }
-    });
-
-    // Remet la scène dans son état normal avant de lancer les animations
-    gsap.set(scene, { opacity: 1, y: 0 });
-
-    // Étape 2a : le titre remonte en fondu
-    sceneTl.fromTo(titre,
-        {
-            opacity: 0,
-            y: 22
-        },
-        {
-            opacity: 1,
-            y: 0,
-            duration: 0.9
-        },
-        "-=0.7"
-    );
-
-    // Étape 2b : Donkey Kong tombe depuis le haut
-    sceneTl.fromTo(donkey,
-        {
-            opacity: 0,
-            y: -160,
-            scale: 0.86
-        },
-        {
-            opacity: 1,
-            y: 0,
-            scale: 1,
-            duration: 1.1
-        },
-        "-=0.4"
-    );
-
-    // Étape 2c : Mario monte depuis le bas
-    sceneTl.fromTo(mario,
-        {
-            opacity: 0,
-            y: 170,
-            scale: 0.88
-        },
-        {
-            opacity: 1,
-            y: 0,
-            scale: 1,
-            duration: 1.1
-        },
-        "-=0.95"
-    );
-
-    // Étape 2d : la 1re bulle glisse depuis la gauche
-    // Le "-=0.8" veut dire : commencer 0,8 s avant la fin de l'étape précédente
-    sceneTl.fromTo(bulle,
-        {
-            opacity: 0,
-            x: -120
-        },
-        {
-            opacity: 1,
-            x: 0,
-            duration: 1
-        },
-        "-=0.8"
-    );
-
-    // Étape 2e : la 2e bulle arrive à son tour
-    sceneTl.fromTo(bulle2,
-        {
-            opacity: 0,
-            x: -90
-        },
-        {
-            opacity: 1,
-            x: 0,
-            duration: 0.9
-        },
-        "-=0.6"
-    );
+        // "-=0.4" : l'animation commence 0,4 s avant la fin de la précédente
+        tl2.from(titre, { opacity: 0, y: 22, duration: 0.9 }, "-=0.7");
+        tl2.from(donkey, { opacity: 0, y: -160, scale: 0.86, duration: 1.1 }, "-=0.4");
+        tl2.from(mario, { opacity: 0, y: 170, scale: 0.88, duration: 1.1 }, "-=0.95");
+        tl2.from(bulle1, { opacity: 0, x: -120, duration: 1 }, "-=0.8");
+        tl2.from(bulle2, { opacity: 0, x: -90, duration: 0.9 }, "-=0.6");
     });
 }

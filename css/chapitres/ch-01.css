@@ -80,31 +80,20 @@
     transform-origin: center center;
 }
 
+/* Les 3 cartes : empilées (z-index) et ouvertes en éventail. GSAP part de ces positions (voir ch-01.js). */
 #ch01 .carte-1 {
     z-index: 1;
+    transform: translateX(-95px) rotate(-12deg);
 }
 
 #ch01 .carte-2 {
     z-index: 2;
+    transform: translateY(-8px) rotate(2deg);
 }
 
 #ch01 .carte-3 {
     z-index: 3;
-}
-
-/* Mouvement réduit : cartes en éventail immédiatement, sans animation */
-@media (prefers-reduced-motion: reduce) {
-    #ch01 .carte-1 {
-        transform: translateX(-95px) rotate(-12deg);
-    }
-
-    #ch01 .carte-2 {
-        transform: translateY(-8px) rotate(2deg);
-    }
-
-    #ch01 .carte-3 {
-        transform: translate(95px, 6px) rotate(12deg);
-    }
+    transform: translate(95px, 6px) rotate(12deg);
 }
 
 /* Petit écran : une seule colonne, cartes sous le texte */

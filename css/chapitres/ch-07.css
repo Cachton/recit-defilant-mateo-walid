@@ -14,11 +14,6 @@
     padding-top: 7vh;
 }
 
-/* Cache le paragraphe original pour éviter d'afficher le texte deux fois. */
-#ch07 .chapitre-inner>p {
-    display: none;
-}
-
 /* Centre le titre et adapte sa taille selon la largeur de l'écran. */
 #ch07 h2 {
     margin: 0;
@@ -54,10 +49,9 @@
     align-items: end;
 }
 
-/* Centre les consoles et les cache avant leur animation. */
+/* Centre les consoles (GSAP les fait arriver en tournant, voir ch-07.js). */
 #ch07 .retro-console {
     text-align: center;
-    opacity: 0;
 }
 /* Adapte la taille des images et ajoute une ombre aux consoles. */
 #ch07 .retro-console img {
@@ -73,12 +67,11 @@
     font-weight: 700;
     letter-spacing: 0.02em;
 }
-/* Centre le bloc de texte et le cache avant son animation. */
+/* Centre le bloc de texte. */
 #ch07 .univers-texte {
     position: relative;
     margin: 0 auto;
     width: min(900px, 88vw);
-    opacity: 0;
     z-index: 3;
 }
 
@@ -94,14 +87,6 @@
     font-size: clamp(0.97rem, 1.25vw, 1.1rem);
     line-height: 1.65;
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
-}
-
-/* Mouvement réduit : consoles et texte visibles immédiatement, sans animation */
-@media (prefers-reduced-motion: reduce) {
-    #ch07 .retro-console,
-    #ch07 .univers-texte {
-        opacity: 1;
-    }
 }
 
 @media (max-width: 1100px) {

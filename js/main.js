@@ -1,8 +1,6 @@
 // js/main.js
 // Un module par chapitre, dans l'ordre du récit
 
-gsap.registerPlugin(ScrollTrigger, SplitText);
-
 import * as ch01 from "./chapitres/ch-01.js";
 import * as ch02 from "./chapitres/ch-02.js";
 import * as ch03 from "./chapitres/ch-03.js";
@@ -11,6 +9,9 @@ import * as ch05 from "./chapitres/ch-05.js";
 import * as ch06 from "./chapitres/ch-06.js";
 import * as ch07 from "./chapitres/ch-07.js";
 import * as ch08 from "./chapitres/ch-08.js";
+
+// GSAP, ScrollTrigger et SplitText sont chargés dans index.html
+gsap.registerPlugin(ScrollTrigger, SplitText);
 
 // Même ordre que data.json : chapterModules[0] = ch-01, [1] = ch-02, etc.
 const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08];
@@ -75,9 +76,6 @@ async function loadChapters() {
 
 async function init() {
   const chapters = await loadChapters();
-  chapters.forEach(chapter => {
-    // console.log(chapter.numero, chapter.titre);
-  });
 
   chapters.forEach((chapter, index) => {
     const section = document.getElementById(chapter.id);

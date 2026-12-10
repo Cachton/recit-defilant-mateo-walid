@@ -1,126 +1,57 @@
-// Chapitre 1 : Les origines de Nintendo
+// js/chapitres/ch-01.js
+// Chapitre 1 : Les origines de Nintendo, responsable : Walid
 
-// Imports GSAP et ScrollTrigger (animations au scroll)
-import { gsap } from "https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js";
-import { ScrollTrigger } from "https://cdn.jsdelivr.net/npm/gsap@3.12.5/ScrollTrigger.js";
-import { titreChapitre, paragraphesChapitre } from "../outils.js";
-gsap.registerPlugin(ScrollTrigger);
+import { titreChapitre } from "../outils.js";
 
+// Retourne le HTML du chapitre : le titre, un <p> par paragraphe, puis les 3 cartes Hanafuda
+export function createMedia(chapter) {
+  const paragraphs = chapter.texte.map((p) => `<p>${p}</p>`).join("");
+  const image = chapter.contenu.image;
 
-
-
-// Crée le titre, les paragraphes et les 3 cartes Hanafuda affichées à droite du texte
-export function createMedia(chapitre) {
   return `
-    ${titreChapitre(chapitre)}
-    ${paragraphesChapitre(chapitre)}
+    ${titreChapitre(chapter)}
+    ${paragraphs}
     <div class="cartes-wrap">
-      <img src="${chapitre.contenu.image}" class="cartes carte-1" alt="Carte Hanafuda 1">
-      <img src="${chapitre.contenu.image}" class="cartes carte-2" alt="Carte Hanafuda 2">
-      <img src="${chapitre.contenu.image}" class="cartes carte-3" alt="Carte Hanafuda 3">
+      <img class="cartes carte-1" src="${image}" alt="Carte Hanafuda 1">
+      <img class="cartes carte-2" src="${image}" alt="Carte Hanafuda 2">
+      <img class="cartes carte-3" src="${image}" alt="Carte Hanafuda 3">
     </div>
   `;
 }
 
-
-// Anime le chapitre au scroll
-export function animate(section, chapitre) {
-
-  const textes = section.querySelectorAll("p");
+// Anime le chapitre : la section est épinglée et l'animation suit le défilement
+export function animate(section, chapter) {
   const titre = section.querySelector("h2");
+  const textes = section.querySelectorAll("p");
   const cartes = section.querySelectorAll(".cartes");
 
-  // Mouvement réduit : rien n'est créé, les cartes restent à leur état CSS (éventail, voir ch-01.css).
+  // Mouvement réduit : rien n'est créé. Les cartes restent en éventail (voir ch-01.css).
   const mm = gsap.matchMedia();
 
   mm.add("(prefers-reduced-motion: no-preference)", () => {
-  // États de départ : cartes cachées en bas, textes décalés et invisibles
-  gsap.set(cartes, {
-    y: 190,
-    scale: 0.88,
-    opacity: 0
-  });
-
-  gsap.set(textes, {
-    x: -55,
-    opacity: 0
-  });
-
-  gsap.set(titre, {
-    y: -40,
-    opacity: 0
-  });
-
-  // Timeline liée au scroll : la section reste épinglée pendant 2200 px de défilement
-  const tl = gsap.timeline({
-    scrollTrigger: {
-      trigger: section,
-      start: "top top",
-      end: "+=2200",
-      scrub: 1.5,
-      pin: true,
-      markers: false
-    }
-  });
-
-  // 1. Le titre apparaît
-  tl.to(titre, {
-    y: 0,
-    opacity: 1,
-    duration: 0.8,
-    ease: "none"
-  });
-
-  // 2. Les cartes s'éventaillent (gauche, centre, droite ; "<" = en même temps)
-  tl.to(cartes[0], {
-    y: 0,
-    x: -95,
-    rotation: -12,
-    scale: 1,
-    opacity: 1,
-    duration: 1,
-    ease: "none"
-  });
-
-  tl.to(cartes[1], {
-    y: -8,
-    x: 0,
-    rotation: 2,
-    scale: 1,
-    opacity: 1,
-    duration: 1,
-    ease: "none"
-  }, "<");
-
-  tl.to(cartes[2], {
-    y: 6,
-    x: 95,
-    rotation: 12,
-    scale: 1,
-    opacity: 1,
-    duration: 1,
-    ease: "none"
-  }, "<");
-
-  // 3. Les paragraphes arrivent un par un
-  textes.forEach(texte => {
-    tl.to(texte, {
-      x: 0,
-      opacity: 1,
-      duration: 0.9,
-      ease: "none"
+    const tl = gsap.timeline({
+      defaults: { ease: "none" },
+      scrollTrigger: {
+        trigger: section,
+        start: "top top",
+        end: "+=2200",
+        scrub: 1.5,
+        pin: true
+      }
     });
-  });
 
-  // 4. Pause finale avant de quitter le chapitre
-  tl.to({}, {
-    duration: 1.6
-  });
+    // 1. Le titre descend en fondu
+    tl.from(titre, { y: -40, opacity: 0, duration: 0.8 });
+
+    // 2. Les 3 cartes montent du bas et s'ouvrent en éventail (leur position finale est dans le CSS)
+    tl.from(cartes, { x: 0, y: 190, rotation: 0, scale: 0.88, opacity: 0, duration: 1 });
+
+    // 3. Les paragraphes arrivent un par un
+    textes.forEach((texte) => {
+      tl.from(texte, { x: -55, opacity: 0, duration: 0.9 });
+    });
+
+    // 4. Pause finale avant de quitter le chapitre
+    tl.to({}, { duration: 1.6 });
   });
 }
-
-
-
-
-
-
