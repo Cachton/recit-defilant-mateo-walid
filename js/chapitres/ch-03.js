@@ -64,6 +64,7 @@ export function animate(section, chapter) {
         sceneSection.prepend(titre);
     }
 
+    gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
     // ANIMATION 1 : le logo, zone épinglée pendant 1500 px de défilement
     const tl = gsap.timeline({
         scrollTrigger: {
@@ -197,4 +198,5 @@ export function animate(section, chapter) {
         },
         "-=0.6"
     );
+    });
 }

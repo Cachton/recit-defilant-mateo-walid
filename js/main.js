@@ -104,5 +104,4 @@ async function init() {
   renderTestCardImage(carte01);
   ScrollTrigger.refresh();
 }
-
 init();

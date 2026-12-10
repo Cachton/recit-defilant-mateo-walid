@@ -42,6 +42,14 @@ export function animate(section, chapter) {
         return;
     }
 
+    
+    const mm = gsap.matchMedia();
+    // Mouvement réduit : rend visibles les consoles et le texte cachés en CSS, sans animation.
+    mm.add("(prefers-reduced-motion: reduce)", () => {
+        gsap.set([...consoles, texte], { opacity: 1 });
+    });
+
+    mm.add("(prefers-reduced-motion: no-preference)", () => {
     // Inverse l'ordre des consoles pour leur animation d'entrée.
     const orderedForIntro = [...consoles].reverse();
 
@@ -110,5 +118,6 @@ export function animate(section, chapter) {
 
     texteTl.to({}, {
         duration: 2.2
+    });
     });
 }
