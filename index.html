@@ -12,6 +12,13 @@
 </head>
 
 <body>
+  <!-- Composant Vue : barre de progression -->
+  <div id="progression" class="progression" aria-hidden="true" v-cloak>
+    <div class="progression__barre"></div>
+  </div>
+
+
+  <!-- Navigation à partir de la Liste des chapitres -->
   <nav id="navigation" class="navigation" aria-label="Navigation du récit" v-cloak>
     <ol>
       <li v-for="(chapter, index) in chapters" :key="chapter.id">
@@ -22,6 +29,8 @@
     </ol>
   </nav>
 
+
+  <!-- Contenu principal du récit -->
   <main id="recit">
     <section class="chapitre" id="ch01"></section>
 
@@ -46,10 +55,14 @@
   <!-- 2. Charger ScrollTrigger -->
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
 
+  <!-- Plugin SplitText (effet de texte du titre Pokémon, chapitre 6) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/SplitText.min.js"></script>
+
   <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 
   <script type="module" src="js/main.js"></script>
   <script type="module" src="js/navigation.js"></script>
+  <script type="module" src="js/progression.js"></script>
 </body>
 
 </html>

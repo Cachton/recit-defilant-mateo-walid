@@ -9,11 +9,6 @@
 }
 
 
-/* Cache les paragraphes : le texte n'apparaît que dans les bulles */
-#ch03 .chapitre-inner>p {
-  display: none;
-}
-
 /* Bloc du logo : plein écran, logo centré */
 #ch03 .donkey-kong {
     position: relative;
@@ -131,23 +126,24 @@
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
 }
 
-/* Tablette / petit écran : scène plus haute, personnages et bulles réduits et repositionnés */
+/* Tablette et téléphone (900 px ou moins) : les bulles ne sont plus posées sur la scène,
+   elles se suivent l'une sous l'autre, sous le titre */
 @media (max-width: 900px) {
   #ch03 .arcade-scene {
     min-height: 92vh;
-  }
-
-  #ch03 .arcade-bulle {
-    width: min(54vw, 460px);
-    top: 18%;
-  }
-
-  #ch03 .arcade-bulle-2 {
-    top: 56%;
+    padding: 7rem 0 2rem;
   }
 
   #ch03 .arcade-section>h2 {
-    top: 8%;
+    top: 1.5rem;
+  }
+
+  #ch03 .arcade-bulle {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: min(54vw, 460px);
+    margin: 0 0 1rem 6%;
   }
 
   #ch03 .perso-donkey {
@@ -161,51 +157,39 @@
   }
 }
 
-/* Téléphone : réglages encore plus serrés pour tenir dans l'écran */
+/* Téléphone (620 px ou moins) : la scène occupe exactement l'écran,
+   le décor et les personnages restent alignés quelle que soit la hauteur du téléphone */
 @media (max-width: 620px) {
   #ch03 .arcade-scene {
-    min-height: 86vh;
+    height: 100vh;
+    height: 100svh;
+    min-height: 0;
+  }
+
+  #ch03 .arcade-section>h2 {
+    width: min(78vw, 320px);
   }
 
   #ch03 .arcade-bulle {
     width: min(62vw, 340px);
-    top: 16%;
   }
 
-  #ch03 .arcade-bulle-2 {
-    top: 54%;
+  #ch03 .arcade-bulle p {
+    padding: 0.7rem 0.8rem;
+    font-size: clamp(0.75rem, 3.4vw, 0.9rem);
+    line-height: 1.45;
   }
 
-  #ch03 .arcade-section>h2 {
-    top: 7%;
-    width: min(78vw, 320px);
-  }
-
+  /* Personnages sur la partie droite du décor, hors des bulles, comme sur desktop */
   #ch03 .perso-donkey {
-    width: clamp(150px, 35vw, 230px);
+    width: clamp(110px, 35vw, 200px);
     right: 2%;
+    top: 19%;
   }
 
   #ch03 .perso-mario {
-    width: clamp(120px, 30vw, 180px);
-    right: 18%;
-    bottom: 5%;
-  }
-}
-
-@media (max-width: 900px) {
-  #ch03 .arcade-scene {
-    padding: 7rem 0 2rem;
-  }
-
-  #ch03 .arcade-bulle {
-    position: relative;
-    top: auto;
-    left: auto;
-    margin: 0 0 1rem 6%;
-  }
-
-  #ch03 .arcade-section > h2 {
-    top: 1.5rem;
+    width: clamp(90px, 27vw, 150px);
+    right: 22%;
+    bottom: 11%;
   }
 }

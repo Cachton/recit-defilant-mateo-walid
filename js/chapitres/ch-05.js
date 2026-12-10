@@ -20,6 +20,9 @@ export function createMedia(chapter) {
 }
 
 export function animate(section, chapter) {
+    // Mouvement réduit : rien n'est créé, le contenu reste à son état CSS (visible).
+    const mm = gsap.matchMedia();
+    mm.add("(prefers-reduced-motion: no-preference)", () => {
     // Animations du chapitre 5
     // section.querySelector(".jouer-partout")
     gsap.fromTo("#p_ch05_1", {
@@ -115,4 +118,5 @@ export function animate(section, chapter) {
             },
         }
     );
+    });
 }
