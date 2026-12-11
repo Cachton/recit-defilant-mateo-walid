@@ -118,6 +118,17 @@ Ma prochaine étape est optmiser les chapitres et rendre et simpliciter la struc
 ## Question 5 : Si j’ai utilisé l’IA comme source pour un média, qu’est-ce que j’ai préparé moi-même et qu’est-ce que ça m’a appris ?
 
 J'ai appris que le Ai génère pas exactement ce qu'on lui montre donc ça risque de devnenir complexe pour généré des images propres qu'on veut lui demandé de couper et les mettre en png.
+
+
+
+## QA croisée (QA que j'ai fait du récit d'une autre équipe)
+ 
+- Dépôt testé (Dépot GitHub du récit de l'autre équipe) : https://github.com/Amelieve/recit-defilant-amelie-stanley
+
+- Récit testé (Site web live du récit de l'autre équipe) : https://amelieve.github.io/recit-defilant-amelie-stanley/
+
+- Mon rapport de tests croisés : https://github.com/Amelieve/recit-defilant-amelie-stanley/issues/14
+ 
   
 
 
