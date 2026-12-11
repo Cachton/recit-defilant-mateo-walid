@@ -11,14 +11,15 @@ export function createMedia(chapter) {
     const sheetWidth = frames * 100;
     const ratio = sprite.ratio || "1 / 1";
 
-    return `
+    // Création des éléments + spritesheet settings
+    return ` 
         <h2 class="${chapter.contenu.titreClasse}">${chapter.titre}</h2>
 
         <div class="para" id="para05">
             <img id="${bloc.id || "video_game_store01"}" class="${bloc.class}" src="${bloc.src}" alt="${bloc.alt}">
             <p class="${chapter.contenu.paragrapheClasse}">${chapter.texte[0]}</p>
         </div>
-
+        
         <div class="para06">
             <p class="parach04p2">${chapter.texte[1]}</p>
             <div
@@ -36,66 +37,65 @@ export function createMedia(chapter) {
     `;
 }
 
-export function animate(section, chapter) {
-    // Mouvement réduit : rien n'est créé, le contenu reste à son état CSS (visible).
+export function animate(section, chapter) { // Animations du chapitre 4
     const mm = gsap.matchMedia();
     mm.add("(prefers-reduced-motion: no-preference)", () => {
-    // Animations du chapitre 4
-    gsap.fromTo(
-        ".parach04p1",
-        {
-            y: -100,
-            opacity: 0,
-            filter: "blur(10px)",
-        },
-        {
-            y: 0,
-            opacity: 1,
-            duration: 1,
-            filter: "blur(0px)",
-            scrollTrigger: {
-                trigger: ".parach04p1",
-                start: "top 55%",
-            },
-        }
-    );
 
-    gsap.fromTo(
-        "#video_game_store01",
-        {
-            y: 100,
-            opacity: 0,
-            filter: "blur(10px)",
-        },
-        {
-            y: 0,
-            opacity: 1,
-            duration: 1,
-            filter: "blur(0px)",
-            scrollTrigger: {
-                trigger: "#video_game_store01",
-                start: "top 55%",
+        gsap.fromTo(
+            ".parach04p1",
+            {
+                y: -100,
+                opacity: 0,
+                filter: "blur(10px)",
             },
-        }
-    );
+            {
+                y: 0,
+                opacity: 1,
+                duration: 1,
+                filter: "blur(0px)",
+                scrollTrigger: {
+                    trigger: ".parach04p1",
+                    start: "top 55%",
+                },
+            }
+        );
 
-    gsap.fromTo(
-        ".parach04p2",
-        {
-            x: -100,
-            opacity: 0,
-            filter: "blur(10px)",
-        },
-        {
-            x: 0,
-            opacity: 1,
-            duration: 1,
-            filter: "blur(0px)",
-            scrollTrigger: {
-                trigger: ".parach04p2",
-                start: "top 70%",
+        gsap.fromTo(
+            "#video_game_store01",
+            {
+                y: 100,
+                opacity: 0,
+                filter: "blur(10px)",
             },
-        }
-    );
+            {
+                y: 0,
+                opacity: 1,
+                duration: 1,
+                filter: "blur(0px)",
+                scrollTrigger: {
+                    trigger: "#video_game_store01",
+                    start: "top 55%",
+                },
+            }
+        );
+
+        gsap.fromTo(
+            ".parach04p2",
+            {
+                x: -100,
+                opacity: 0,
+                filter: "blur(10px)",
+            },
+            {
+                x: 0,
+                opacity: 1,
+                duration: 1,
+                filter: "blur(0px)",
+                scrollTrigger: {
+                    trigger: ".parach04p2",
+                    start: "top 70%",
+                },
+            }
+        );
     });
 }
