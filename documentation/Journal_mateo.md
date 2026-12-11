@@ -30,3 +30,9 @@ https://www.figma.com/board/3r353frwXVCcyOw26jbefr/recit-defilement-mateo-walid?
 
 5. Je n’ai pas du tout utilisé d’IA.
 
+## QA croisée (QA que j'ai fait du récit d'une autre équipe)
+
+- Dépôt testé : https://github.com/SnorkelTheCork/recit-defilant-felix-bradley
+- Récit testé : https://snorkelthecork.github.io/recit-defilant-felix-bradley
+- Mon rapport de tests croisés : [Rapport de tests : Mateo](https://github.com/SnorkelTheCork/recit-defilant-felix-bradley/issues/23)
+
