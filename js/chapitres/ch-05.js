@@ -87,8 +87,8 @@ export function animate(section, chapter) { // Animations du chapitre 5
                 scrollTrigger: {
                     trigger: ".image_ch05",
                     pin: true,
-                    start: "top 10%",
-                    end: "bottom 90%",
+                    start: "top 40%",
+                    end: "bottom 90%"
                 },
             }
         );

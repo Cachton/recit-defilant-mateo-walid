@@ -55,7 +55,7 @@ export function animate(section, chapter) { // Animations du chapitre 4
                 filter: "blur(0px)",
                 scrollTrigger: {
                     trigger: ".parach04p1",
-                    start: "top 55%",
+                    start: "top 55%"
                 },
             }
         );
@@ -74,7 +74,7 @@ export function animate(section, chapter) { // Animations du chapitre 4
                 filter: "blur(0px)",
                 scrollTrigger: {
                     trigger: "#video_game_store01",
-                    start: "top 55%",
+                    start: "top 65%"
                 },
             }
         );
@@ -93,6 +93,25 @@ export function animate(section, chapter) { // Animations du chapitre 4
                 filter: "blur(0px)",
                 scrollTrigger: {
                     trigger: ".parach04p2",
+                    start: "top 70%",
+                },
+            }
+        );
+
+        gsap.fromTo(
+            ".sprite",
+            {
+                x: 100,
+                opacity: 0,
+                filter: "blur(10px)",
+            },
+            {
+                x: 0,
+                opacity: 1,
+                duration: 1,
+                filter: "blur(0px)",
+                scrollTrigger: {
+                    trigger: ".sprite",
                     start: "top 70%",
                 },
             }
