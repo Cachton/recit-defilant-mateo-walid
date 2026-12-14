@@ -45,7 +45,7 @@
 
 - [nes pixel ](https://chatgpt.com/) Ai
 
-- [super nes pixe;](https://chatgpt.com/) Ai
+- [super nes pixel;](https://chatgpt.com/) Ai
 
 - [gameboy pixel ](https://chatgpt.com/) Ai
 
