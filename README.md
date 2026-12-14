@@ -18,6 +18,65 @@
 
 - [Photo derrière de carte pokemon](https://www.deviantart.com/atomicmonkeytcg/art/Pokemon-Card-Backside-in-High-Resolution-633406210)
 
+
+**Sources images Walid :**
+
+- [Boîte_Hanafuda](https://chatgpt.com/) Ai
+
+- [wii image](https://oldroms.com/top-10-video-game-consoles-of-all-time/)
+
+- [background donkeykong arcade](https://gamesdb.launchbox-app.com/games/images/7557-donkey-kong)
+
+- [Mario](https://gamesdb.launchbox-app.com/games/images/7557-donkey-kong)
+
+- [donkeykong](https://gamesdb.launchbox-app.com/games/images/7557-donkey-kong)
+
+- [cadre arcade](https://mario.wiki.gallery/images/b/b0/Donkey_Kong_Logo.jpg)
+
+- [nintendo premier magasin ](https://areajugones.sport.es/wp-content/uploads/2024/09/nintendo-1889-1220x683.jpg.webp)
+
+- [nintendo ds](https://tse4.mm.bing.net/th/id/OIP.SK2VYUHq6e1H08wUk-l2cwHaFE?r=0&rs=1&pid=ImgDetMain&o=7&rm=3)
+
+- [nintendo ds pixel](https://kr.pinterest.com/pin/781093129157476975/)
+
+- [wii pixel ](https://chatgpt.com/) Ai
+
+- [gamecube pixel](https://chatgpt.com/) Ai
+
+- [nes pixel ](https://chatgpt.com/) Ai
+
+- [super nes pixe;](https://chatgpt.com/) Ai
+
+- [gameboy pixel ](https://chatgpt.com/) Ai
+
+ [gameboy advance pixel ](https://chatgpt.com/) Ai
+
+- [nintendo 64 pixel ](https://chatgpt.com/) Ai
+
+- [wii u pixel ](https://chatgpt.com/) Ai
+
+- [nintendo switch pixel ](https://chatgpt.com/) Ai
+
+- [nintendo switch 2 pixel ](https://chatgpt.com/) Ai
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Brainstorming sur FigJam :**  
 https://www.figma.com/board/3r353frwXVCcyOw26jbefr/recit-defilement-mateo-walid?node-id=0-1&p=f&t=BgBb9Lsj4HQvTxqD-0
 
