@@ -73,8 +73,7 @@ export function animate(section, chapter) { // Animations du chapitre 2
                 filter: "blur(0px)",
                 scrollTrigger: {
                     trigger: "#para03",
-                    start: "top 10%",
-
+                    start: "top 50%",
                 },
             }
         );

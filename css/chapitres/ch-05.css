@@ -48,7 +48,9 @@
     line-height: 1.6;
 }
 
-@media (max-width: 600px) { /*Affichage mobile*/
+@media (max-width: 600px) {
+
+    /*Affichage mobile*/
     #ch05 {
         padding-left: 1.25rem;
         padding-right: 1.25rem;
@@ -73,7 +75,7 @@
 
     .image_gameboy {
         max-width: 320px;
-        width: 100%;
+        width: 75%;
     }
 
     .text_ch05 {
