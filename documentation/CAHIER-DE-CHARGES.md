@@ -80,7 +80,7 @@ Le récit s'ouvre en 1889 sur la fabrication des cartes Hanafuda, puis évoque l
 - **Chapitre** : 8
 - **Genre de données souhaitées** : Ventes mondiales des consoles Nintendo, en unités, pour comparer quelques générations de consoles.
 - **Ce qu'elles racontent dans le récit** : Le graphique permettra de comparer le succès commercial de différentes consoles et de montrer que l'évolution de Nintendo ne suit pas une progression identique à chaque génération.
-- **Pistes d'API, si vous en avez trouvé** : À trouver encore.
+- **Pistes d'API, si vous en avez trouvé** : Api sur les images, noms et cartes de Pokémons.
 
 
 - **Chapitre** : 6
