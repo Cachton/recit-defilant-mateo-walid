@@ -9,9 +9,15 @@
 
 ## 1. Le concept
 
-Ce récit défilant retrace l'histoire de Nintendo, depuis ses débuts au Japon en 1889 avec les cartes Hanafuda jusqu'à la Switch 2. En huit chapitres, il présente les grandes étapes de son évolution, ses innovations et quelques personnages et franchises emblématiques, de Donkey Kong à Pokémon. Il aborde notamment les premières activités de l'entreprise, son entrée dans le jeu vidéo, des consoles comme la NES et la Game Boy, puis les nouvelles façons de jouer avec la DS et la Wii. Le parcours combine images, animations synchronisées au défilement, navigation par chapitres et barre de progression. Une grille de consoles et des contenus Pokémon chargés depuis des API complètent le récit, destiné aux amateurs de jeux vidéo, aux passionnés de technologie et à toute personne curieuse de l'histoire de Nintendo.
+Ce récit défilant retrace l'histoire de Nintendo, de ses débuts avec les cartes Hanafuda en 1889 jusqu'à la Switch 2. En huit chapitres, il suit la diversification de l'entreprise, son entrée dans le jeu vidéo, l'évolution de ses consoles et la place de franchises comme Mario et Pokémon. Le visiteur découvre comment Nintendo a renouvelé les façons de jouer et élargi son public au fil du temps. Les illustrations, les animations au défilement, la navigation par chapitres et la barre de progression rendent ce parcours historique immersif. Le récit s'adresse aux amateurs de jeux vidéo et de technologie, ainsi qu'à toute personne curieuse de l'histoire de Nintendo.
 
-**En une phrase** : Découvrir comment Nintendo est passée d'une entreprise de cartes à jouer à une marque emblématique du jeu vidéo.
+**En une phrase** : De la carte Hanafuda à la Switch 2, l'histoire de Nintendo est celle d'une entreprise qui n'a cessé de réinventer le jeu.
+
+**Notre angle** : Raconter l'évolution de Nintendo à travers les façons de jouer qu'elle invente et les objets qui les incarnent, plutôt que de dresser une simple liste de consoles.
+
+**Notre identité visuelle** : Une palette dominée par le noir, le blanc et le rouge, avec des titres en Oxanium, des textes en Helvetica Neue et des images de cartes, de jouets et de consoles. Ces contrastes et cette typographie techno évoquent l'univers du jeu vidéo tout en gardant le récit lisible.
+
+**Notre moment surprenant** : Au chapitre 6, après la présentation de la DS et de la Wii, une grille de six Pokémon chargés depuis PokéAPI apparaît. Elle relie l'histoire des consoles à une franchise majeure de Nintendo.
 
 ## 2. Le storyboard
 
