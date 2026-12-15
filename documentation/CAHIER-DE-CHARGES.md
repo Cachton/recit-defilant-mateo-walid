@@ -47,11 +47,11 @@ Le récit commence en 1889 avec la fabrication de cartes à jouer japonaises, pu
 | Chapitres [2 4 5 8] | [Mateo] | Contenu, intégration, animations |
 | Chapitres [1 3 6 7] | [Walid] | Contenu, intégration, animations |
 | Média animable 1 : [Console(s)] | [Mateo] | Conception 3D et animation par frames |
-| Média animable 2 : [cartes,console,background] | [Walid] | image webp , background et sons animables |
-| Composant Vue : [navigateur de chapitres ou barre de progression] | [À determiner] | |
-| *Fetch* externe et dataviz | [Mateo] | J'ai fetch une base de données de cartes pokemons et elles s'affichent au bas de ma page |
+| Média animable 2 : [cartes,console,mario,donkeykong] | [Walid] | image webp , arrière-plan |
+| Composant Vue : [navigateur de chapitres ou barre de progression] | [Walid] | |
+| *Fetch* externe et dataviz | [Mateo] [walid]| J'ai fetch une base de données de cartes pokemons et elles s'affichent au bas de ma page | Walid : J'ai fetch  base de données des images et des noms des pokémons
 | Chargement des chapitres (JSON) | [Mateo] | |
-| Structure commune (HTML, CSS de base, mise en page) | [Ensemble ou Prénom] | |
+| Structure commune (HTML, CSS de base, mise en page) | [Ensemble] | |
 
 
 
