@@ -26,6 +26,58 @@ function createChapter(chapter, chapterModule) {
   `;
 }
 
+function animateChapterTitles() {
+  // GSAP vérifie la préférence de mouvement du navigateur.
+  const mm = gsap.matchMedia();
+
+  // L'animation ne se lance que si l'utilisateur n'a pas demandé moins de mouvement.
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    // On garde les titres découpés et leur affichage d'origine pour les restaurer ensuite.
+    const splitTitles = [];
+
+    // Sélectionne le titre principal de chaque chapitre.
+    document.querySelectorAll(".chapitre h2").forEach((title) => {
+      const chapterId = title.closest(".chapitre").id;
+
+      // Les chapitres 1 et 3 ont leur animation GSAP dans leur propre fichier.
+      // Cette fonction ne découpe donc pas leurs titres.
+      if (chapterId === "ch01" || chapterId === "ch03") {
+        return;
+      }
+
+      // Certains titres sont en flex : block permet de garder les espaces entre les mots.
+      const display = title.style.display;
+      title.style.display = "block";
+
+      // SplitText entoure les mots et les lettres pour pouvoir les animer séparément.
+      const splitTitle = SplitText.create(title, { type: "words, chars" });
+
+      
+      splitTitles.push({ title, splitTitle, display });
+
+      // "from" décrit l'état de départ : les lettres sont plus basses et transparentes.
+      gsap.from(splitTitle.chars, {
+        y: 40, 
+        opacity: 0, 
+        stagger: 0.06, // chaque lettre commence 0,06 seconde après la précédente
+        duration: 0.6, // durée de l'animation de chaque lettre
+        scrollTrigger: {
+          trigger: title, // le titre contrôle le déclenchement
+          start: "top bottom", // commence quand le haut du titre entre par le bas de l'écran
+          end: "top 10%", // termine quand le titre approche du haut de l'écran
+          scrub: 1.5 // lie la progression de l'animation au défilement
+        }
+      });
+    });
+
+    // Si la préférence de mouvement change, SplitText remet le titre comme avant.
+    return () => splitTitles.forEach(({ title, splitTitle, display }) => {
+      splitTitle.revert();
+      title.style.display = display;
+    });
+  });
+}
+
 const TCG_URL = "https://api.tcgdex.net/v2/en/cards";
 
 let chiffreAleatoire = (Math.random() * 100);
@@ -99,6 +151,9 @@ async function init() {
     // (chaque animate() gère lui-même le mouvement réduit avec gsap.matchMedia)
     chapterModules[index].animate(section, chapter);
   });
+
+  // Anime les titres après que le HTML de tous les chapitres a été créé.
+  animateChapterTitles();
 
   const carte01 = await loadTCG();
   renderTestCardImage(carte01);

@@ -48,6 +48,8 @@ export function animate(section, chapter) {
     const mm = gsap.matchMedia();
 
     mm.add("(prefers-reduced-motion: no-preference)", () => {
+        const titreLettres = SplitText.create(titre, { type: "words, chars" });
+
         // ANIMATION 1 : le logo grossit en fondu, puis reste affiché
         const tl1 = gsap.timeline({
             scrollTrigger: {
@@ -75,10 +77,12 @@ export function animate(section, chapter) {
         });
 
         // "-=0.4" : l'animation commence 0,4 s avant la fin de la précédente
-        tl2.from(titre, { opacity: 0, y: 22, duration: 0.9 }, "-=0.7");
+        tl2.from(titreLettres.chars, { opacity: 0, y: 22, stagger: 0.06, duration: 0.9 }, "-=0.7");
         tl2.from(donkey, { opacity: 0, y: -160, scale: 0.86, duration: 1.1 }, "-=0.4");
         tl2.from(mario, { opacity: 0, y: 170, scale: 0.88, duration: 1.1 }, "-=0.95");
         tl2.from(bulle1, { opacity: 0, x: -120, duration: 1 }, "-=0.8");
         tl2.from(bulle2, { opacity: 0, x: -90, duration: 0.9 }, "-=0.6");
+
+        return () => titreLettres.revert();
     });
 }
