@@ -25,10 +25,11 @@ export function animate(section, chapter) {
   const textes = section.querySelectorAll("p");
   const cartes = section.querySelectorAll(".cartes");
 
-  // Mouvement réduit : rien n'est créé. Les cartes restent en éventail (voir ch-01.css).
+ 
   const mm = gsap.matchMedia();
 
   mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const titreLettres = SplitText.create(titre, { type: "words, chars" });
     const tl = gsap.timeline({
       defaults: { ease: "none" },
       scrollTrigger: {
@@ -41,7 +42,7 @@ export function animate(section, chapter) {
     });
 
     // 1. Le titre descend en fondu
-    tl.from(titre, { y: -40, opacity: 0, duration: 0.8 });
+    tl.from(titreLettres.chars, { y: -40, opacity: 0, stagger: 0.06, duration: 0.8 });
 
     // 2. Les 3 cartes montent du bas et s'ouvrent en éventail (leur position finale est dans le CSS)
     tl.from(cartes, { x: 0, y: 190, rotation: 0, scale: 0.88, opacity: 0, duration: 1 });
@@ -53,5 +54,7 @@ export function animate(section, chapter) {
 
     // 4. Pause finale avant de quitter le chapitre
     tl.to({}, { duration: 1.6 });
+
+    return () => titreLettres.revert();
   });
 }
