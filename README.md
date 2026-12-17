@@ -54,5 +54,5 @@ https://www.figma.com/design/QYoCedAKCSvS9fPBgvZOnT/Storyboard---Nintendo---Wali
 | Le navigateur de chapitres (Vue) | Tous | `js/navigation.js` l. 12 et `index.html` l.21  | Walid |
 | La barre de progression (Vue) | Tous | `js/progression.js` l. 3 ; `css/commun.css` l. 102  et `index.hmtl` l.15| Walid |
 | Le panneau de l'équipe  |  | — | — |
-| Le média animable de chacun | 1, 3, 6 et 7 | `ch-01.js` l. 23 ; `ch-03.js` l. 37 ; `ch-06.js` l. 65 ; `ch-07.js` l. 32 | Walid et Matéo |
+| Le média animable de chacun | 1, 2,  3, 4 , 5 ,  6 et 7 | `ch-01.js` l. 23 ;`ch-02.js` l. 30 ;`ch-03.js` l. 37 ; `ch-04.js` l.40 `ch-05.js` l.22  ;`ch-06.js` l. 65 ; `ch-07.js` l. 32 `ch-08.js` l. 3 | Walid et Matéo |
 | Le mouvement réduit | Tous | `js/main.js` l. 31 ; `css/commun.css` l. 136  et tous mes chapitres assignés / 1, 3, 6, 7| Walid |
