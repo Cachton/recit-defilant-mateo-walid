@@ -50,7 +50,7 @@ J’ai utilisé l’IA pour trouver des idées pour notre projet et mieux compre
 
 ## Question 1 : Qu’est-ce que j’ai accompli depuis le dernier bloc ?
 
-J’ai réussi à faire un fetch et de essayer une petite animation avec une de mes images que j'ai choisis.J'ai aussi finis en quelque sorte l'arborescense.
+J’ai réussi à faire un fetch et d'essayer une petite animation avec une de mes images que j'ai choisis.J'ai aussi finis en quelque sorte l'arborescense.
 
 ## Question 2 : Quelle a été ma principale difficulté et comment l’ai-je surmontée ?
 
@@ -84,7 +84,7 @@ C'était de faire la liaison entre le json et main.js afin que les images puisse
 
 ## Question 3 : Qu’est-ce que j’ai appris que je ne savais pas avant ?
 
-J’ai appris qu’on peut à propos des pull request et de la fusion des branches. J'Ai aussi appris comment régler des conflits car j'en avais eu.
+J’ai appris qu’on peut faire  des pull request pour fusionner des commits des branches au main. J'ai aussi appris à régler des conflits lorsque j'ai fais des merges.
 
 ## Question 4 : Quelle est ma prochaine étape concrète ?
 
@@ -92,7 +92,7 @@ Ma prochaine étape est de rendre le code plus comprenable et simple sans le cas
 
 ## Question 5 : Si j’ai utilisé l’IA comme source pour un média, qu’est-ce que j’ai préparé moi-même et qu’est-ce que ça m’a appris ?
 
-ca m'As appris que les images n'Ont pas toutes le droit d'être utiliser par l'IA. Les images de nintendo ont des règles strictes et refussent d'être utiliser dans l'ia.
+ca m'As appris que les images n'ont pas toutes les droits d'utilisation.Les images de nintendo ont des règles strictes et refussent d'être utiliser dans l'ia.
 
 
 
@@ -105,7 +105,7 @@ J’ai réussi à intégrer un Api de pokemon à partir du fetch du data.json da
 
 ## Question 2 : Quelle a été ma principale difficulté et comment l’ai-je surmontée ?
 
-Pouvoir comprendre des notions que je ne connaissais au paravant comme l'api sur vs code et vue.
+Pouvoir comprendre des notions que je ne connaissais pas au paravant comme l'api sur vs code et vue.
 
 ## Question 3 : Qu’est-ce que j’ai appris que je ne savais pas avant ?
 
@@ -113,11 +113,31 @@ Comme je l'ai dis, prendre les informations du Api avec fetch pour pouvoir faire
 
 ## Question 4 : Quelle est ma prochaine étape concrète ?
 
-Ma prochaine étape est optmiser les chapitres et rendre et simpliciter la strucuture du code.
+Ma prochaine étape est d'optmiser les chapitres en simplifiant la strucuture du code.
 
 ## Question 5 : Si j’ai utilisé l’IA comme source pour un média, qu’est-ce que j’ai préparé moi-même et qu’est-ce que ça m’a appris ?
 
-J'ai appris que le Ai génère pas exactement ce qu'on lui montre donc ça risque de devnenir complexe pour généré des images propres qu'on veut lui demandé de couper et les mettre en png.
+J'ai appris que le Ai génère pas exactement ce qu'on lui montre donc ça risque de devenenir complexe pour générer des images propres qu'on veut afin de les les découper et les mettre en png.
+
+
+
+## Bilan final 
+
+## Question 1 : Mon plus grand défi dans ce projet, et comment je l'ai surmonté.?
+
+C'était de comprendre des nouvelles notions toutes en les appliquants dans le projet en même temps dans un horaire limité. Je l'ai surmonté en faisant du essai-erreur et en cherchant les notions sur des videos youtubes et trouvant de la documentation.
+
+## Question 2 : Ma plus grande fierté personnelle ?
+
+C'est d'avoir construit un récit complexe avec des animations scroll comme. Ça rend le rendu plus professionnel. c'est surtoût de faire des animations en jouant avec le scrub et le pin. L'animation est propre.
+
+## Question 3 : Notre collaboration ?
+
+Nous avons bien collaborer ensemble. chacun d'entre nous a dû faire ses chapitres pour pouvoir avoir le recit du début jusqu'à la fin. Je trouve par-contre qu'on aurait dû mieux communiquer. C'est-ce que je ferai autrement.
+
+## Question 4 : Ce que j'ai appris dans ce projet et que je vais réutiliser ?
+
+Pour moi c'est surtoût l'option d'utiliser fetch des données via le j.son .C'est un bon moyen pour modifier  des données sans passer par le html ou le css. C'est plus rapide. Je l'utiliserai pour de futurs projets en web ou pour changer mon portfolio.
 
 
 
