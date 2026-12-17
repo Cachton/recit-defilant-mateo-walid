@@ -48,11 +48,11 @@ https://www.figma.com/design/QYoCedAKCSvS9fPBgvZOnT/Storyboard---Nintendo---Wali
 
 | Élément | Chapitre | Fichier et ligne | Qui |
 |---|---|---|---|
-| La dataviz et l'appel à l'API |carte pokémon|8| Matéo|
+| La dataviz et l'appel à l'API |carte pokémon|8  `js/main.js` | Matéo |
 | L'extension GSAP (SplitText) | 1, 3 et 6 | `js/main.js` l. 53 ; `ch-01.js` l. 32 ; `ch-03.js` l. 51 ; `ch-06.js` l. 122 | Walid |
 | Le moment surprenant |8| |Mateo |
-| Le navigateur de chapitres (Vue) | Tous | `js/navigation.js` l. 12 | Walid |
-| La barre de progression (Vue) | Tous | `js/progression.js` l. 3 ; `css/commun.css` l. 102 | Walid |
+| Le navigateur de chapitres (Vue) | Tous | `js/navigation.js` l. 12 et `index.html` l.21  | Walid |
+| La barre de progression (Vue) | Tous | `js/progression.js` l. 3 ; `css/commun.css` l. 102  et `index.hmtl` l.15| Walid |
 | Le panneau de l'équipe  |  | — | — |
 | Le média animable de chacun | 1, 3, 6 et 7 | `ch-01.js` l. 23 ; `ch-03.js` l. 37 ; `ch-06.js` l. 65 ; `ch-07.js` l. 32 | Walid et Mateo |
-| Le mouvement réduit | Tous | `js/main.js` l. 31 ; `css/commun.css` l. 136 | Walid |
+| Le mouvement réduit | Tous | `js/main.js` l. 31 ; `css/commun.css` l. 136  et tous mes chapitres assignés / 1, 3, 6, 7| Walid |
