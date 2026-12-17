@@ -23,7 +23,7 @@
 
 | Média | Chapitre | Source | Auteur | Licence | Modifié? |
 |---|---|---|---|---|---|
-| Boîte de cartes Hanafuda | 1 | [ChatGPT](https://chatgpt.com/) | Généré par IA (ChatGPT)  | Oui : converti en WebP |
+| Boîte de cartes Hanafuda | 1 | [ChatGPT](https://chatgpt.com/) | Généré par IA (ChatGPT) | Généré par IA | Oui : converti en WebP |
 | Premier magasin Nintendo (1889) | 1 | [Area Jugones](https://areajugones.sport.es/wp-content/uploads/2024/09/nintendo-1889-1220x683.jpg.webp) | Area Jugones | Droits réservés, usage scolaire non commercial | Oui : converti en WebP |
 | Cadre de la borne d'arcade | 3 | [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/7557-donkey-kong) | Nintendo (via LaunchBox) | © Nintendo, usage scolaire non commercial | Oui : converti en WebP |
 | Structure de la borne d'arcade | 3 | [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/7557-donkey-kong) | Nintendo (via LaunchBox) | © Nintendo, usage scolaire non commercial | Oui : converti en WebP |
@@ -33,9 +33,9 @@
 | Console Nintendo DS | 6 | [Bing Images](https://tse4.mm.bing.net/th/id/OIP.SK2VYUHq6e1H08wUk-l2cwHaFE?r=0&rs=1&pid=ImgDetMain&o=7&rm=3) | Auteur inconnu | Droits réservés, usage scolaire non commercial | Oui : converti en WebP |
 | Console Wii | 6 | [Old ROMs](https://oldroms.com/top-10-video-game-consoles-of-all-time/) | Old ROMs | Droits réservés, usage scolaire non commercial | Oui : converti en WebP |
 | Nintendo DS en pixel art | 7 | [Pinterest](https://kr.pinterest.com/pin/781093129157476975/) | Auteur inconnu | Droits réservés, usage scolaire non commercial | Oui : converti en WebP |
-| NES, Super NES et Nintendo 64 en pixel art | 7 | [ChatGPT](https://chatgpt.com/) | Généré par IA (ChatGPT) | Oui : converti en WebP |
-| Game Boy, Game Boy Advance et GameCube en pixel art | 7 | [ChatGPT](https://chatgpt.com/) | Généré par IA (ChatGPT)  | Oui : converti en WebP |
-| Wii et Wii U en pixel art | 7 | [ChatGPT](https://chatgpt.com/) | Généré par IA (ChatGPT)  | Oui : converti en WebP |
+| NES, Super NES et Nintendo 64 en pixel art | 7 | [ChatGPT](https://chatgpt.com/) | Généré par IA (ChatGPT) | Généré par IA | Oui : converti en WebP |
+| Game Boy, Game Boy Advance et GameCube en pixel art | 7 | [ChatGPT](https://chatgpt.com/) | Généré par IA (ChatGPT) | Généré par IA | Oui : converti en WebP |
+| Wii et Wii U en pixel art | 7 | [ChatGPT](https://chatgpt.com/) | Généré par IA (ChatGPT) | Généré par IA | Oui : converti en WebP |
 | Nintendo Switch et Switch 2 en pixel art | 7 | [ChatGPT](https://chatgpt.com/) | Généré par IA (ChatGPT) | Généré par IA | Oui : converti en WebP |
 
 **Brainstorming sur FigJam :**  
