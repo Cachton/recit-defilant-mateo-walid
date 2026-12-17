@@ -48,7 +48,7 @@ https://www.figma.com/design/QYoCedAKCSvS9fPBgvZOnT/Storyboard---Nintendo---Wali
 
 | Élément | Chapitre | Fichier et ligne | Qui |
 |---|---|---|---|
-| La dataviz et l'appel à l'API |carte pokémon|8  `js/main.js` | Matéo |
+| La dataviz et l'appel à l'API |carte pokémon|8  `js/main.js` l. `js/ch-06.js` l.30    | Matéo et Walid |
 | L'extension GSAP (SplitText) | 1, 3 et 6 | `js/main.js` l. 53 ; `ch-01.js` l. 32 ; `ch-03.js` l. 51 ; `ch-06.js` l. 122 | Walid |
 | Le moment surprenant |8| |Matéo |
 | Le navigateur de chapitres (Vue) | Tous | `js/navigation.js` l. 12 et `index.html` l.21  | Walid |
