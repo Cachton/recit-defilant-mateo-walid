@@ -43,3 +43,17 @@ https://www.figma.com/board/3r353frwXVCcyOw26jbefr/recit-defilement-mateo-walid?
 
 **Storyboard sur Figma :**  
 https://www.figma.com/design/QYoCedAKCSvS9fPBgvZOnT/Storyboard---Nintendo---Walid-Mateo?node-id=0-1&p=f&t=eXmjxb5YTjby8nid-0
+
+
+## Où trouver quoi
+
+| Élément | Chapitre | Fichier et ligne | Qui |
+|---|---|---|---|
+| La dataviz et l'appel à l'API | Walid |
+| L'extension GSAP | Walid |
+| Le moment surprenant | Mateo |
+| Le navigateur de chapitres (Vue) | walid |
+| La barre de progression (Vue) |walid |
+| Le panneau de l'équipe (Vue, équipe de 3) | Mateo |
+| Le média animable de chacun |walid | Mateo |
+| Le mouvement réduit |walid |
