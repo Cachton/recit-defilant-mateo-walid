@@ -8,18 +8,18 @@
 
 **Sources images Mateo : Aucune image n'est modifiée**
 
-- [Photo Rabbit Coaster Game](https://blog.beforemario.com/2011/02/nintendo-rabbit-coaster-game-mid-60s.html) (c) copyright Erik Voskuil
+- [Photo Rabbit Coaster Game](https://blog.beforemario.com/2011/02/nintendo-rabbit-coaster-game-mid-60s.html) (c) copyright Erik Voskuil (chapitre 2)
 no reproduction without permission
 
-- [Photo Ultrahand](https://blog.beforemario.com/2011/03/nintendo-ultra-hand-1966.html) (c) copyright Erik Voskuil
+- [Photo Ultrahand](https://blog.beforemario.com/2011/03/nintendo-ultra-hand-1966.html) (c) copyright Erik Voskuil (chapitre 2)
 no reproduction without permission
 
-- [Photo Home Bowling](https://blog.beforemario.com/2019/04/nintendo-home-bowling-mid-1960s-to.html) (c) copyright Erik Voskuil
+- [Photo Home Bowling](https://blog.beforemario.com/2019/04/nintendo-home-bowling-mid-1960s-to.html) (c) copyright Erik Voskuil (chapitre 2)
 no reproduction without permission 
 
-- [Photo magasin de jeu](https://eccunion.com/warrior-life/2021/06/06/top-5-retro-video-game-stores-in-the-south-bay/) © 2026 All Rights Reserved 
+- [Photo magasin de jeu](https://eccunion.com/warrior-life/2021/06/06/top-5-retro-video-game-stores-in-the-south-bay/) © 2026 All Rights Reserved (chapitre 4)
 
-- [Photo derrière de carte pokemon](https://www.deviantart.com/atomicmonkeytcg/art/Pokemon-Card-Backside-in-High-Resolution-633406210) © 2016 - 2026 AtomicmonkeyTCG
+- [Photo derrière de carte pokemon](https://www.deviantart.com/atomicmonkeytcg/art/Pokemon-Card-Backside-in-High-Resolution-633406210) © 2016 - 2026 AtomicmonkeyTCG (chapitre 8)
 
 
 ## Crédits des médias (Walid)
