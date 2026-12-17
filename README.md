@@ -6,17 +6,20 @@
 
 **Thème :** Documentaire interactif sur l’histoire du jeu vidéo japonais à travers l’évolution de l’entreprise Nintendo.
 
-**Sources images Mateo :**
+**Sources images Mateo : Aucune image n'est modifiée**
 
-- [Photo Rabbit Coaster Game](https://blog.beforemario.com/2011/02/nintendo-rabbit-coaster-game-mid-60s.html)
+- [Photo Rabbit Coaster Game](https://blog.beforemario.com/2011/02/nintendo-rabbit-coaster-game-mid-60s.html) (c) copyright Erik Voskuil
+no reproduction without permission
 
-- [Photo Ultrahand](https://blog.beforemario.com/2011/03/nintendo-ultra-hand-1966.html)
+- [Photo Ultrahand](https://blog.beforemario.com/2011/03/nintendo-ultra-hand-1966.html) (c) copyright Erik Voskuil
+no reproduction without permission
 
-- [Photo Home Bowling](https://blog.beforemario.com/2019/04/nintendo-home-bowling-mid-1960s-to.html)
+- [Photo Home Bowling](https://blog.beforemario.com/2019/04/nintendo-home-bowling-mid-1960s-to.html) (c) copyright Erik Voskuil
+no reproduction without permission 
 
-- [Photo magasin de jeu](https://eccunion.com/warrior-life/2021/06/06/top-5-retro-video-game-stores-in-the-south-bay/)
+- [Photo magasin de jeu](https://eccunion.com/warrior-life/2021/06/06/top-5-retro-video-game-stores-in-the-south-bay/) © 2026 All Rights Reserved 
 
-- [Photo derrière de carte pokemon](https://www.deviantart.com/atomicmonkeytcg/art/Pokemon-Card-Backside-in-High-Resolution-633406210)
+- [Photo derrière de carte pokemon](https://www.deviantart.com/atomicmonkeytcg/art/Pokemon-Card-Backside-in-High-Resolution-633406210) © 2016 - 2026 AtomicmonkeyTCG
 
 
 ## Crédits des médias (Walid)
@@ -48,11 +51,11 @@ https://www.figma.com/design/QYoCedAKCSvS9fPBgvZOnT/Storyboard---Nintendo---Wali
 
 | Élément | Chapitre | Fichier et ligne | Qui |
 |---|---|---|---|
-| La dataviz et l'appel à l'API |carte pokémon|8  `js/main.js` l. `js/ch-06.js` l.30    | Matéo et Walid |
+| La dataviz et l'appel à l'API |carte pokémon|8  `js/main.js` l. `js/ch-06.js` l.30    | Mateo et Walid |
 | L'extension GSAP (SplitText) | 1, 3 et 6 | `js/main.js` l. 53 ; `ch-01.js` l. 32 ; `ch-03.js` l. 51 ; `ch-06.js` l. 122 | Walid |
-| Le moment surprenant |8| |Matéo |
+| Le moment surprenant |8| `js/main.js` l. 88 |Mateo |
 | Le navigateur de chapitres (Vue) | Tous | `js/navigation.js` l. 12 et `index.html` l.21  | Walid |
 | La barre de progression (Vue) | Tous | `js/progression.js` l. 3 ; `css/commun.css` l. 102  et `index.hmtl` l.15| Walid |
 | Le panneau de l'équipe  |  | — | — |
-| Le média animable de chacun | 1, 2,  3, 4 , 5 ,  6 et 7 | `ch-01.js` l. 23 ;`ch-02.js` l. 30 ;`ch-03.js` l. 37 ; `ch-04.js` l.40 `ch-05.js` l.22  ;`ch-06.js` l. 65 ; `ch-07.js` l. 32 `ch-08.js` l. 3 | Walid et Matéo |
+| Le média animable de chacun | 1, 2,  3, 4 , 5 ,  6 et 7 | `ch-01.js` l. 23 ;`ch-02.js` l. 30 ;`ch-03.js` l. 37 ; `ch-04.js` l.40 `ch-05.js` l.22  ;`ch-06.js` l. 65 ; `ch-07.js` l. 32 `ch-08.js` l. 3 | Walid et Mateo |
 | Le mouvement réduit | Tous | `js/main.js` l. 31 ; `css/commun.css` l. 136  et tous mes chapitres assignés / 1, 3, 6, 7| Walid |
