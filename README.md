@@ -44,16 +44,15 @@ https://www.figma.com/board/3r353frwXVCcyOw26jbefr/recit-defilement-mateo-walid?
 **Storyboard sur Figma :**  
 https://www.figma.com/design/QYoCedAKCSvS9fPBgvZOnT/Storyboard---Nintendo---Walid-Mateo?node-id=0-1&p=f&t=eXmjxb5YTjby8nid-0
 
-
 ## Où trouver quoi
 
 | Élément | Chapitre | Fichier et ligne | Qui |
 |---|---|---|---|
-| La dataviz et l'appel à l'API | Walid |
-| L'extension GSAP | Walid |
-| Le moment surprenant | Mateo |
-| Le navigateur de chapitres (Vue) | walid |
-| La barre de progression (Vue) |walid |
-| Le panneau de l'équipe (Vue, équipe de 3) | Mateo |
-| Le média animable de chacun |walid | Mateo |
-| Le mouvement réduit |walid |
+| La dataviz et l'appel à l'API |carte pokémon|8| Matéo|
+| L'extension GSAP (SplitText) | 1, 3 et 6 | `js/main.js` l. 53 ; `ch-01.js` l. 32 ; `ch-03.js` l. 51 ; `ch-06.js` l. 122 | Walid |
+| Le moment surprenant |8| |Mateo |
+| Le navigateur de chapitres (Vue) | Tous | `js/navigation.js` l. 12 | Walid |
+| La barre de progression (Vue) | Tous | `js/progression.js` l. 3 ; `css/commun.css` l. 102 | Walid |
+| Le panneau de l'équipe  |  | — | — |
+| Le média animable de chacun | 1, 3, 6 et 7 | `ch-01.js` l. 23 ; `ch-03.js` l. 37 ; `ch-06.js` l. 65 ; `ch-07.js` l. 32 | Walid et Mateo |
+| Le mouvement réduit | Tous | `js/main.js` l. 31 ; `css/commun.css` l. 136 | Walid |
