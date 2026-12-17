@@ -36,3 +36,14 @@ https://www.figma.com/board/3r353frwXVCcyOw26jbefr/recit-defilement-mateo-walid?
 - Récit testé : https://snorkelthecork.github.io/recit-defilant-felix-bradley
 - Mon rapport de tests croisés : [Rapport de tests : Mateo](https://github.com/SnorkelTheCork/recit-defilant-felix-bradley/issues/23)
 
+## Questions bloc 5
+
+1. Depuis le dernier bloc, j'ai rendu mes chapitres responsives et j'ai réparé beaucoup d'erreurs
+
+2. Rendre un site responsive est toujours une tâche qui prends bien du temps. J'ai eu de la difficulté à réparer certaines erreurs mais on est passé à travers.
+   
+3. J'ai appris comment utiliser les issues sur github. C'est une facon très facile de signaler des problêmes et de les régler.
+  
+4. Je ne pense pas retravailler sur cette page dans le futur.
+ 
+5. Je n'ai pas du tout utilisé d'IA.
